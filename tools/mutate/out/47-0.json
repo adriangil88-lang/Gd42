@@ -1,0 +1,47 @@
+[
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 11,
+  "from": "81.358",
+  "to": "82.358",
+  "killed": true,
+  "by": "point_oracle.js",
+  "code": "const DXc = 81.358, DYc = 93.96, cube = (map, id) => { const c = map.center(id), q = Math.round(c[0] / DXc); return [q, Math.round(c[1] / DYc - q * 0.5)]; };"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 222,
+  "from": "<=",
+  "to": "<",
+  "killed": false,
+  "by": null,
+  "code": "for (const a of us) for (const b of Object.values(st.units)) { if (a.steps <= 0) break; if (b.steps > 0 && b.steps < b.stepsMax && b.steps >= a.steps && A.canCo"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 327,
+  "from": "||",
+  "to": "&&",
+  "killed": false,
+  "by": null,
+  "code": "A.moveStack = (st, map, uids, hex, opts = {}) => { const us = uids.map(id => st.units[id]); if (us.length < 2 || us.some(u => !u || u.category !== 'vehicle' || "
+ },
+ {
+  "file": "web/src/engine/victory.js",
+  "line": 103,
+  "from": "!==",
+  "to": "===",
+  "killed": true,
+  "by": "(no compila/carga)",
+  "code": "})(typeof self !== 'undefined' ? self : this);"
+ },
+ {
+  "file": "web/src/engine/replace.js",
+  "line": 11,
+  "from": "===",
+  "to": "!==",
+  "killed": false,
+  "by": null,
+  "code": "P.deadVehicles = st => Object.values(st.units).filter(u => u.side === 'german' && u.category === 'vehicle' && u.steps <= 0 && !u.hex);"
+ }
+]

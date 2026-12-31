@@ -1,0 +1,101 @@
+[
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 378,
+  "from": "180",
+  "to": "181",
+  "killed": false,
+  "by": null,
+  "code": "const bearing = e => { const dx = e[0] - c[0], dy = e[1] - c[1]; let a = Math.atan2(dy, dx) * 180 / Math.PI; if (a < 0) a += 360; return { a, tol: Math.atan2(1."
+ },
+ {
+  "file": "web/src/engine/fire.js",
+  "line": 55,
+  "from": "1",
+  "to": "2",
+  "killed": true,
+  "by": "sentence7_oracle.js",
+  "code": "const diffMod = d => d >= 3 ? 3 : d === 2 ? 2 : d === 1 ? 1 : d === 0 ? 0 : d === -1 ? -2 : d === -2 ? -4 : d === -3 ? -8 : d === -4 ? -12 : null; // null = no "
+ },
+ {
+  "file": "web/src/engine/deploy.js",
+  "line": 35,
+  "from": "2",
+  "to": "3",
+  "killed": false,
+  "by": null,
+  "code": "const th = 0.5 * Math.atan2(2 * b, a - c); let nx = -Math.sin(th), ny = Math.cos(th); if (k < 3) { nx = best[2]; ny = best[3]; } if (ny > 0 || (ny === 0 && nx >"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 142,
+  "from": "||",
+  "to": "&&",
+  "killed": false,
+  "by": null,
+  "code": "A.canCarry = (st, p, v) => { if (!p || !v || !p.hex || p.hex !== v.hex || p.side !== v.side || v.category !== 'vehicle' || v.steps <= 0 || p.steps <= 0 || p.mou"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 523,
+  "from": "&&",
+  "to": "||",
+  "killed": false,
+  "by": null,
+  "code": "const us = opts.noAT ? [] : uids.map(i => st.units[i]).filter(u => u && u.hex && u.mode === 'fire' && u.category === 'infantry' && u.steps > 0 && !u.status.para"
+ },
+ {
+  "file": "web/src/engine/fire.js",
+  "line": 6,
+  "from": "3",
+  "to": "4",
+  "killed": false,
+  "by": null,
+  "code": "const stackMod = n => { const rows = T.data.area_target_stacking.rows; for (const row of rows) { const m = /^(\\d+)(?:-(\\d+))?(\\+)?$/.exec(row.steps); const lo ="
+ },
+ {
+  "file": "web/src/engine/deploy.js",
+  "line": 37,
+  "from": "1",
+  "to": "2",
+  "killed": false,
+  "by": null,
+  "code": "D.lineSide = (map, pts, dir, h) => { const P = map.center(h); let bi = 0, bd = 1e18; for (let i = 0; i < pts.length - 1; i++) { const A = pts[i], B = pts[i + 1]"
+ },
+ {
+  "file": "web/src/engine/smoke.js",
+  "line": 24,
+  "from": "1",
+  "to": "2",
+  "killed": true,
+  "by": "smoke_oracle.js",
+  "code": "X.cleanup = st => { for (const h of Object.keys(st.smoke || {})) { st.smoke[h] = list(st, h).filter(m => !(m.kind === 'barrage' && m.level === 1)).map(m => m.ki"
+ },
+ {
+  "file": "web/src/engine/fire.js",
+  "line": 35,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "fire_mods_oracle.js",
+  "code": "if (mods.p2plus && firers.some(f => f.cls !== 'mortar' && f.cls !== 'high')) oth -= 2;"
+ },
+ {
+  "file": "web/src/engine/fire.js",
+  "line": 55,
+  "from": "1",
+  "to": "2",
+  "killed": true,
+  "by": "point_oracle.js",
+  "code": "const diffMod = d => d >= 3 ? 3 : d === 2 ? 2 : d === 1 ? 1 : d === 0 ? 0 : d === -1 ? -2 : d === -2 ? -4 : d === -3 ? -8 : d === -4 ? -12 : null; // null = no "
+ },
+ {
+  "file": "web/src/engine/aircraft.js",
+  "line": 66,
+  "from": "!==",
+  "to": "===",
+  "killed": false,
+  "by": null,
+  "code": "let pm = 0; const tc = A.terrainClass(map.terrain(s.hex)); if (tc !== 'Open') pm -= 2; if ((t.category === 'vehicle' || t.category === 'carrier') && t.mode === "
+ }
+]

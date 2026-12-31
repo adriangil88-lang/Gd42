@@ -1,0 +1,207 @@
+{
+ "fuente": "OMH_Rules 2.2–2.3 (texto del libro; Omaha Lives no los modifica salvo 2.2: «Los fuegos LCT(R) según 17.7a de la serie 3.1»)",
+ "lctr": {
+  "cantidad": 4,
+  "uso": "una sola vez cada uno, solo en el primerísimo turno (nunca después); objetivos asignados antes de jugar; el hex objetivo debe estar a ≤15 hexes de un hex de obstáculo de playa; no se ajustan: se dispara la ronda designadora (tirada de distancia x3) y luego un FFE de 1000 rondas sobre ese hex (batería 1 de 1000 rondas); genera humo limitado: se parte de 10 marcadores, restando los usados por impactos; se comprueba humo por hex con la propia tirada de la Miller Table hasta agotar marcadores",
+  "area_C": {
+   "radio": 10,
+   "humo_por_fuego": 10,
+   "miller_rounds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "miller_dice": [
+    "12",
+    "21",
+    "33",
+    "45",
+    "55",
+    "63",
+    "65",
+    "66"
+   ],
+   "nota": "misma tabla para todos los hexes a ≤10 del impacto designador; cada cohete ataca como una ronda HE de 155mm",
+   "lives": "2.2 Lives: según 17.7a de la serie 3.1; los 4 fuegos siguen disponibles"
+  }
+ },
+ "command": {
+  "max_implemented_op_sheets_us": 12,
+  "op_sheet_landing": "debe designar el sector de playa correcto (p. ej. Fox Green 2) y las unidades deben partir de la Beach Box de ese sector; ninguna unidad con op sheet de aterrizaje actúa hasta estar en su sector correcto",
+  "transport_no_opsheet": true,
+  "leader_weighted_turns": "unidades bajo un líder nunca acumulan turnos ponderados a más de 1 por turno",
+  "methods": [
+   "lado marítimo del guijarro (sin restricciones de mando)",
+   "movimiento lateral a la playa correcta",
+   "líderes"
+  ],
+  "seaward_shingle": "cualquier unidad US puede mover y combatir libremente en el lado del guijarro más cercano al mar; las que queden tierra adentro sin op sheet que las envíe allí pueden disparar y hacer SYR voluntarios (hacia el mar) pero nunca movimiento voluntario regular",
+  "unassigned": "unidades sin op sheet = no asignadas (TCS 6.5) y deben retirarse tras defender como máximo 3 turnos (6.5c); las unidades hacia el mar del guijarro están libres de todas las condiciones de 6.5"
+ },
+ "leaders": {
+  "selection_table": {
+   "2-4": 3,
+   "5-6": 4,
+   "7-8": 5,
+   "9-10": 7,
+   "11": 8,
+   "12": 9
+  },
+  "selection": "se meten en una taza los líderes cuyos subordinados aterrizan en oleadas de asalto o primer transporte; tirada de 2 dados en la tabla y se eligen al azar ese número; los líderes no usan puntos de carga; aterrizan con su barco y mueren con él si se hunde",
+  "loss": "al inicio de cada Action Phase amiga en la que una unidad enemiga tenga LOS despejada dentro de visibilidad y alcance de arma al hex del líder: 2 dados por líder, una tirada por líder; con 12 muere (se voltea a «Grave» y queda en el hex); el fuego normal no les afecta",
+  "effect": "todas las unidades amigas a ≤3 hexes del líder al inicio de la Action Phase (si no murió) mueven y combaten libremente sin op sheets; sin capacidad de combate, siempre en modo de movimiento con 8 MP, su movimiento no provoca overwatch; pueden observar artillería y morteros",
+  "removal": "todos los líderes se retiran al comienzo del turno 1300 del 6 junio"
+ },
+ "obstacles": {
+  "fuente": "OMH 2.4",
+  "que_son": "hexes de obstáculo de playa (símbolo de alambre y mina) en línea continua; no representan los obstáculos antilanchas (cubiertos por la tirada de supervivencia); cada hex puede o no tener barrera",
+  "test": {
+   "quien": "unidad de tipo infantería (cualquier modo) que haya cesado todo movimiento adyacente; al final de una Action Phase amiga, si no está suppressed ni paralyzed",
+   "limites": "una unidad prueba un hex por turno; ningún hex se prueba más de una vez; una sola tirada por hex aunque haya varias unidades adyacentes",
+   "dado": {
+    "1-4": "Mines and Wire (marcador de mina normal)",
+    "5": "Wire Only (marcador Wire-Only)",
+    "6": "No Obstacle (despejado; marcar con pérdida de paso o marcador en blanco)"
+   }
+  },
+  "mine_and_wire": "solo brecha TCS 15.3 (no se puede forzar, 15.2); la brecha se hace al final de la siguiente Action Phase amiga; luego marcador de brecha (15.3)",
+  "wire_only": "cuesta 1/2 del movimiento de la primera unidad que cruza (independiente del coste de terreno); solo infantería despeja; marcar despejado con pérdida de paso o marcador en blanco",
+  "clear": "terreno despejado normal desde el turno siguiente",
+  "lives_2_4": "20.0b sirve para probar o despejar obstáculos; si el lado opuesto de un hex abierto es impasable, el jugador elige otro lado"
+ },
+ "shingle_breach": {
+  "fuente": "OMH 2.5",
+  "tasa": "un contador (vehículo/carrier) por turno y brecha; ver 4.5 para batallones de artillería",
+  "condiciones_todas_a_la_vez": [
+   "ningún pill box con alcance y LOS (la visibilidad no cuenta) al lado de brecha potencial",
+   "unidades US (de cualquier tipo) ocupan cada «Breach Security Hex» (círculos amarillos) conectado al lado deseado (las conexiones son solo de referencia)",
+   "un tanque US de cualquier tipo en o a ≤3 hexes del lado",
+   "ninguna unidad alemana en o a ≤5 hexes del lado"
+  ],
+  "efectos": "vehículos y carriers pasan a razón de 1 contador/turno/brecha; otras unidades cruzan sin penalización de MP de guijarro; no cambia la protección de fuego del guijarro; al pasar al hex opuesto se considera «road moved» (con sus modificadores)",
+  "alemanes": "pueden usar una brecha establecida y forzar su paso hasta ella (Tigres solo así acceden al lado marítimo)",
+  "nota": "los lados potenciales de brecha están marcados en el mapa y ninguno existe antes de cumplir las reglas"
+ },
+ "naval": {
+  "fuente": "OMH 2.6 (libro) + Omaha Lives 2.6 (cambios)",
+  "libro": {
+   "disponibilidad": "cada turno desde las 0940 del 6 junio: una misión de destructor; munición no registrada",
+   "mision": "30 rondas de 5\" HE (efecto de 155 HE); se llama, ajusta y dispara como artillería, con distancia del designador x2 (x3 de noche); siempre concentración Area A; los destructores no usan reglas TRP",
+   "condiciones": [
+    "ninguna unidad amiga a ≤8 hexes del objetivo",
+    "el hex objetivo visible para el observador naval, situado justo al norte del borde norte (mapas A y B) en el barco: visible para un observador nominal a 10 m de elevación en cualquier punto del borde norte (elige el jugador US)"
+   ],
+   "observacion_terrestre": "ignorada; opcional NFST: uno por batallón de desembarco asignado a una unidad de infantería; 1d6: con 6 la radio funciona (solo puede observar con la limitación de 8 hexes)"
+  },
+  "lives": "una misión por turno desde 0940, fast fire con potencia de 155mm, siempre la última tabla de ajuste (7 hexes o más) y la fila US, autoobservada con LOS según las reglas"
+ },
+ "us_forces": {
+  "fuente": "OMH 2.7–2.11",
+  "29th_ID": {
+   "unidades": "parte de la 116.ª RCT (en oleadas de asalto, desviada a playas de la 1.ª DI) y la 115.ª RCT (seguimiento); la 175.ª RCT se omite; marcadas con banda caqui",
+   "sin_confusion_extra": true,
+   "historico": "116.ª: oleadas 1.ª y 2.ª de asalto en Dog Red y Easy Green; 115.ª: 3.ª oleada de asalto o primer transporte",
+   "salida": "todas las tropas de la 29.ª deben salir por el borde oeste a más tardar a las 1200 del 7 junio; si no, el jugador US pierde la partida"
+  },
+  "artillery_US": {
+   "sin_called_fire_delay": true,
+   "trp": "permitidos, asignados antes de colocar unidades; no activos hasta las 0100 del 7 junio",
+   "baterias": [
+    {
+     "unidad": "Cannon /16 RCT",
+     "guns": "6x105",
+     "baterias": 1
+    },
+    {
+     "unidad": "Cannon /18 RCT",
+     "guns": "6x105",
+     "baterias": 1
+    },
+    {
+     "unidad": "Cannon /26 RCT",
+     "guns": "6x105",
+     "baterias": 1
+    },
+    {
+     "unidad": "Cannon /115 RCT",
+     "guns": "6x105",
+     "baterias": 1
+    },
+    {
+     "unidad": "62 Arm FA Bn",
+     "guns": "16x155 (sp)",
+     "baterias": "2 (A,B)"
+    },
+    {
+     "unidad": "5 FA Bn",
+     "guns": "12x155",
+     "baterias": "3 (A,B,C)"
+    },
+    {
+     "unidad": "7 FA Bn",
+     "guns": "12x105",
+     "baterias": "3 (A,B,C)"
+    },
+    {
+     "unidad": "32 FA Bn",
+     "guns": "12x105",
+     "baterias": "3 (A,B,C)"
+    },
+    {
+     "unidad": "33 FA Bn",
+     "guns": "12x105",
+     "baterias": "3 (A,B,C)"
+    },
+    {
+     "unidad": "186 FA Bn",
+     "guns": "12x155",
+     "baterias": "3 (A,B,C)"
+    }
+   ],
+   "municion_inicial": "20 HE y 3 de humo por cañón; fuegos de batería = rondas por cañón × cañones supervivientes ÷ 4 (5, 7, 32, 33, 186 FA), ÷ 8 (62 Arm FA) o ÷ 6 (compañías de cañones), redondeando hacia abajo; +1 ronda illum por batería que aterrice con al menos un cañón",
+   "adiciones": {
+    "0600 7 junio": {
+     "105mm": {
+      "HE": 50,
+      "Smoke": 10,
+      "Illum": 5
+     },
+     "155mm": {
+      "HE": 35,
+      "Smoke": 7,
+      "Illum": 2
+     }
+    },
+    "0600 8 junio": {
+     "105mm": {
+      "HE": 75,
+      "Smoke": 15,
+      "Illum": 5
+     },
+     "155mm": {
+      "HE": 50,
+      "Smoke": 10,
+      "Illum": 2
+     }
+    }
+   },
+   "limite": "sin límite de munición en el pool más allá del máximo teórico",
+   "lives": "2.9 Lives: munición según serie 3.1 (HE y humo ÷4); inicial: procedimiento de Omaha y luego dividir el resultado entre 4"
+  },
+  "airpower_libro": {
+   "clear": "cada turno de tiempo despejado: 2 dados; con 8 o más hay dos A-20 disponibles; el alemán puede usar la salida con 8+ (y +1 a la tirada cualquier turno del 6 junio)",
+   "A20": {
+    "bomb_laden": "ametralla 3 blancos con potencia 5 y bombardea 1 blanco con potencia 36 (o acierto con 8+, muerte automática)",
+    "gunship": "ametralla 4 blancos con potencia 15"
+   },
+   "combinacion": "cualquier combinación, cada uno de los cuatro aviones por separado; se elige antes de la tirada de «propiedad»",
+   "lives": "2.10 Lives sustituye la tabla (2-5 ninguna; 6-8 1xA-20; 9-10 2xA-20; 11-12 4xA-20), igual que Chart - Command"
+  },
+  "overdraft": "en el turno 1200 del 7 junio el jugador US puede añadir hasta 5 pasos de infantería a cada compañía de línea de la 16/1 (A, B, C, E, F, G, I, K, L); ninguna unidad excede su fuerza completa; el exceso se pierde"
+ }
+}

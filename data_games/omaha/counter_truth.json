@@ -1,0 +1,34 @@
+{
+ "nota": "Valores FP|centro|último leídos A OJO en imágenes ampliadas (referencia para validar el OCR). Último en rojo = moral; en negro = defensa de blanco puntual (reglas TCS v1.0 3.4c).",
+ "muestras": {
+  "US-485": "4|10|4",
+  "G-460": "-|-|1",
+  "US-151": "8|72|1",
+  "US-345": "-|-|6",
+  "G-114": "2|8|2",
+  "US-303": "-|-|6",
+  "G-451": "4|20|2",
+  "G-130": "4|20|3",
+  "G-258": "6|6|3",
+  "G-172": "5|6|5",
+  "US-311": "3|10|4",
+  "G-450": "9|6|1",
+  "US-202": "4|6|3",
+  "US-412": "4|6|3",
+  "G-163": "4|20|5",
+  "US-428": "3|5|0",
+  "G-106": "2|8|2",
+  "G-416": "1|6|1",
+  "US-217": "6|20|4",
+  "US-041": "3|6|2",
+  "US-207": "6|20|3",
+  "G-259": "8|20|4",
+  "G-100": "5|6|3",
+  "G-300": "10|10|-"
+ },
+ "texto_reglas": {
+  "Pill Box 75mm": "área 6 [12]; puntual 5 [7] 6 (OMH 3.3a)",
+  "PB Sqd 726 Inf Rgt": "2 [6] 7 (OMH 3.3e)",
+  "Rocket Pit": "10 [10] (OMH 3.4)"
+ }
+}

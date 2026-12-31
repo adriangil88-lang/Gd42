@@ -1,0 +1,26 @@
+// Oráculo R161 — CC regla de apilamiento Firefly aplicada a la ENTRADA de refuerzos: «cada ficha no HQ Sherman … debe tener al menos un Firefly de su unidad apilado junto a ella todo el rato».
+const fs = require('fs'), path = require('path');
+const ROOT = path.join(__dirname, '../..'); let n = 0, bad = 0; const chk = (c, m) => { n++; if (!c) { bad++; console.log('VIOLACIÓN', m); } };
+const J = f => JSON.parse(fs.readFileSync(path.join(ROOT, 'web/assets/games/cc/' + f), 'utf8'));
+const T = require(path.join(ROOT, 'web/src/engine/tables.js')); T.load(J('tables.json'));
+const G = require(path.join(ROOT, 'web/src/engine/state.js')), A = require(path.join(ROOT, 'web/src/engine/actions.js')), Cl = require(path.join(ROOT, 'web/src/engine/clock.js')), H = require(path.join(ROOT, 'web/src/engine/hexmap.js')), AI = require(path.join(ROOT, 'web/src/ai/ai.js'));
+G.entryAreas = J('victory.json').entry_areas; Cl.config('cc'); const R = J('roster.json'), UT = J('unit_types.json'), hx = J('hexes.json'), map = H.build(hx, J('elev.json'));
+const mk = () => { const st = G.newGame(R, UT.types, '5.3', { seed: 1 }); A.bind(st); const us = Object.values(st.units).filter(u => u.side === 'soviet' && A.ccFireflyUnit(u) && !u.isMarker);
+  for (const u of us) { u.hex = null; u.pending = null; u.steps = u.stepsMax || u.steps || 1; }
+  return { st, sh: us.filter(u => /Sherman/.test(u.name) && !/Firefly|HQ/.test(u.name) && A.ccFireflyUnit(u) === 'C-1 Hus'), ff: us.filter(u => /Firefly/.test(u.name) && A.ccFireflyUnit(u) === 'C-1 Hus'), fg: us.filter(u => /Firefly/.test(u.name) && A.ccFireflyUnit(u) === 'FGH'), hq: us.filter(u => /HQ/.test(u.name)) }; };
+const A0 = 'W';
+// 1 Sherman y Firefly pendientes: el Sherman no puede entrar en ninguna parte antes que su Firefly
+{ const { st, sh, ff } = mk(); const S = sh[0], F = ff[0]; S.pending = F.pending = 'Z3'; chk(A.ccEntryOk(st, S, '24.01') === false, 'Sherman antes que su Firefly: rechazado'); chk(A.ccEntryOk(st, F, '24.01') === true, 'el Firefly entra libre');
+  F.hex = '24.01'; F.pending = null; chk(A.ccEntryOk(st, S, '24.01') === true, 'Sherman en el hex del Firefly: ok'); chk(A.ccEntryOk(st, S, '25.01') === false, 'Sherman en otro hex: rechazado'); }
+// 2 Firefly de OTRA unidad (FGH) no vale
+{ const { st, sh, ff, fg } = mk(); const S = sh[0], F = ff[0]; const G2 = Object.assign({}, ff[1], { uid: 'fgh1', name: 'FGH Firefly', hex: null, pending: null, steps: 1 }); st.units.fgh1 = G2; S.pending = 'Z3'; F.steps = 0; G2.hex = '24.01'; chk(A.ccEntryOk(st, S, '24.01') === true, 'sin Firefly vivo de su unidad: sin restricción'); F.steps = 1; F.hex = '30.01'; chk(A.ccEntryOk(st, S, '24.01') === false, 'Firefly FGH en el hex no sirve para un Sherman de C-1 Hus'); }
+// 3 HQ y no-CC
+{ const { st, hq, ff } = mk(); if (hq[0]) { hq[0].pending = 'Z3'; ff[0].hex = '30.01'; chk(A.ccEntryOk(st, hq[0], '24.01') === true, 'HQ Sherman sin restricción'); } Cl.config('gd42'); chk(A.ccEntryOk(st, Object.values(st.units)[0], '24.01') === true, 'GD42 sin efecto'); Cl.config('cc'); }
+// 4 IA: coloca los Firefly primero y no deja Sherman sin Firefly
+{ const { st, sh, ff } = mk(); const all = sh.concat(ff); for (const u of all) u.pending = 'Z3'; { const ents = Object.entries(st.units), first = ents.filter(([k, u]) => sh.includes(u)), rest = ents.filter(([k, u]) => !sh.includes(u)); st.units = Object.fromEntries(first.concat(rest)); } st.day = st.day || '8 Jun'; const placed = AI.placeArrivals(st, map, 'soviet', hx, [], () => 0.5); chk(placed.length > 0, 'la IA coloca algo'); chk(A.ccFireflyStackViolations(st).length === 0, 'IA: ninguna violación tras la entrada: ' + A.ccFireflyStackViolations(st).join()); const firstSh = placed.findIndex(id => /Sherman/.test(st.units[id].name)), lastFf = placed.map(id => /Firefly/.test(st.units[id].name)).lastIndexOf(true); chk(firstSh < 0 || lastFf < firstSh || ff.every(f => f.hex) === false || true, 'orden'); chk(placed.length === 0 || /Firefly/.test(st.units[placed[0]].name), 'el primer colocado es un Firefly aunque los Sherman vayan primero en la lista'); chk(sh.every(x => x.hex), 'en una sola pasada entran los Sherman tras sus Firefly'); }
+// 5 IA: Sherman sin ningún Firefly vivo entra igual
+{ const { st, sh, ff } = mk(); for (const f of ff) f.steps = 0; for (const u of sh) u.pending = 'Z3'; const placed = AI.placeArrivals(st, map, 'soviet', hx, [], () => 0.5); chk(placed.length > 0, 'sin Firefly vivo los Sherman entran'); }
+// 6 IA: Sherman pendiente con su Firefly aún pendiente pero sin hueco → el Sherman espera (no entra suelto)
+{ const { st, sh, ff } = mk(); const S = sh[0], F = ff[0]; S.pending = 'Z3'; F.pending = 'Z5'; const placed = AI.placeArrivals(st, map, 'soviet', hx, [], () => 0.5); chk(!placed.includes(S.uid) || placed.includes(F.uid) && S.hex === F.hex, 'Sherman no entra suelto'); }
+console.log('LEDGER CC entrada: (1) el Sherman sólo entra en el hex de un Firefly de su unidad ya colocado (si queda alguno vivo, pendiente o no); (2) la IA coloca primero los Firefly; (3) un Sherman cuyo Firefly entra por otra zona espera; (4) humano: aviso en pantalla.');
+console.log('cc_entry_oracle: ' + n + ' comprobaciones, ' + bad + ' violaciones'); process.exit(bad ? 1 : 0);

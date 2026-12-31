@@ -1,0 +1,37 @@
+{
+ "fuente": "Map-German.png (tablero «German» del módulo VASSAL), leído por OCR a 3× y revisado a ojo",
+ "nota": "No figura en OMH_Rules (tablas de escenario) ni en Omaha Lives; coincide en el primer nivel con la tabla variable de M1/M5 (2-8 nada, 9-10 liberar compañía o batería, 11-12 refuerzo)",
+ "tirada_base": {
+  "2-8": "No Effect",
+  "9-10": "Release Company or Battery",
+  "11-12": "Formation DR"
+ },
+ "formation_dr": {
+  "2": "PzJg Bn (5x StuG, máx. 10) o una compañía Pio",
+  "3": "2/915: compañía, o unidades de Bn, o unidades regimentales",
+  "4": "1/916: compañía, o unidades de Bn, o unidades regimentales",
+  "5-9": "(en blanco en el tablero)",
+  "10": "30 Mobile Brigade: una compañía",
+  "11": "Fus Bn: una compañía o armas de Bn",
+  "12": "Pz Lehr DR"
+ },
+ "pz_lehr_dr": {
+  "2": "901/Lehr: una compañía",
+  "3": "901/Lehr: cualquier 3 unidades regimentales de 901/Lehr",
+  "4-10": "(en blanco en el tablero)",
+  "11": "130/Lehr: 6x Pz Mk IV (máx. 18)",
+  "12": "Recon/Lehr: una compañía"
+ },
+ "cabeceras_refuerzos_historicos": [
+  "1020 June 6",
+  "1100 June 6",
+  "1300 June 6",
+  "1700 June 6",
+  "2300 June 6",
+  "0700 June 7",
+  "1300 June 7",
+  "1700 June 7"
+ ],
+ "cabeceras_nota": "las unidades de cada hora son contadores sin texto en la imagen; las horas no coinciden con OMH 3.11 (1020, 1100, 1700, 2300 del 6; 1700 del 7): 1300 6 Jun, 0700 y 1300 7 Jun coinciden con las adiciones de munición 105 mm de 3.10",
+ "tablero_landing": "Map-Landings.png es solo la hoja «U.S. Landing Organization (Historical)»: «LCA may be in a Boat Group of 3 or 2 or 1. Boat Groups land in the same beach sector. All other Boats and all Dukw land individually.» con tres olas (0640, 0740, 1000) y la casilla Leaders; NO contiene cajas de playa, sectores ni mareas (están en el mapa Omaha)"
+}

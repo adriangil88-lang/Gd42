@@ -1,0 +1,330 @@
+[
+ {
+  "file": "tables.json",
+  "path": "areafire.mod_terrain.Open.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "areafire.mod_terrain.Partly Protective.0",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "areafire.mod_terrain.night",
+  "from": -2,
+  "to": -1,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "areafire.mod_range.2",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "areafire.mod_range.3-4",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "areafire.mod_stacking.8-12 steps",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "areafire.mod_target.move mode",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "areafire.mod_target.smoke or artillery attack zone",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "areafire.mod_target.overwatch vs road moving",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "areafire.battalion_morale.casualty 4-5 steps",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "areafire.minefield.by breaching.mp",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "pointfire.mod_terrain.night",
+  "from": -2,
+  "to": -1,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "pointfire.mod_target.AT gun or Inf gun",
+  "from": -2,
+  "to": -1,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "pointfire.mod_target.smoke or artillery attack zone",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale.modifiers.objetivo de marcador de barrera de artillería (solo hex real de la zona de ataque) o Sortie",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale.modifiers.pila con uno o más blancos tipo P",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale.syr.results.0.max",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale.syr.results.1.min",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale.syr.results.1.steps",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale.syr.results.2.max",
+  "from": 14,
+  "to": 15,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale.syr.results.3.min",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.weighted_turns.max_at_night",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.2.1",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.2.3",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.2.5",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.3.2",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.3.4",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.4.2",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.4.4",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.5.0",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.5.2",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.5.4",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.6.3",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.6.5",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.7-8.2",
+  "from": 11,
+  "to": 12,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.prep_rows.7-8.4",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command.weather.mod.Light Rain",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting.alt_point_fire.mod.protective",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting.alt_point_fire.mod.AT gun or Inf gun DUG IN",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "landing.boats.LCA.max_class",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "landing.boats.LCI.max_load",
+  "from": 25,
+  "to": 26,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ }
+]

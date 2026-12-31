@@ -1,0 +1,135 @@
+Order of Battle
+German KG.Hoernlein
+Großdeutschland Infantry Division (part)
+Grenadier Regiment GD
+		 I Battalion (9xInf, 9xMG,6xMtr, 2xIG, 2xAT)
+		 II Battalion (9xInf, 9xMG, 6xMtr, 2xIG, 2xAT)
+		 IV Battalion (1xInf, 3xAA, 4xMarder, 2xIG)
+Pioneer Battalion GD (6xInf)
+StuG Battalion GD (9xStuG-III)
+Panzer Battalion GD (4xPz-IVf2)
+Panzerjäger Battalion GD (6xMarder, 6xAT)
+Ski Battalion GD (1xSki.Inf)
+Flak Battalion GD (4xAA, 8xSd-kfz.6/2)
+Alarm Units (8xInf)
+Artillery Regiment GD (6xBatteries)
+86th Infantry Division (part)
+Grenadier Regiment 184
+		 III Battalion (9xInf, 5xMG, 3xMtr)
+Grenadier Regiment 216
+		 III Battalion (6xInf, 3xMG, 2xMtr)
+Schnelle Battalion 186 (2xAT)
+Pioneer Battalion 186 (5xInf)
+Artillery Regiment 186 (1xBattery)
+95th Infantry Division (part)
+Grenadier Regiment 278
+		 III Battalion (9xInf, 6xMG, 3xMtr, 4xAT)
+110th Infantry Division (part)
+Grenadier Regiment 252
+		 I Battalion (9xInf, 5xMG, 2xMtr)
+		 II Battalion (3xInf, 2xMG, 1xMtr)
+		 Regimental Troops (2xIG, 6xAT)
+Partisan-Jagd Battalion 110 (2xSki.Inf, 4xInf, 1xMtr,
+1xAT)
+Pioneer Battalion 110 (1xInf)
+Artillery Regiment 120 (3xBatteries)
+253rd Infantry Division (part)
+Grenadier Regiment 473
+		 II Battalion (9xInf, 5xMG, 2xMtr)
+		 Regimental Troops (2xIG,2xAT)
+Schnelle Abteilung 253 (6xAT)
+Ski Battalion 253 (1xSki.Inf)
+Alarm Units (3xInf)
+Artillery Regiment 253 (2xBatteries)
+2nd Panzer Division (part)
+Kradschützen Battalion 2 (2xInf, 2xMG, 1xMtr, 4xAT)
+Panzer Artillery Regiment 74 (1xBattery)
+XXIII Korps and AOK.9
+Alarm Units (2xInf, 5xAT)
+Army Flak Battalion 49 (4xAA)
+Luftwaffe Flak Battalion II/4 (10xAA)
+Pioneer Battalion 632 (9xInf, 2xAT)
+POW Bau Battalion 22 (1xInf)
+Soviet 22th Army (part)
+185th Rifle Division (part)
+1319th Rifle Regiment
+		 1st Battalion (6xInf, 3xMG)
+		 2nd Battalion (6xInf, 3xMG)
+		 3rd Battalion (6xInf, 3xMG)
+		 AT Co (3xAT)
+		 Cannon Co (3xIG)
+		 Mtr Co (4xMtr)
+695th Artillery Regiment
+114th Rifle Brigade
+1st Battalion (9xInf)
+2nd Battalion (9xInf)
+3rd Battalion (9xInf)
+MG Co (3xMG)
+Mtr Co (3xMtr)
+AT Battalion (3xAT)
+39th Separate Tank Regiment (10xKV-1, 5xT-70)
+376th Howitzer Regiment
+3rd Mechanized Corps
+1st Guard Tank Brigade
+		 253rd Tank Battalion (21xT-34, 3xT-60)
+		 9th Guard Motorized Battalion (6xInf, 2xMtr, 2xAT)
+49th Tank Brigade
+		 49th Tank Battalion (21xT-34, 3xT-60)
+		 49th Motorized Battalion (4xInf, 2xMtr, 2xAT)
+1st Mechanized Brigade
+		 14th Tank Regiment (18xT-34, 14xT-70)
+		 445th Motorized Battalion (9xInf, 3xMG, 1xMtr)
+		 446th Motorized Battalion (9xInf, 3xMG, 1xMtr)
+		 447th Motorized Battalion (9xInf, 3xMG, 1xMtr)
+		 461st Artillery Battalion
+3rd Mechanized Brigade
+		 16th Tank Regiment (16xT-34, 13xT-70)
+		 451st Motorized Battalion (9xInf, 3xMG, 1xMtr)
+		 452nd Motorized Battalion (9xInf, 3xMG, 1xMtr)
+		 453rd Motorized Battalion (9xInf, 3xMG, 1xMtr)
+		 463rd Artillery Battalion
+10th Mechanized Brigade
+		 17th Tank Regiment (16xT-34, 12xT-70)
+		 454th Motorized Battalion (9xInf, 3xMG, 1xMtr)
+		 455th Motorized Battalion (9xInf, 3xMG, 1xMtr)
+		 456th Motorized Battalion (9xInf, 3xMG, 1xMtr)
+		 464th Artillery Battalion
+35th Anti-Tank Regiment
+		 1st Battalion (12xAT)
+		 2nd Battalion (12xAT)
+405th Guard Mortar Battalion
+The Gamers, Inc.
+Pronunciation guide:
+For those who don't speak Russian, here is
+a pronunciation guide for the place names
+found on the map. It is not always com-
+pletely correct, but it will get you close.
+A few pointers:
+a = ah like at the doctor's office, never
+as in hat
+e = as in bet
+o = as in mow
+uh = unstressed vowel, like duh
+i = as in bit
+ee = as in me
+oo = as in moo
+y = as in yes
+kh = as in German Buch, usually pro-
+nounced as a velar fricative (like clearing
+your throat), but like a strong ‘h’ sound if
+followed by ee.
+zh = as in pleasure
+The stressed syllable has the vowel sound
+incapsintheEnglishtransliteration.Where
+you put the word stress matters in Russian.
+An 'o' sound before a stressed syllable is
+pronounced 'a' as you will see.
+These aren't perfect but should get you
+closer to the correct pronunciation than
+would otherwise be the case.
+Town List
+The following list gives the location of all towns
+Points for victory towns are also given, with the date of
+capture.
+Village Location VPs Captured
+Aleksandrovka N57.16 3

@@ -1,0 +1,121 @@
+{
+ "fuente": "OMH_Rules escenarios de enseñanza 1–6 (columnas reensambladas a mano)",
+ "T1_armor_fight": {
+  "mapa": "C35.35 a C35.20 a C49.20 a C49.35 inclusive",
+  "inicio": "0800",
+  "fin": "1000",
+  "turns": 7,
+  "artilleria": null,
+  "US": "A/745 a ≤3 de C35.26",
+  "alemán": "1/1/352 PJ y 2/T130/Pz Lehr al este de C37.xx inclusive",
+  "refuerzos": null,
+  "reglas": [
+   "8.9",
+   "14.0 (si se desea)"
+  ],
+  "victoria": {
+   "US": "sacar 9 o más carros por C49.26",
+   "alemán": "evitarlo y perder no más de 5 vehículos"
+  }
+ },
+ "T2_infantry_fight": {
+  "mapa": "C1.35 a C1.20 a C20.20 a C20.35 inclusive",
+  "inicio": "0800",
+  "fin": "1100",
+  "turns": 10,
+  "artilleria": null,
+  "US": "3/26 a ≤5 de C16.34 o C20.20",
+  "alemán": "5/2/916 a ≤3 de C6.25",
+  "refuerzos": null,
+  "reglas": [
+   "9.0",
+   "13.0 (si se desea)"
+  ],
+  "victoria": {
+   "US": "ocupar todos los hexes rojos de pueblo de Formigny",
+   "alemán": "ocupar todos los hexes rojos de pueblo de Formigny",
+   "empate": "ninguno cumple",
+   "shift": "un nivel a favor alemán si 3 o más unidades US eliminadas"
+  }
+ },
+ "T3_armor_overrun": {
+  "mapa": "igual que el 2",
+  "inicio": "0800",
+  "fin": "0900",
+  "turns": 4,
+  "artilleria": null,
+  "US": "I&R/16 (un pelotón) en C15.30",
+  "alemán": "2/T130/Pz Lehr a ≤4 de C6.25",
+  "refuerzos": null,
+  "reglas": [
+   "9.0",
+   "13.0",
+   "15.0"
+  ],
+  "victoria": {
+   "US": "evitar la condición alemana y destruir al menos un carro",
+   "alemán": "destruir la unidad US",
+   "empate": "ninguno cumple"
+  }
+ },
+ "T4_forward_observer": {
+  "mapa": "D31.35 a D31.25 a D51.25 a D31.35 inclusive",
+  "inicio": "0800",
+  "fin": "0900",
+  "turns": 4,
+  "artilleria": {
+   "US": "1/62 Arm FA Bn (8x155mm), munición 15 HE, sin called fire delay",
+   "alemán": null
+  },
+  "US": "observador no visto (fuera del mapa) en D40.30",
+  "alemán": "1/1/915 a ≤1 de D35.27",
+  "refuerzos": null,
+  "reglas": [
+   "9.0",
+   "10.0",
+   "11.0"
+  ],
+  "victoria": {
+   "US": "destruir 6 o más pasos alemanes o … (continuación no recuperada en la extracción)"
+  }
+ },
+ "T5_minefield_assault": {
+  "mapa": "A47.25 a A47.15 a A41.15 a A47.25 inclusive",
+  "inicio": "0700",
+  "fin": "1100",
+  "turns": 13,
+  "artilleria": "ninguna (opción: una batería de 6x105mm por bando con 10 HE, 3 Smoke y sin called fire delay)",
+  "US": "E/2/16, F/2/16 y 1xM(81) de H/2/16, todos al norte del Shingle",
+  "alemán": "2xPB(75), 2x PB Sqd, 3x Rocket Pit y 1xM(120) de 4/1/726: los PB en hexes de PB designados, los demás al sur de la línea de hexes xx.19 inclusive",
+  "nota": "todos los hexes de la línea de obstáculos se han sondeado y son campos de minas reales",
+  "refuerzos": null,
+  "reglas": [
+   "8.9",
+   "8.10",
+   "9.0",
+   "14.0"
+  ],
+  "victoria": {
+   "US": "crear al menos 2 brechas en campo de minas",
+   "alemán": "evitar lo anterior y destruir al menos 10 pasos US",
+   "empate": "ninguno cumple"
+  }
+ },
+ "T6_jabos": {
+  "mapa": "todo el mapa C",
+  "inicio": "0800",
+  "fin": "1000",
+  "turns": 7,
+  "artilleria": null,
+  "US": "ninguna unidad; 3x A-20 por turn armados como se quiera (ver 2.10)",
+  "alemán": "1/130/Pz Lehr en cualquier hex despejado o de pueblo del mapa C",
+  "refuerzos": null,
+  "reglas": [
+   "17.0 (también las reglas aéreas de 2.10)"
+  ],
+  "victoria": {
+   "US": "destruir 7 o más carros",
+   "alemán": "evitar lo anterior"
+  }
+ }
+}

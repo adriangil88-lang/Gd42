@@ -1,0 +1,586 @@
+[
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.2.1",
+  "from": 56,
+  "to": 57,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.2.3",
+  "from": 44,
+  "to": 45,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.2.5",
+  "from": 32,
+  "to": 33,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.2.7",
+  "from": 22,
+  "to": 23,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.2.9",
+  "from": 14,
+  "to": 15,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.3.0",
+  "from": 64,
+  "to": 65,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.3.2",
+  "from": 55,
+  "to": 56,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.3.4",
+  "from": 44,
+  "to": 45,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.3.6",
+  "from": 31,
+  "to": 32,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.3.8",
+  "from": 24,
+  "to": 25,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.3.10",
+  "from": 14,
+  "to": 15,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.4.1",
+  "from": 64,
+  "to": 65,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.4.3",
+  "from": 55,
+  "to": 56,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.4.5",
+  "from": 44,
+  "to": 45,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.4.7",
+  "from": 32,
+  "to": 33,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.4.9",
+  "from": 24,
+  "to": 25,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.5.0",
+  "from": 66,
+  "to": 67,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.5.2",
+  "from": 64,
+  "to": 65,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.5.4",
+  "from": 56,
+  "to": 57,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.5.6",
+  "from": 45,
+  "to": 46,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.5.8",
+  "from": 34,
+  "to": 35,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.5.10",
+  "from": 24,
+  "to": 25,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.6.2",
+  "from": 65,
+  "to": 66,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.6.4",
+  "from": 62,
+  "to": 63,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.6.6",
+  "from": 52,
+  "to": 53,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.6.8",
+  "from": 43,
+  "to": 44,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.6.10",
+  "from": 32,
+  "to": 33,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.7.3",
+  "from": 65,
+  "to": 66,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.7.5",
+  "from": 62,
+  "to": 63,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.7.7",
+  "from": 53,
+  "to": 54,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.7.9",
+  "from": 44,
+  "to": 45,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.8.3",
+  "from": 65,
+  "to": 66,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.8.5",
+  "from": 63,
+  "to": 64,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.8.7",
+  "from": 56,
+  "to": 57,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.8.9",
+  "from": 52,
+  "to": 53,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.9.4",
+  "from": 65,
+  "to": 66,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.9.6",
+  "from": 63,
+  "to": 64,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.9.8",
+  "from": 56,
+  "to": 57,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.9.10",
+  "from": 52,
+  "to": 53,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_success_table.base_number_to_roll_one_die.Partly Protective/Protective",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_success_table.modifiers.0.mod",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_success_table.modifiers.2.mod",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_point_fire_table.modifiers.0.mod",
+  "from": -2,
+  "to": -1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_point_fire_table.modifiers.2.mod",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.0",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.2",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.4",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.6",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.8",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.10",
+  "from": 11,
+  "to": 12,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.12",
+  "from": 13,
+  "to": 14,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.modifiers_column_shifts.1.shift",
+  "from": -2,
+  "to": -1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.modifiers_column_shifts.3.shift",
+  "from": -4,
+  "to": -3,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.modifiers_column_shifts.5.shift",
+  "from": -2,
+  "to": -1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.starting_column_if_not_otherwise_given.US",
+  "from": 11,
+  "to": 12,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.starting_column_if_not_otherwise_given.Other",
+  "from": 9,
+  "to": 10,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_point_fire.modifiers.0.mod",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_point_fire.modifiers.2.mod",
+  "from": -1,
+  "to": 0,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_point_fire.modifiers.4.mod",
+  "from": -1,
+  "to": 0,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.base_number_2d6.Billiard or Open.one_hex_range",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "at_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.base_number_2d6.Partly Protective.one_hex_range",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "at_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.base_number_2d6.Protective.one_hex_range",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "at_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.modifiers.1.mod",
+  "from": -3,
+  "to": -2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.modifiers.3.mod",
+  "from": -2,
+  "to": -1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.modifiers.5.mod",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.range_columns_hexes.0",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.range_columns_hexes.2",
+  "from": 2,
+  "to": 3,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.range_columns_hexes.4",
+  "from": 4,
+  "to": 5,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.range_columns_hexes.6",
+  "from": 8,
+  "to": 9,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.base_range_by_target_type.Area target (A-target) / AT gun",
+  "from": 3,
+  "to": 4,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.base_range_by_target_type.Vehicle, Carrier",
+  "from": 8,
+  "to": 9,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_target.1.shift",
+  "from": -1,
+  "to": 0,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_target.3.shift",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "errata_oracle.js"
+ }
+]

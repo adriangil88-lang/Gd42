@@ -1,0 +1,242 @@
+[
+ {
+  "file": "grid_zones.json",
+  "path": "zones.A.path.0.0",
+  "from": 50,
+  "to": 51,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.A.path.1.0",
+  "from": 797,
+  "to": 798,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.A.path.2.0",
+  "from": 1400,
+  "to": 1401,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.A.path.3.1",
+  "from": 460,
+  "to": 461,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.A.path.4.1",
+  "from": 703,
+  "to": 704,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.A.path.6.0",
+  "from": 4127,
+  "to": 4128,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.A.path.7.0",
+  "from": 50,
+  "to": 51,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.A.x0",
+  "from": -54,
+  "to": -53,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.A.par",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.B.path.0.1",
+  "from": 3427,
+  "to": 3428,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.B.path.2.0",
+  "from": 7199,
+  "to": 7200,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.B.path.3.0",
+  "from": 6660,
+  "to": 6661,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.B.path.4.1",
+  "from": 901,
+  "to": 902,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.B.path.5.1",
+  "from": 904,
+  "to": 905,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.B.path.6.1",
+  "from": 879,
+  "to": 880,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.B.x0",
+  "from": 27,
+  "to": 28,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.B.dy",
+  "from": 93.8,
+  "to": 94.8,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.C.path.0.0",
+  "from": 49,
+  "to": 50,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.C.path.1.0",
+  "from": 47,
+  "to": 48,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.C.path.2.0",
+  "from": 4120,
+  "to": 4121,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.C.path.3.1",
+  "from": 3248,
+  "to": 3249,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.C.y0",
+  "from": 40,
+  "to": 41,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.C.par",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.D.path.0.1",
+  "from": 3434,
+  "to": 3435,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.D.path.1.1",
+  "from": 6699,
+  "to": 6700,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.D.path.3.0",
+  "from": 8280,
+  "to": 8281,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.D.x0",
+  "from": 28,
+  "to": 29,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "zones.D.hOff",
+  "from": -50,
+  "to": -49,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "counts.A",
+  "from": 1513,
+  "to": 1514,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ },
+ {
+  "file": "grid_zones.json",
+  "path": "counts.C",
+  "from": 1725,
+  "to": 1726,
+  "killed": true,
+  "by": "omaha_pixels_oracle.js"
+ }
+]

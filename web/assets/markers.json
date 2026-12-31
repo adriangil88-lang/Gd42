@@ -1,0 +1,652 @@
+{
+ "_meta": {
+  "count": 49,
+  "note": "Markers (MISC, Referee) are not game Units: no stats, excluded from pieces.json"
+ },
+ "markers": [
+  {
+   "id": "marker-artillery-flare",
+   "index": 266,
+   "name": "Artillery Flare",
+   "group": "MISC",
+   "function": "illumination",
+   "description": "Artillery Flare / Illum marker; number 5 = illuminated radius 5 hexes (26.2b)",
+   "usage": "Placed by Illum mission; removed in Clean Up (26.2c)",
+   "images": [
+    "art-flare.png"
+   ]
+  },
+  {
+   "id": "marker-mortar-flare",
+   "index": 267,
+   "name": "Mortar Flare",
+   "group": "MISC",
+   "function": "illumination",
+   "description": "Mortar Flare / Illum marker; number 3 = radius 3 hexes (26.2b)",
+   "usage": "Mortar/IG Illum; removed at start of owner Action Phase of next turn (26.2c)",
+   "images": [
+    "misc_mortar-flare_b.png"
+   ]
+  },
+  {
+   "id": "marker-artillery-smoke",
+   "index": 268,
+   "name": "Artillery smoke",
+   "group": "MISC",
+   "function": "smoke",
+   "description": "Artillery Smoke marker (18.5c / Smoke rules 19.0)",
+   "usage": "",
+   "images": [
+    "misc_Artsmoke_b.png"
+   ]
+  },
+  {
+   "id": "marker-mortar-smoke",
+   "index": 269,
+   "name": "Mortar smoke",
+   "group": "MISC",
+   "function": "smoke",
+   "description": "Mortar/Infantry Gun Smoke marker (24.3c, 24.5a)",
+   "usage": "",
+   "images": [
+    "mortar-smoke.png"
+   ]
+  },
+  {
+   "id": "marker-dug-in",
+   "index": 270,
+   "name": "Dug In",
+   "group": "MISC",
+   "function": "status",
+   "description": "Dug-In status marker; flips: not-dug-in (crossed shovel, images[0]) <-> DUG-IN (images[1])",
+   "usage": "Dug-in/entrenchment status of a unit/stack",
+   "images": [
+    "misc_not-dug-in_b.png",
+    "dug-in.png"
+   ]
+  },
+  {
+   "id": "marker-impulse-1",
+   "index": 271,
+   "name": "Impulse 1",
+   "group": "MISC",
+   "function": "sequence",
+   "description": "Vehicle Impulse marker; flips Impulse 2 (images[0]) <-> Impulse 1 (images[1])",
+   "usage": "Vehicle Impulses (Action Phase); 1 and 2 sides",
+   "images": [
+    "impulse-2.png",
+    "impulse-1.png"
+   ]
+  },
+  {
+   "id": "marker-minefield",
+   "index": 272,
+   "name": "Minefield",
+   "group": "MISC",
+   "function": "terrain",
+   "description": "Minefield marker; flips Breached Minefield (images[0]) <-> Minefield (images[1])",
+   "usage": "Minefields (21.0); breach by Infantry",
+   "images": [
+    "misc_mine-breached_b.png",
+    "minefield.png"
+   ]
+  },
+  {
+   "id": "marker-bridge",
+   "index": 273,
+   "name": "Bridge",
+   "group": "MISC",
+   "function": "terrain",
+   "description": "Bridge marker; flips Repaired (images[0]) <-> Destroyed (images[1])",
+   "usage": "Bridge status (Engineers repair / demolition)",
+   "images": [
+    "misc_Bridge-rep_b.png",
+    "misc_bridge-dest_f.png"
+   ]
+  },
+  {
+   "id": "marker-smoke-2",
+   "index": 274,
+   "name": "Smoke 2",
+   "group": "MISC",
+   "function": "smoke",
+   "description": "Smoke density marker: Smoke 1 (images[0]) / Smoke 2 (images[1])",
+   "usage": "Smoke hex marker with density 1 or 2 (prop \"smoke\")",
+   "images": [
+    "misc_smoke-1_b.png",
+    "smoke-2.png"
+   ]
+  },
+  {
+   "id": "marker-step-loss-1",
+   "index": 275,
+   "name": "Step Loss 1",
+   "group": "MISC",
+   "function": "step_loss",
+   "description": "Step Loss marker 1..4 (images misc_steploss-1..4 cycle); placed under a unit to record lost steps (3.3, 10.0)",
+   "usage": "Step losses on multi-step counters",
+   "images": [
+    "misc_steploss-1.png",
+    "misc_steploss-2.png",
+    "misc_steploss-3.png",
+    "misc_steploss-4.png"
+   ]
+  },
+  {
+   "id": "marker-suppressed",
+   "index": 276,
+   "name": "Suppressed",
+   "group": "MISC",
+   "function": "status",
+   "description": "Suppressed / Paralyzed marker; flips Paralyzed (images[0]) <-> Suppressed (images[1])",
+   "usage": "Unit status after fire (Suppressed, Paralyzed, 10.x/11.x)",
+   "images": [
+    "misc_paralized_b.png",
+    "suppressed.png"
+   ]
+  },
+  {
+   "id": "marker-target-hex",
+   "index": 277,
+   "name": "Target Hex",
+   "group": "MISC",
+   "function": "aid",
+   "description": "Target Hex marker (crosshair)",
+   "usage": "Marks target of fire/artillery",
+   "images": [
+    "target-hex.png"
+   ]
+  },
+  {
+   "id": "marker-clear-turn",
+   "index": 278,
+   "name": "Clear Turn",
+   "group": "MISC",
+   "function": "turn_track",
+   "description": "Clear Turn marker (weather: clear)",
+   "usage": "Turn Record Track weather marker",
+   "images": [
+    "clear-turn.png"
+   ]
+  },
+  {
+   "id": "marker-snow-turn",
+   "index": 279,
+   "name": "Snow Turn",
+   "group": "MISC",
+   "function": "turn_track",
+   "description": "Snow Turn marker (weather: snow)",
+   "usage": "Turn Record Track weather marker",
+   "images": [
+    "snow-turn.png"
+   ]
+  },
+  {
+   "id": "marker-day",
+   "index": 280,
+   "name": "Day",
+   "group": "MISC",
+   "function": "turn_track",
+   "description": "Day marker (daylight turn)",
+   "usage": "Turn Record Track day/night marker (UNCERTAIN: only Day face present in module)",
+   "images": [
+    "day.png"
+   ]
+  },
+  {
+   "id": "marker-ktx",
+   "index": 281,
+   "name": "KTX",
+   "group": "MISC",
+   "function": "generic",
+   "description": "KTX: large coloured X marker, 9 colours cycled (black, blue, brown, gray, green, pink, purple, red, yellow)",
+   "usage": "Generic player marker; exact rules use UNCERTAIN (not in rules; likely helper marker)",
+   "images": [
+    "black_KTX75.png",
+    "blue_KTX75.png",
+    "brown_KTX75.png",
+    "gray_KTX75.png",
+    "green_KTX75.png",
+    "pink_KTX75.png",
+    "purple_KTX75.png",
+    "red_KTX75.png",
+    "yellow_KTX75.png"
+   ]
+  },
+  {
+   "id": "marker-small-marker",
+   "index": 282,
+   "name": "Small Marker",
+   "group": "MISC",
+   "function": "generic",
+   "description": "Small Marker 20x20 coloured square, 8 colours cycled (black, blue, brown, green, purple, red, white, yellow)",
+   "usage": "Generic helper marker",
+   "images": [
+    "black20x20.png",
+    "blue20x20.png",
+    "brown20x20.png",
+    "green20x20.png",
+    "purple20x20.png",
+    "red20x20.png",
+    "white20x20.png",
+    "yellow20x20.png"
+   ]
+  },
+  {
+   "id": "marker-german-fire",
+   "index": 283,
+   "name": "German Fire",
+   "group": "MISC",
+   "function": "fire_status",
+   "description": "German Fire marker: FIRED (images[0]) <-> FIRING (images[1])",
+   "usage": "Fired marker (2.0-ACT; 11.x); Firing = unit currently firing in the Action Phase",
+   "images": [
+    "germ_fired.png",
+    "germ_firing.png"
+   ]
+  },
+  {
+   "id": "marker-soviet-fire",
+   "index": 284,
+   "name": "Soviet Fire",
+   "group": "MISC",
+   "function": "fire_status",
+   "description": "Soviet Fire marker: FIRED (images[0]) <-> FIRING (images[1])",
+   "usage": "Fired marker (as German)",
+   "images": [
+    "sov_fired.png",
+    "sov_firing.png"
+   ]
+  },
+  {
+   "id": "referee-german-20mm-aa",
+   "index": 285,
+   "name": "German 20mm AA",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_20mmAA.png"
+   ]
+  },
+  {
+   "id": "referee-german-37mm-at",
+   "index": 286,
+   "name": "German 37mm AT",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_37mmAT.png"
+   ]
+  },
+  {
+   "id": "referee-german-50mm-at",
+   "index": 287,
+   "name": "German 50mm AT",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_50mmAT.png"
+   ]
+  },
+  {
+   "id": "referee-german-75mm-at",
+   "index": 288,
+   "name": "German 75mm AT",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_75mmAT.png"
+   ]
+  },
+  {
+   "id": "referee-german-75mm-ig",
+   "index": 289,
+   "name": "German 75mm IG",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_75mmIG.png"
+   ]
+  },
+  {
+   "id": "referee-german-76-2mm-at",
+   "index": 290,
+   "name": "German 76.2mm AT",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_76-2mmAT.png"
+   ]
+  },
+  {
+   "id": "referee-german-81mm-mrt",
+   "index": 291,
+   "name": "German 81mm Mrt",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_81mm.png"
+   ]
+  },
+  {
+   "id": "referee-german-88mm-aa",
+   "index": 292,
+   "name": "German 88mm AA",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_88mmAA.png"
+   ]
+  },
+  {
+   "id": "referee-german-150mm-art",
+   "index": 293,
+   "name": "German 150mm Art",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_150mm_Art.png"
+   ]
+  },
+  {
+   "id": "referee-german-150mm-ig",
+   "index": 294,
+   "name": "German 150mm IG",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_150mmIG.png"
+   ]
+  },
+  {
+   "id": "referee-german-eng",
+   "index": 295,
+   "name": "German Eng",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_eng.png"
+   ]
+  },
+  {
+   "id": "referee-german-inf",
+   "index": 296,
+   "name": "German Inf",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_inf.png"
+   ]
+  },
+  {
+   "id": "referee-german-marder-ii",
+   "index": 297,
+   "name": "German Marder II",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_mard-II.png"
+   ]
+  },
+  {
+   "id": "referee-german-mg",
+   "index": 298,
+   "name": "German MG",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_mg.png"
+   ]
+  },
+  {
+   "id": "referee-german-pziv",
+   "index": 299,
+   "name": "German PzIV",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_Pz-IV.png"
+   ]
+  },
+  {
+   "id": "referee-german-sdkfz-6-2",
+   "index": 300,
+   "name": "German Sdkfz 6/2",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_sdkfz-6-2.png"
+   ]
+  },
+  {
+   "id": "referee-german-ski",
+   "index": 301,
+   "name": "German Ski",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_ski.png"
+   ]
+  },
+  {
+   "id": "referee-german-stug-iii",
+   "index": 302,
+   "name": "German StuG III",
+   "group": "Referee",
+   "side": "german",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "germ_Stug-III.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-45mm-at",
+   "index": 303,
+   "name": "Soviet 45mm AT",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_45mmAT.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-76-2mm-ig",
+   "index": 304,
+   "name": "Soviet 76.2mm IG",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_76-2mm_IG.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-76-2mm-at",
+   "index": 305,
+   "name": "Soviet 76.2mm AT",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_76-2mmAT.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-82mm-mrt",
+   "index": 306,
+   "name": "Soviet 82mm Mrt",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_82mm_mrt.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-120mm-mrt",
+   "index": 307,
+   "name": "Soviet 120mm Mrt",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_122mm_mrt.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-inf",
+   "index": 308,
+   "name": "Soviet Inf",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_inf.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-smg",
+   "index": 309,
+   "name": "Soviet SMG",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_smg.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-t-34",
+   "index": 310,
+   "name": "Soviet T-34",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_T-34.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-kv-1",
+   "index": 311,
+   "name": "Soviet KV-1",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_KV-1.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-mg",
+   "index": 312,
+   "name": "Soviet MG",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_mg.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-t-60",
+   "index": 313,
+   "name": "Soviet T-60",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_T-60.png"
+   ]
+  },
+  {
+   "id": "referee-soviet-t-70",
+   "index": 314,
+   "name": "Soviet T-70",
+   "group": "Referee",
+   "side": "soviet",
+   "function": "unit_type_silhouette",
+   "description": "Blank unit-type counter (art + type label, no stats, no ID band, prototype \"marker\"/\"gerblank\")",
+   "usage": "Placeholder showing only the unit TYPE (hidden/unidentified unit or referee dummy); purpose UNCERTAIN (not mentioned in rules summaries; fog of war 1.5 says stacks are public)",
+   "images": [
+    "sov_T-70.png"
+   ]
+  }
+ ]
+}

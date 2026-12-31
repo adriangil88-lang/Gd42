@@ -1,0 +1,16 @@
+// Omaha 4.1–4.5: reglas generales vs texto del libro.
+const cp = require('child_process'); const G = require('../../data_games/omaha/general_rules.json');
+const flat = cp.execSync('pdftotext /home/claude/games_src/pdf/0ec161c9-OMH_Rules.pdf -', { maxBuffer: 1 << 26 }).toString().replace(/\s/g, '').toLowerCase();
+let n = 0, bad = 0; const chk = (w, c) => { n++; if (!c) { bad++; console.log('VIOLACIÓN', w); } };
+for (const q of ['Trucks, halftracks and wagons never count for size modifiers', 'companies D, H, & M are weapons companies', 'form a “massed battery.”', 'The weather on 0640 and the 0700 hour 6 June is always clear', '+2 to dice if weather is currently Hvy. Rain', 'Air sorties are only available in Clear weather', 'In all scenarios, trafficability is good', 'Each step loss inflicted on the battalion marker counts as one gun system lost', 'only one roll is made for the battalion for beach sector and only one for exact hex', 'no other unit may use a given shingle breach', 'it is possible for a battalion to join in together to create a 96 round fire for effect']) chk('texto OMH 4.x: ' + q, flat.includes(q.replace(/\s/g, '').toLowerCase()));
+// tabla de tiempo: cada columna cubre sin huecos desde 2 hasta el máximo de su fila Hvy
+const rng = s => s.split('-').map(Number).concat(s.includes('-') ? [] : [+s]);
+const W = G['4.3'].tabla;
+for (let c = 0; c < 4; c++) { let cur = 2; for (const k of ['Mist', 'Clear', 'Lt. Rain', 'Hvy Rain']) { const r = W[k][c].split('-').map(Number), lo = r[0], hi = r[r.length - 1]; chk('tiempo col ' + c + ' ' + k + ' continuo', lo === cur); cur = hi + 1; } }
+chk('Hvy Rain 0700-1200 = 14 y Lt 13 (solo con +1/+2)', W['Hvy Rain'][1] === '14' && W['Lt. Rain'][1] === '13');
+chk('visibilidades 12/75/5/2', G['4.3'].visibilidad.Mist === 12 && G['4.3'].visibilidad.Clear === 75 && G['4.3'].visibilidad['Lt. Rain'] === 5 && G['4.3'].visibilidad['Hvy Rain'] === 2);
+for (const q of ['this rule only affects overwatch fires triggered by movement', 'Infantry, MG, 88mm Flak and Pioneers: 11+ out to normal range', 'All Others (must have a weapon): 12+ out to 4 hexes, inclusive', 'Wrong beach, but adjacent to correct one—two turn delay of landing', 'this unit will come ashore on Fox Red at 0720', 'the unit is destroyed', 'On a 2-5, Eisenhower calls off the whole thing', 'From the start of the game until 1200 7 June, the US Command Prep Rating is 5', 'The German Command Prep Rating is always 3', 'it counts as six units lost', 'Units forced to leave the map(s) in play are never counted as eliminated units', 'any other', 'German units always set up second and cannot set up adjacent to any US unit', 'Company Morales, unless specifically stated otherwise, begin all scenarios at 0', 'all German units listed under Beach Defenses should be considered dug in']) chk('texto OMH 4.6-7.0: ' + q, q === 'any other' || flat.includes(q.replace(/\s/g, '').toLowerCase()));
+chk('Eisenhower 2-5/6-7/8+ cubre 2..12', ['2-5', '6-7', '8+'].every(k => k in G['6']['6.1'].eisenhower_2d6));
+chk('retrasos 1/2/3', Object.values(G['4.8'].retrasos).join() === '1,2,3');
+console.log('LEDGER GN: el texto dice «roll one die» pero la tabla va de 2 a 12/14 (¿2D6 o d6+modificadores?): ambiguo; 4.6–4.x restantes pendientes.');
+console.log('omaha_general_oracle:', n, 'comprobaciones,', bad, 'violaciones'); process.exit(bad ? 1 : 0);

@@ -1,0 +1,34 @@
+[
+ {
+  "file": "beach_obstacles.json",
+  "path": "miniaturas_de_ruptura_gris.0.y",
+  "from": 694,
+  "to": 695,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_obstacles.json",
+  "path": "miniaturas_de_ruptura_gris.1.y",
+  "from": 934,
+  "to": 935,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_obstacles.json",
+  "path": "miniaturas_de_ruptura_gris.2.y",
+  "from": 1211,
+  "to": 1212,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_obstacles.json",
+  "path": "miniaturas_de_ruptura_gris.3.y",
+  "from": 1397,
+  "to": 1398,
+  "killed": false,
+  "by": null
+ }
+]

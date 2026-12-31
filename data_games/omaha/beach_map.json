@@ -1,0 +1,296 @@
+{
+ "fuente": "Map-Omaha.png (8329×6754): panel de playas del borde norte; límites de sector = barras amarillas (RGB≈247,230,93), flechas numeradas por encabezado de playa, tabla «TIDE LINES»",
+ "limites_sector_x": [
+  1198,
+  1686,
+  2173,
+  2660,
+  3151,
+  3636,
+  4120,
+  4610,
+  5097,
+  5585,
+  6072,
+  6559,
+  7046,
+  7537,
+  8024
+ ],
+ "limites_nota": "6559 y 7046 no detectados por color (oculto); se infieren por el paso regular de 487 px = 6 hexes (6×81.207); el resto detectado",
+ "sectores": [
+  "Dog Red 1",
+  "Easy Green 1",
+  "Easy Red 1",
+  "Easy Red 2",
+  "Easy Red 3",
+  "Fox Green 1",
+  "Fox Green 2",
+  "Fox Green 3",
+  "Fox Red 1",
+  "Fox Red 2",
+  "Fox Red 3",
+  "Fox Red 4",
+  "Fox Red 5",
+  "Fox Red 6",
+  "Fox Red 7",
+  "Fox Red 8"
+ ],
+ "sector_por_indice": "sector 0 = x < 1198; sector k = [límite k, límite k+1)",
+ "dispersion_d6": {
+  "Dog Red": {
+   "1": "Off Map",
+   "2": "Off Map",
+   "3": "Dog Red 1",
+   "4": "Easy Green 1",
+   "5": "Easy Red 1",
+   "6": "Easy Red 2"
+  },
+  "Easy Green": {
+   "1": "Easy Red 1",
+   "2": "Easy Red 1",
+   "3": "Easy Red 2",
+   "4": "Easy Red 3",
+   "5": "Fox Green 1",
+   "6": "Fox Green 2"
+  },
+  "Easy Red": {
+   "1": "Easy Red 2",
+   "2": "Easy Red 3",
+   "3": "Fox Green 1",
+   "4": "Fox Green 2",
+   "5": "Fox Green 3",
+   "6": "Fox Red 2"
+  },
+  "Fox Green": {
+   "1": "Fox Green 2",
+   "2": "Fox Green 3",
+   "3": "Fox Red 1",
+   "4": "Fox Red 2",
+   "5": "Fox Red 3",
+   "6": "Fox Red 4"
+  },
+  "Fox Red": {
+   "1": "Fox Red 3",
+   "2": "Fox Red 4",
+   "3": "Fox Red 5",
+   "4": "Fox Red 6",
+   "5": "Fox Red 7",
+   "6": "Fox Red 8"
+  }
+ },
+ "puntas_de_flecha_x_px": {
+  "Dog Red": [
+   null,
+   null,
+   1160,
+   1600,
+   2000,
+   2310
+  ],
+  "Easy Green": [
+   2100,
+   2100,
+   2550,
+   2940,
+   3250,
+   3680
+  ],
+  "Easy Red": [
+   2640,
+   3070,
+   3530,
+   3844,
+   4280,
+   5180
+  ],
+  "Fox Green": [
+   4060,
+   4430,
+   4800,
+   5230,
+   5651,
+   6205
+  ],
+  "Fox Red": [
+   5965,
+   6379,
+   6850,
+   7199,
+   7617,
+   8057
+  ]
+ },
+ "dispersion_nota": "los números iguales bajo una flecha (Dog Red 1-2, Easy Green 1-2) comparten destino; «Off Map»: la unidad deriva fuera del mapa",
+ "tide_lines": {
+  "1": [
+   "0500",
+   "1700"
+  ],
+  "2": [
+   "0400",
+   "0600",
+   "1600",
+   "1800"
+  ],
+  "3": [
+   "0300",
+   "0700",
+   "1500",
+   "1900"
+  ],
+  "4": [
+   "0200",
+   "0800",
+   "1400",
+   "2000"
+  ],
+  "5": [
+   "0100",
+   "0900",
+   "1300",
+   "2100"
+  ],
+  "6": [
+   "0000",
+   "1000",
+   "1200",
+   "2200"
+  ],
+  "7": [
+   "2300",
+   "1100"
+  ]
+ },
+ "tide_lines_nota": "cada hora del día pertenece a una sola línea de marea 1–7 (la línea se dibuja en el mapa como contorno bajo el agua); posición de cada línea en hexes sin leer del mapa",
+ "columnas_por_sector": {
+  "Dog Red 1": [
+   "A09",
+   "A10",
+   "A11",
+   "A12",
+   "A13",
+   "A14"
+  ],
+  "Easy Green 1": [
+   "A15",
+   "A16",
+   "A17",
+   "A18",
+   "A19",
+   "A20"
+  ],
+  "Easy Red 1": [
+   "A21",
+   "A22",
+   "A23",
+   "A24",
+   "A25",
+   "A26"
+  ],
+  "Easy Red 2": [
+   "A27",
+   "A28",
+   "A29",
+   "A30",
+   "A31",
+   "A32"
+  ],
+  "Easy Red 3": [
+   "A33",
+   "A34",
+   "A35",
+   "A36",
+   "A37",
+   "A38"
+  ],
+  "Fox Green 1": [
+   "A39",
+   "A40",
+   "A41",
+   "A42",
+   "A43",
+   "A44"
+  ],
+  "Fox Green 2": [
+   "A45",
+   "A46",
+   "A47",
+   "A48",
+   "A49",
+   "A50"
+  ],
+  "Fox Green 3": [
+   "B01",
+   "B02",
+   "B03",
+   "B04",
+   "B05",
+   "B06"
+  ],
+  "Fox Red 1": [
+   "B07",
+   "B08",
+   "B09",
+   "B10",
+   "B11",
+   "B12"
+  ],
+  "Fox Red 2": [
+   "B13",
+   "B14",
+   "B15",
+   "B16",
+   "B17",
+   "B18"
+  ],
+  "Fox Red 3": [
+   "B19",
+   "B20",
+   "B21",
+   "B22",
+   "B23",
+   "B24"
+  ],
+  "Fox Red 4": [
+   "B25",
+   "B26",
+   "B27",
+   "B28",
+   "B29",
+   "B30"
+  ],
+  "Fox Red 5": [
+   "B31",
+   "B32",
+   "B33",
+   "B34",
+   "B35",
+   "B36"
+  ],
+  "Fox Red 6": [
+   "B37",
+   "B38",
+   "B39",
+   "B40",
+   "B41",
+   "B42"
+  ],
+  "Fox Red 7": [
+   "B43",
+   "B44",
+   "B45",
+   "B46",
+   "B47",
+   "B48"
+  ],
+  "Fox Red 8": [
+   "B49",
+   "B50",
+   "B51"
+  ]
+ },
+ "regla_hex_de_desembarco": "dado d (1–6) elige la d-ésima columna del sector de oeste a este (figura de OMH p.6: 1 a la izquierda); el hex es el de la línea de marea vigente en esa columna (tide_columns.json, hex_por_linea[n-1]); Fox Red 8 tiene 3 columnas y los dados valen 1-2, 3-4, 5-6 (rótulos del mapa); Dog Red 1 son las columnas A09–A14",
+ "lineas_marea_imagen": "línea 1 = costa (azul oscuro, marea baja); líneas 2–7 = los 6 contornos azul claro de mar a tierra; la línea n es la de las horas listadas en tide_lines[n]",
+ "tide_columns_archivo": "data_games/omaha/tide_columns.json (generado por tools/tcs_games/omh_tide.py; 24 de 93 columnas interpoladas entre columnas vecinas por contornos cortados por etiquetas/flechas)"
+}

@@ -1,0 +1,242 @@
+[
+ {
+  "file": "grid.json",
+  "path": "hexes.A04.32.1",
+  "from": 322.9,
+  "to": 323.9,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.A10.24.1",
+  "from": 1072.5,
+  "to": 1073.5,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.A16.06.1",
+  "from": 2759.2,
+  "to": 2760.2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.A23.11.0",
+  "from": 1895,
+  "to": 1896,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.A30.06.0",
+  "from": 2463.4,
+  "to": 2464.4,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.A38.20.1",
+  "from": 1447.4,
+  "to": 1448.4,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.A46.23.1",
+  "from": 1166.2,
+  "to": 1167.2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.B04.24.1",
+  "from": 1259.4,
+  "to": 1260.4,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.B12.27.0",
+  "from": 5061.9,
+  "to": 5062.9,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.B19.04.0",
+  "from": 5630.3,
+  "to": 5631.3,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.B27.08.1",
+  "from": 2807.1,
+  "to": 2808.1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.B35.06.1",
+  "from": 2994.7,
+  "to": 2995.7,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.B43.05.1",
+  "from": 3088.5,
+  "to": 3089.5,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.B51.14.0",
+  "from": 8228.9,
+  "to": 8229.9,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.C06.08.0",
+  "from": 513.2,
+  "to": 514.2,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.C12.04.1",
+  "from": 6137,
+  "to": 6138,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.C19.34.1",
+  "from": 3369.9,
+  "to": 3370.9,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.C25.29.1",
+  "from": 3838.9,
+  "to": 3839.9,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.C31.24.0",
+  "from": 2543.4,
+  "to": 2544.4,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.C37.19.0",
+  "from": 3030.7,
+  "to": 3031.7,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.C43.15.1",
+  "from": 5152.1,
+  "to": 5153.1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.C49.10.1",
+  "from": 5621.1,
+  "to": 5622.1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.D05.04.1",
+  "from": 6371.5,
+  "to": 6372.5,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.D12.31.0",
+  "from": 5062.9,
+  "to": 5063.9,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.D18.26.0",
+  "from": 5550.1,
+  "to": 5551.1,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.D24.22.1",
+  "from": 4636.2,
+  "to": 4637.2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.D30.17.1",
+  "from": 5105.2,
+  "to": 5106.2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.D36.12.1",
+  "from": 5574.2,
+  "to": 5575.2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.D42.07.0",
+  "from": 7499.1,
+  "to": 7500.1,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ },
+ {
+  "file": "grid.json",
+  "path": "hexes.D48.02.0",
+  "from": 7986.3,
+  "to": 7987.3,
+  "killed": true,
+  "by": "omaha_grid_oracle.js"
+ }
+]

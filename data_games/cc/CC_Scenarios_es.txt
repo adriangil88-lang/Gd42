@@ -1,0 +1,1448 @@
+Multi-Man Publishing, Inc.                                            Canadian Crucible: Brigade Fortess at Norrey
+
+
+
+
+Diseño del juego: Larry Brien              Junio (Día D+2). La 7ª Brigada de la 3ª             targets en las tablas Spotting Range Table
+Diseño de la Serie: Dean N. Essig          División de infantería canadiense estaba            y Sortie Success Table. No hay efectos
+Desarrollo: Lee Forrester                  atrincherada en sus objetivos del Día D.            adicionales en la tabla Fire Table.
+Playtesting y edición: Perry Andrus,       Conscientes de la estrepitosa derrota que
+                                                                                               1.1.e El río Mue. Al norte de la vía fé-
+Kevin Ankoviak, William Barnett-Lewis,     la 9ª Brigada había sufrido el día anterior a
+                                                                                               rrea (60.17/61.18), el río Mue está rodeado
+Art Brochet, Larry Davidson, Carl Fung,    manos de la Hitlerjugend, la 7ª Brigada
+                                                                                               por taludes abruptos cubiertos por arbustos
+Laurent Guenette, Ethan McKinney, Rick     preparó una fortaleza alrededor de Brette-
+                                                                                               espesos, plantaciones de setos y muros.
+McKown, Hans Korting, Vincent              ville, Norrey y Putot. Los soldados del Re-
+                                                                                               Sólo las unidades de infantería y MG pue-
+Lefavrais, Lee Misselbrook, John Mundie,   gina Rifles y del Royal Winninpeg Rifles,
+                                                                                               den atravesar esta tipo de terreno al coste
+Dirk Naish, Kevin Sharp, Mike              aún no recuperados de sus pérdidas del
+                                                                                               de todo su factor de movimiento (deben
+Traynor, Jay White.                        Día D, esperaban el inevitable encuentro
+                                                                                               comenzar su Fase de Acción adyacentes y
+Gráficos playtesting,: Hans Kishel,        con los granaderos de la 12ª SS División
+                                                                                               en modo movimiento). Las unidades for-
+François Vander Meulen.                    Panzer. Los canadienses deben aguantar la
+                                                                                               zadas a retirarse atravesando este tipo de
+Gráficos: Niko Eskubi.                     delgada línea roja a toda costa, ya que fa-
+                                                                                               terreno quedarán eliminadas.
+Traducción: warrafael                      llar en el empeño podría resultar en un se-
+                                           rio revés que afectaría al calendario de la              Al sur de la vía férrea, el Mue es más
+     Investigación: Nuestro agradecimien- invasión y a tornar la iniciativa a manos de         bien un riachuelo y puede atravesarse con
+to a Stan Medland y Lorne Hanson (que los alemanes.                                            costes de movimiento adicionales mostra-
+estuviron allí y lucharon con el 3º AT                                                         dos en la tabla Terrain Effect Chart.
+Regt), a Mike Bechthold, John Mundie 1.0 Reglas específicas                                    1.1.f Cortadas de vía férrea. Las cor-
+and Mike Traynor por su ayuda en el pro- comunes                                               tadas por donde pasa la vía férrea en Ca-
+yecto. Nuestro agradecimiento especial va                                                      nadian Crucible no son terriblemente pro-
+también a tantos aquellos cuya devoción al 1.1 Notas sobre el terreno                          fundas, pero fueron obstáculos para el mo-
+detalle fueron clave a la hora de hacer de                                                     vimiento de vehículos. Sólo pueden entrar
+                                           1.1.a Curvas de nivel intermedias. Las
+este proyecto un producto pulido; Rick                                                         en un hex de cortada de vía férrea los A-
+                                           curvas de nivel punteadas no afectan al
+McKown, Carl Fung, Perry Andrus, Hans                                                          targets que se muevan a pie. Las otras uni-
+                                           movimiento, pero se usan para determinar
+Hishel, Vincent Lefavrais, Laurent Guene-                                                      dades pueden entrar o salir de dichos
+                                           la altura.
+tte, Larry Davidson, Ethan McKinney, Art                                                       hexes usando el movimiento por carretera.
+Brochet y Jay White. Por supuesto, este 1.1.b Cráteres. Los cráteres no tienen                      Los hexes con cortadas de vía férrea se
+proyecto nunca hubiera salido sin la ayuda efectos en el juego y sólo muestran la lo-          tratan como terreno Parcialmente Protector
+maestra de Lee Forrester para coordinar calización del bombardeo naval que tuvo                para los A-targets. Todas las demás unida-
+todo. Lee me ha tenido que aguantar a lugar en el Día D, como se observó por fo-               des (incluyendo los A-targets que entren al
+base de bien, pero todavía puedo conside- tos aéreas.                                          hex moviendo por carretera) ignoran las
+rarle amigo mío.                                                                               cortadas y usan con normalidad otros te-
+                                           1.1.c Carreteras con arboles. Los
+     Dedicatoria: A Stan Medland, Lorne                                                        rrenos del hex.
+                                           hexes con líneas de arboles a lo largo de la
+Hanson, en recuerdo de Charles Martin y
+                                           carretera son Terreno Abierto y no blo-             1.1.g Terraplenes de vía férrea. Los te-
+de todos aquellos que estuvieron allí en
+                                           quean la LdV. Cualquier fuego de tiro ten-          rraplenes de la vía férrea tienen los si-
+nombre de la libertad. También a mis hijos
+                                           so a dicho hex o que atraviese los símbo-           guientes efectos en adición a sus conse-
+Justine, Harrison y Adam, de los que espe-
+                                           los de los árboles incurre en una penaliza-         cuencias sobre la LdV:
+ro que nunca tengan que hacer el mismo
+                                           ción de -1 por cada hex de dicho tipo apli-         (a) Los eventos de fuego de cobertura ba-
+sacrificio.
+                                           cable en la tabla Fire Table.                       sados en movimiento se asume que ocu-
+                                         1.1.d Trigales. El área del mapa estaba               rren en el terraplén y no en el centro del
+Introducción                                                                                   hex; esto es una excepción a la regla TCS
+                                         cubierta con extensos trigales que ayuda-
+    La batalla de tres días representada ron a ocultar los movimientos alemanes.               v4.01 15.2.b.
+aquí, a la que los alemanes denominaron Tratar los hexágonos Terreno Abierto                   (b) Cualquier unidad en un hex de terra-
+primera batalla de Caen, empezó el 8 de como Parcialmente Protector para los A-                plén se considera siempre que está sobre el
+
+
+Página 1       Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                             Canadian Crucible: Brigade Fortess at Norrey
+
+terraplén. (Excepción: cuando se use mo-        1.2       Artillería                            anotadas siempre producen un marcador
+vimiento por carretera por un túnel para                                                        Humo.
+pasar por debajo del terraplén; ver CC          1.2.a Terminología. Para las unidades
+                                                                                                1.2.c Fuego a demanda. Para efectuar
+[1.1.h]).                                       canadienses y británicas, el término “regi-
+                                                                                                una misión de artillería normal (esto es, no
+(c) Los vehículos tratan a los hexes de te-     miento” es equivalente al de “batallón” a
+                                                                                                pre-anotada), una formación de artillería
+rraplén como terreno “Mesa de Billar”           todos los efectos.
+                                                                                                deben estar en una hoja de operaciones
+(Billiard Table) a efectos de combate. La       1.2.b Fuego pre-anotado. Ambos juga-            implementada. Sólo las unidades de la
+infantería y armas pesadas los tratan como      dores pueden asignar su artillería disponi-     misma hoja implementada que la artillería
+Terreno Abierto a efectos de combate.           ble para disparar fuego pre-anotado en lu-      pueden observar para aquella. Los batallo-
+(d) Las unidades que se muevan con rue-         gar de las misiones normales de artillería      nes y regimientos de artillería cuentan
+das sólo pueden entrar y salir del hex de       descritas en TCS v4.01 18.0. En ciertos es-     como un elemento para el tamaño de la
+terraplén por carretera.                        cenarios, antes de que desplieguen los ju-      hoja, pero no cuentan a la hora de obtener
+1.1.h Túneles. Las unidades que usen            gadores, se pueden planificar fuegos de         el modificador por estado mayor.
+un túnel para atravesar un terraplén deben      barrera pre-anotados para cualquier turno,
+utilizar movimiento por carretera tanto         incluido el primero. Una vez que la partida     1.3      Sucesos variables
+para entrar como para salir del hex de tú-      ha comenzado, el fuego de barrera pre-              Un cierto número de reglas se listan
+nel. Dichas unidades no pueden parar vo-        anotado debe planificarse con al menos 6        como sucesos variables en las reglas espe-
+luntariamente en el hex de túnel – a menos      horas de antelación respecto al turno en el     ciales de cada bando. Usar la tabla Varia-
+que queden suprimidas o paralizadas en          que se anota. La artillería asignada al fue-    ble Events Table (VET) en la campaña
+dicho hex, deben continuar moviendo y           go pre-anotado no puede efectuar ninguna        completa (escenario 5.7), tirando dos da-
+salir del túnel.                                otra misión de artillería hasta que se haya     dos (11..66) en los turnos de las horas
+     Los túneles son cuellos de botella         resuelto dicho fuego.                           completas después de la subfase 7) de la
+(TCS v4.01 20.1.d).                                  Para planificar un fuego pre-anotado       Fase de Mando e implementar cualquier
+     Las unidades que queden suprimidas o       durante la subfase 3) de la Fase de Avia-       resultado dictado por la VET. Utilizar tam-
+paralizadas mientras muevan por un túnel        ción y Artillería, anotar la unidad que dis-    bién la VET para los escenarios 5.1-5.4,
+se consideran que están “encima” del te-        para, la hora de comienzo, duración (1–3        aunque algunos sucesos se ignoren: ver
+rraplén de dicho hex. [ver CC 1.1.g (b)].       turnos), tipo de misión (HE, fuego conti-       cada escenario para más detalles.
+1.1.i Setos. Los lados de hex de setos          nuo, rápido, humo, de batería o batallón) y     1.4      Salir del mapa
+bloquean la LdV a menos que estén adya-         el/los hex objetivo. Una vez que se ha pla-
+                                                nificado, un fuego de barrera pre-anotado            Los jugadores pueden designar áreas
+centes hex del tirador, observador o blan-
+                                                no se puede cancelar ni modificar. Para         de entrada amigas (zonas alemanas 1–6 ,
+co. Además, la LdV para un fuego de co-
+                                                fuegos de barrera pre-anotados que duren        zonas canadienses A–D) como Puntos de
+bertura de tipo movimiento sólo puede
+                                                varios turnos, cada objetivo sucesivo debe      Reunión para las instrucciones de fallo de
+cruzar un hex de seto si el blanco está ad-
+                                                estar a 3 hexes del hex objetivo anterior.      la hoja de operaciones. Las unidades que
+yacente al tirador u observador.
+                                                     Los fuegos de barrera pre-anotados se      fallan en su hoja de operaciones pueden
+     Tanto para la localización como para                                                       salir del mapa (al coste de 1 MP) en su
+                                                resuelven en orden de iniciativa durante la
+el fuego de trayectoria tensa que cruce un                                                      zona designada. Estas unidades pueden en-
+                                                subfase 2) de la Fase de Aviación y Artille-
+lado de hex de seto, tratar a los hexes obje-                                                   trar de nuevo cuando estén en una nueva
+                                                ría de acuerdo con TCS v4.01 2.0. No se
+tivo de tipo Terreno Abierto como Parcial-                                                      hoja de operaciones implementada. Pue-
+                                                requiere observador, pero este fuego debe
+mente Protector tanto para blancos de área                                                      den entrar al mapa vía cualquier zona ami-
+                                                tirar dado por dispersión. Tirar un solo
+como blancos puntuales.                                                                         ga elegible, (1–6 para el alemán, A–D
+                                                dado y determinar la dispersión como si-
+     Si cualquier porción del lado del hex                                                      para el canadiense). Ambos jugadores pue-
+                                                gue:
+tiene el símbolo del seto, las unidades que                                                     den crear también hojas de operación de
+no sean blancos de área sólo pueden cru-                                                        tipo movimiento con una zona de entrada
+zar dicho lado de hex utilizando movi-                1–3       Sin dispersión                  amiga como objetivo.
+miento por carretera, en cuyo caso le ca-             4–5       Dispersar 1 hex                      Nota: Esta regla ofrece a ambos juga-
+rretera que cruza dicho seto es un cuello                                                       dores áreas de concentración lejos de los
+de botella (TCS 4.01 20.1.d).                         6         Dispersar 2 hexes               ataques enemigos donde reorganizarse
+1.1.j “Pizcas”. Ignorar las pizcas de                                                           para nuevas operaciones. Las unidades
+edificios y árboles que se cuelen por los           Si el resultado es dispersión, tirar un     fuera del mapa pueden recuperar moral de
+lados de hexes adyacentes a la hora de de-      segundo dado para determinar la dirección       batallón y moral de vehículos con normali-
+terminar el terreno de un hex – debe existir    de la dispersión. Para determinar si la mi-     dad y también recibir reemplazos (CC
+una presencia sustancial de una caracterís-     sión sufre corrección volver a tirar otro       5.7).
+tica en un hex para que cuente como tal (p.     dado:
+ej. un edificio completo, dos o más símbo-
+                                                                                                2.0 Reglas especiales
+los de árboles, etc.)                               1–3                Good Shoot               Canadienses
+                                                    4–6                Bad Shoot
+1.1.k Estanque. Los dos lados de hex                                                            2.1      Mando y Control
+de estanque (57.26-58.26 y 57.26-58.25)         Importante: Los fuegos de barrera pre- canadiense
+no se pueden cruzar. Tratar los hexes de        anotados alemanes están sujetos a la regla
+estanque usando las otras características       CC 3.2.a. El control de fuego artillero ale- 2.1.a Intención del Alto Mando. El co-
+de terreno.                                     mán fue un caos durante la primera parte mandante canadiense debe mantener todos
+                                                de esta batalla. Las misiones de humo pre- los CDBs para impedir que cualquier
+
+
+
+Página 2        Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                             Canadian Crucible: Brigade Fortess at Norrey
+
+contraataque alemán desbarate o revierta Apoyo de la 9ª Brigada                                 2.5.c Munición casquillo desechable.
+la invasión aliada.                          14th Field Regt RCA (105mm)                        Los canadienses introdujeron munición
+                                             19th Army Field Regiment                   RCA     experimental AT de casquillo desechable
+2.1.b Calificación de preparación. La
+                                          (105mm)                                               durante esta batalla. Cada vez que se saca
+calificación de preparación canadiense es
+                                                                                                este resultado, todos los cañones AT cana-
+de 5 desde las 0300 del 8 de Junio hasta
+                                          Apoyo artillero británico                             dienses de 6 libras tienen un factor de ata-
+las 1300 del 8 de Junio. Después de esto
+                                          79th Medium regiment RA                               que preciso P-fire de 4 en lugar de 3 du-
+baja a 4 para el resto de la partida.
+                                             108th Battery (4.5”)                               rante esta hora.
+2.2 Límites de Defensa                       109th Battery (4.5”)
+                                                                                                2.6 Cameron Highlanders
+Canadiense                                      El jugador canadiense usa la columna de         de Ottawa
+    Las líneas punteadas alrededor de No-       10 en la tabla Artillery Adjustment Table.          Los morteros del CHLO son un recur-
+rrey, Bretteville y Putot denotan los límites   2.4.a 14th y 19th Regto. El apoyo arti-         so de la división: cualquier unidad de un
+de defensa canadiense (CDB). Las unida-         llero de la 9ª Brigada (14th Field Regt.        batallón de infantería puede ser su obser-
+des canadienses deben estar dentro de un        RCA y 19th Field Regt. RCA) está dispo-         vador.
+CDB para efectuar una SFA o atrincherar-        nible para apoyar los contraataques cana-
+se.                                             dienses. Estos regimientos sólo pueden          2.7      Sherman fireflies
+    Estas restricciones se acaban a las         disparar fuego de barrera pre-anotado            Los tanques Sherman Firefly hicieron
+1700 del 9 de Junio ó cuando el jugador         (1.2.b) y sólo puede tirar a hexágonos de    su debut en el Día D y se utilizaron como
+canadiense solicite las reservas de emer-       los CDBs de Putot, Norrey o Bretteville.     puestos de mandos para secciones de 3
+gencia (CC 5.7).                                Estas misiones son automáticamente mi-       tanques. Más tarde, fueron reorganizados
+2.3 Apoyo Aéreo                                 siones HE de fuego rápido de batallón que    para dar a los Firefly más flexibilidad y
+canadiense                                      duran 3 turnos. Cada regimiento sólo pue-    proporcionar cobertura, pero eso fue una
+                                                de disparar 2 veces en el escenario de       lección aprendida en esta batalla. Además,
+     En cada hora de un turno diurno, ex-       campaña o bien por instrucciones específi-   los alemanes en este punto de la guerra no
+cepto a las 1200, 1300 y 2100, el jugador       cas de escenarios. Estos fuegos de barrera   reconocieron a los tanques Firefly como
+canadiense tira un dado para el apoyo aé-       no consumen munición.                        distintos de los Sherman normales.
+reo en la tabla Sortie Table para determi-                                                       Para simular esto, cada ficha no HQ
+                                                    Estas misiones para el 14th y el 19th
+nar el número de salidas de aviación dis-                                                    Sherman del escuadrón C, 1º de Húsares y
+                                                Regto. pueden pre-anotarse en cualquier
+ponibles. Colocar las fichas de aviones re-                                                  de Fort Garry Horse debe tener al menos
+                                                momento,pero si en el momento de la eje-
+cibidas dos turnos posteriores en el casille-                                                un Firefly de su unidad apilado junto a ella
+                                                cución no hay una hoja de operaciones de
+ro de registro de turnos. Así, si se reciben                                                 todo el rato. Además, los Firefly no pue-
+                                                ataque canadiense dirigida a recuperar el
+dos nuevas salidas a las 1400, colocarlas                                                    den elegirse como pérdidas debido al fue-
+                                                CDB donde se ha planificado el fuego, se
+en la casilla de las 1440. El jugador cana-                                                  go preciso mientras haya pasos de Sher-
+                                                convierte automáticamente en un No
+diense puede coger cualquiera de las fi-                                                     man ordinarios en el hex.
+                                                Shoot. Esto SI cuenta como una de las dos
+chas de avión y usarla durante cualquier                                                         La efectividad del cañón de 17 libras
+                                                misiones permitidas.
+Fase de Aviación y Artillería, incluyendo                                                    del Firefly contra otros blancos está des-
+la actual, hasta el turno (inclusive) cuya      2.5 Sucesos variables                        proporcionada respecto a su efectividad
+casilla ocupan las fichas. Si no se han usa-    canadienses                                  HE. Tratar a todos los carros Firefly como
+do para entonces, las salidas se pierden (se                                                 cañones AT cuando hagan fuego de área
+han quedado sin combustible y deben re-         2.5.a Soporte Naval. Cuando salga en (esto es, dividen su factor de ataque por
+gresar a la base). Esto permite al jugador      la tabla Variable Events Table, el jugador ½ , redondeando hacia arriba).
+canadiense esperar hasta una hora para uti-     canadiense recibe soporte naval. Para indi-
+lizar la aviación que recibe de la tabla Sor-   car por cuánto tiempo está disponible di- 2.8 Refuerzos
+tie Table.                                      cho soporte, colocar el marcador de fuego        Se listan en cada escenario los refuer-
+                                                de barrera naval dos turnos posteriores en zos correspondientes. En el juego de cam-
+2.4     Artillería canadiense                   el casillero de registro de turnos. El juga- paña, los refuerzos se listan en las Tablas
+    Los regimientos de artillería y baterías    dor canadiense puede utilizar dicho fuego de Refuerzos, que indican las áreas de en-
+que se citan están representados en el jue-     de barrera en cualquier turno durante esa trada y turno disponible.
+go con su habitual marcador de fuego de         hora. Si no lo hace, lo pierde pero puede
+barrera. Cada escenario indicará qué for-       que lo consiga de nuevo mediante la VET. 2.9 Repliegue nocturno
+mación específica está disponible.              Cualquier sección de infantería puede ha-        La doctrina militar canadiense reque-
+                                                cer de observador de este fuego. El marca- ría que las formaciones de blindados se re-
+Apoyo de la 7ª Brigada                          dor de fuego de barrera naval tiene un ra- plegaran durante la noche. Las unidades
+12th Field Regiment RCA                         dio de zona de ataque de 2 hexes en lugar canadienses del 1º de Húsares automática-
+   11th Field Battery (105mm)                   del habitual radio de 1 hex de los fuegos mente fallan en cualquier hoja de opera-
+   16th Field Battery (105mm)                   de tamaño batallón. Es una misión HE. No ciones implementada en la que estén du-
+   43rd Field Battery (10mm)                    puede haber unidades canadienses dentro rante el primer turno de noche de cada día
+13th Field Regiment RCA                         de un radio de 5 hexes.                      del juego y deben abandonar el mapa tan
+   22nd Field Battery (105mm)                                                                pronto como sea posible. No pueden vol-
+   44th Field Battery (105mm)                   2.5.b Regto de Canadienses Escoceses.
+                                                                                             ver a entrar antes del primer turno de ama-
+   78th Field Battery (105mm)                   Si se saca este resultado en la VET, la
+                                                                                             necer del día siguiente.
+                                                compañía C del Canadian Scottish queda
+                                                disponible inmediatamente si todavía no
+                                                está en juego.
+
+Página 3        Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                            Canadian Crucible: Brigade Fortess at Norrey
+
+2.10 Pioneers                                 pitado y no se benefició de una extensa disparara la batería de Nebelwerfer. Em-
+                                              planificación ni preparación.               plear la regla TCS v4.01 18.6.c de la arti-
+    Los ingenieros canadienses de asalto
+                                                                                          llería de cohetes con un factor de ataque
+se llaman pioneers y su abreviatura es        3.2 Artillería alemana                      de 24 y un radio de zona de ataque de 5
+“Pio”. Contar cada paso de estos pioneers          Las siguientes baterías alemanas están hexes. El fuego Werfer no está sujeto a la
+como si fueran dos en el combate de asalto    disponibles al jugador alemán como se in- regla CC 3.2.a. Dicha batería puede dispa-
+para determinar su fuerza de ataque. Cada     dique en los escenarios correspondientes.   rar con normalidad cada turno durante la
+paso de pioneer recibe un modificador +1
+                                                                                          hora en la que esté disponible y no consu-
+en la tirada de dado AT.                      12th SS Panzer Artillery Regiment           me munición.
+2.11 Unidades británicas                      I Battalion
+                                                                                          3.2.c Artillería de tablero. Una batería
+                                                  1 Battery (105mm)
+    Para todos los propósitos, tratar a las                                               de la 12ª SS (Wespe) así como dos baterías
+                                                  2 Battery (105mm)
+unidades británicas como si fueran cana-                                                  de la 12ª SS Flak se colocan en e tablero
+                                                  3 Battery (105mm)
+dienses.                                                                                  en algunos escenarios. Utilizar la regla
+2.12 Iluminación                              II Battalion                                TCS v4.01 24.6 en este caso. Además, to-
+                                                  4 Battery (105mm)                       das las unidades de una batería dada deben
+    Cada noche, empezando con el primer                                                   estar a 1 hex de un único hex común para
+turno de noche del escenario, el jugador          5 Battery (105mm)
+                                                  6 Battery (105mm)                       poder efectuar misiones de artillería.
+canadiense no puede disparar salvas de
+                                                                                               Las unidades del 12ª SS Flak no con-
+iluminación de mortero o artillería hasta
+                                              III Battalion                               sumen munición cuando funcionan como
+que haya localizado una unidad alemana.
+                                                  7 Battery (105mm)                       armas AA (ver TCS v4.01 24.7). Tienen
+3.0 Reglas especiales                             8 Battery (105mm)                       además una moral de 3 como el resto de
+alemanas                                          9 Battery (105mm)                       los cañones AT ó AA, no de 6 como es co-
+                                                  10 Battery (105mm)                      mún en la artillería de tablero.
+3.1    Mando y control alemán                                                                  3.3      Armas antitanque
+                                              12th SS Flak Battalion
+3.1.a Intención del Alto mando. La in-           2 Battery (88 mm)                                 El tren de suministros que llevaba mu-
+tención del Alto mando era arrojar a los         3 Battery (88 mm)                             chas de las armas personales anticarro y el
+aliados de nuevo al mar.                                                                       más pesado Panzerfäuste se retrasó debido
+     El plan era atacar los sectores británi- 12th SS Werfer Battalion                         a la aviación aliada. Por ello los alemanes
+co y canadiense con tres divisiones panzer:      1 Battery (150mm Rocket)                      tendrán que aplicar un modificador de -2 a
+la 21ª Panzer, la Panzer Lehr y la 12ª SS                                                      todas sus tiradas de dados AT hasta el
+Panzer. El poder aéreo aliado y la guerra         El jugador alemán utiliza a columna          turno 1700 del 8 de Junio.
+electrónica se mostraron muy efectivas a 10 de la tabla Artillery Adjustment Table.            3.4      Unidades de 716th Inf.
+la hora de quebrantar el movimiento y la Cuando el III Batallón dispara un fuego de
+                                                                                                    Varios restos de la 716ª División de In-
+comunicación de las divisiones alemanas. barrera de batallón, sus cuatro baterías de-
+                                                                                               fantería estaban todavía detrás de las lí-
+No se disponía de un informe claro de la ben participar (no sólo tres) a un coste de
+                                                                                               neas canadienses en el área de la 7ª Briga-
+situación y el mando y control estaba en munición de cuatro salvas de batería.
+                                                                                               da en Putot y al sur de la línea de ferroca-
+un completo desorden.                         3.2.a Control de Fuego. Debido a las             rril. Estas tropas se representan por cuatro
+3.1.b Calificación de preparación. muy efectivas interferencias canadienses                    escuadras MG desplegadas de acuerdo a
+Desde las 0300 a las 1200 del 8 de Junio, de radio, el jugador alemán sufre las si-            las instrucciones del escenario. Cada uni-
+la calificación de preparación alemana es guientes penalizaciones:                             dad MG está atrincherada, sin órdenes, y
+de 6. Después de las 1200 del día 8, la ca-       1) Entre las 0300 y las 1000 inclusive       no puede moverse o colocarse en una hoja
+lificación baja a 5. El 25º Regimiento SS del 8 de Junio, el jugador alemán debe ti-           de operaciones hasta que una unidad de la
+Panzer Grenadier tiene una calificación de rar un dado al comienzo de la Fase de               12ª SS División Panzer haya movido adya-
+3 durante toda la partida.                    Aviación y Artillería Con un resultado de        cente a ella, momento en el cual se añade
+3.1.c Hojas de Operaciones. Debido a 1–3, la artillería no puede disparar durante              inmediatamente a la hoja implementada de
+la naturaleza fragmentada del mando ale- ese turno y cualquier fuego pre-anotado               la unidad que ha pasado junto a ella.
+mán, unidades de batallones de infantería que entre en ese turno se convierte en un            3.5 Sucesos variables
+diferentes no pueden estar en la misma No Shoot automáticamente. Con una tirada
+                                                                                               alemanes
+hoja de operaciones ni tampoco puede su- de 4–6 la artillería puede disparar pero no
+ceder que hojas de operaciones que con- puede efectuar misiones de fuego rápido o              3.5.a Tren de suministros llega. Los
+tengan batallones de infantería diferentes de batallón.                                        Panzerfäuste llegan más temprano. La re-
+se solapen en el gráfico de ninguna mane-         2) Después de las 1000 del 8 de Junio,
+                                                                                               gla 3.3 ya no aplica.
+ra (excepción: las unidades del III/26 SS el jugador alemán debe sacar un 3–6 en el
+PzGren Regt pueden añadirse a cualquier dado para que la artillería pueda disparar.            3.5.b Interferencias neutralizadas. La
+hoja). Estas restricciones se mantienen Se pueden emplear misiones de fuego rá-                regla 3.2.a sobre el Control de Fuego no es
+hasta que Putot sea capturada por el juga- pido o de batallón si se permiten las misio-        efectiva durante la próxima hora.
+dor alemán, el general Witt muera (ver nes de artillería.                                      3.5.c Captura de libro de códigos. Los
+3.5.e) o sean las 2400 del 8 de Junio, lo         Estas restricciones de levantan a la
+                                              0100  del 9 de Junio.                            canadienses usaban un lenguaje muy pin-
+que ocurra primero.                                                                            toresco para describir la misteriosa habili-
+Nota del diseñador: El esfuerzo de la         3.2.b   Batería Werfer. La tabla de suce-        dad del fuego de mortero alemán para im-
+ofensiva alemana aquí fue bastante preci-     sos  variable VET muestra cuándo puede           pactar en blancos con impunidad – incluso
+
+
+Página 4       Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                             Canadian Crucible: Brigade Fortess at Norrey
+
+los pequeños como sus pozos de tirador.         la calificación de preparación alemana como como cañones AT cuando hagan fue-
+Desconocían los canadienses en aquel mo-        para todas las formaciones que no sean el go de área (esto es, dividen su factor de
+mento que el 8 de Junio los alemanes ha-        25th SS PzGren Regt mejora en 1 para el ataque por ½, redondeando hacia arriba).
+bían capturado un conjunto de libros con        resto de la partida.
+códigos de radio de un transporte destrui-
+                                                                                                3.9      2/I/12 SS Panzer
+do por un AT alemán. Los códigos de los         3.6 Batallón 101 SS Panzer                          Históricamente la 2ª compañía (Pan-
+documentos capturados se usarían durante        (opcional)                                      ther) del 12º Pz Regt llegó al frente el 9 de
+los siguientes días y esto permitió a los                                                       Junio y trabó combate en el flanco izqdo
+                                                     Históricamente, el batallón dejó su
+alemanes cierto margen en su planifica-                                                         de la 12ª SS Div. en las inmediaciones de
+                                                base en Gournay-en-Bray (50 km al este
+ción.                                                                                           Cristot. No es difícil imaginar que podría
+                                                de Rouen) sobre las 2 AM del 7 de Junio.
+     Para representar esto, aplicar los si-                                                     haber llegado a Normandía al mismo tiem-
+                                                Sus compañías llegaron por la tarde a Les
+guientes cambios para el resto de la parti-                                                     po que las otras compañías Panther del I
+                                                Andelys, su punto señalado de cruce del
+da:                                                                                             Batallón y haberse implicado con el resto
+                                                Sena pero se encontraron el puente des-
+     1) La artillería alemana utiliza la co-                                                    para reunir el mayor poder de ataque posi-
+                                                truido; continuaron hasta París para encon-
+lumna 11 de la tabla Artillery Adjustment                                                       ble contra las posiciones canadienses.
+                                                trar un puente intacto y capaz de aguantar
+Table.                                                                                              Como regla opcional, introducir este
+                                                su peso y después se acercaron poco a
+     2) El fuego de mortero de 81mm tiene                                                       refuerzo el 9 de Junio a las 1300, tal y
+                                                poco hacia el frente, sufriendo numerosos
+un factor de ataque de área de 6.                                                               como se lista en la Tabla de Refuerzos.
+                                                fallos mecánicos, ataques aéreos aliados y
+     3) Las calificaciones de preparación       fatiga de tripulación. Los primeros ele-        3.10 La sección perdida
+alemanas mejoran en 1.                          mentos (8 Tigers de la 1ª compañía y 6 Ti-           Las órdenes y contraórdenes emitidas
+     4) La artillería canadiense utiliza la     gers de la 2ª compañía de Michael Witt-         entre el 7 y 9 de Junio aportaron confusión
+columna 9 de la tabla Artillery Adjustment      mann) llegaron al frente al anochecer del       general de movimientos de tropas y em-
+Table debido a la guerra electrónica ale-       12 de Junio y tomaron posiciones justo al       plazamientos. Por consiguiente, los ele-
+mana.                                           noreste de Villers-Bocage, con necesidad        mentos del regimiento 902 PzGren Lehr se
+3.5.d Apoyo alemán en el flanco. El             perentoria de descanso y mantenimiento          separaron de su división. Cuando el ataque
+batallón III/26 SS PzGren Regt debía cu-        mecánico. Pero en el ahora famoso enfren-       del batallón II/26 SS PzGren en Putot iba a
+brir el hueco en el ala izqda del 26th Pz-      tamiento de la mañana del 13 de Junio, es-      comenzar, se unieron felizmente al ataque
+Gren Regt entre Audrieu y Brouay. Histó-        tos tanques fueron trasladados rápidamen-       una sección de infantería y una escuadra
+ricamente, elementos del III Bn recibieron      te para emboscar una columna de la 7ª Di-       MG de la Panzer Lehr.
+órdenes de ayudar a cubrir el ataque de         visión Blindada que se dirigían hacia los            Cuando una hoja de ataque con alguna
+flanco del II Bn en Putot. Su fuego de co-      accesos occidentales de Caen, destruyendo       unidad del II/26 SS PzGren Regt que tenga
+bertura fue limitado debido al miedo al         23 tanques y varias docenas de otros vehí-      como objetivo Putot se implemente, añadir
+bombardeo naval o al movimiento de los          culos.                                          inmediatamente las unidades Panzer Lehr
+24th Lancers y Dorset británicos hacia               Si los primeros Tigers hubieran aban-      a la misma. No cuentan para el tamaño del
+Brouay, que podrían flanquear su posición.      donado su base en a mañana del 6 de Junio       batallón. Estas unidades deben colocarse a
+                                                y hubieran conducido directamente hasta         dos hexes de una sección de infantería que
+     Si ocurre este suceso, el jugador ale-
+                                                París, bajo el abrigo del mal tiempo cu-        pertenezca al II/26 SS PzGren Regt y al
+mán recibe el batallón III/26 SS PzGren
+                                                briéndoles del hostigamiento desde el aire,     menos a dos hexes de toda unidad cana-
+Regt como refuerzos que entran por la
+                                                podrían haber llegado al frente con ante-       diense o británica. Si no existen tales sec-
+Zona 1 y pueden crear inmediatamente
+                                                rioridad y podrían haber estado disponi-        ciones o hexes, el resultado de la sección
+una hoja de operaciones - que queda auto-
+                                                bles para Kurt Meyer el 10 de Junio.            perdida se ignora (aunque puede ocurrir
+máticamente implementada - para dicho
+                                                     Cuando estén disponibles en la Tabla       más tarde).
+batalló,. Al pasar la segunda hora completa
+                                                de Refuerzos Alemana, tirar 2D6 cada
+después de que cualquier unidad del III/26
+SS PzGren Regt esté en el mapa debido a
+                                                hora completa. Con un resultado de 11-12,       4.0 Notas sobre los
+                                                la sección de Tigers está a disposición de      escenarios
+este suceso, el jugador alemán debe tirar
+                                                la 12ª SS División y pueden incluirse en
+un dado cada hora completa durante la
+                                                cualquier hoja de operaciones escrita para      4.1      Notas de despliegue
+Fase de Mando. Si sale un 1, quitar inme-
+                                                el regimiento 25th SS PzGren o pueden
+diatamente todas las unidades del III/26                                                        4.1.a Orden del despliegue. Los esce-
+                                                operar por libre utilizando una calificación
+SS PzGren Regt (excepción: la unidad                                                            narios dictarán quien despliega primero y
+                                                de preparación de 2.
+SdKfz de la compañía 10/III/26 SS Pz-                                                           dicho jugador escribirá sus hojas de opera-
+Gren Regt no se quita si ya estaba en e         3.7     Secciones de Pionier                    ciones primero. El escenario especifica
+mapa antes de ocurrir este suceso).                 Las secciones de Pionier (ingenieros)       quién tiene la iniciativa. A menos que se
+     Tratar ese resultado de la VET como        alemanas cuentan cada paso como dos pa-         indique lo contrario, se despliega una for-
+Sin Efecto si ocurre antes de las 1000 del      sos en el combate de asalto a la hora de        mación entera – comprobar el Orden de
+8 de Junio, fecha a partir de la cual la for-   determinar su potencia de fuego. Cada           Batalla para más información si es neces-
+mación estuvo disponible. Este suceso           paso Pionier recibe además un modifica-         ario. Cuando sólo se cita una parte de a
+puede ocurrir varias veces: cualquier pér-      dor +1 para tiradas de dado AT.                 formación, las unidades apropiadas se de-
+dida o moral de batallón incurridas perma-                                                      signan en corchetes [# x tipo unidad].
+necen. Si este suceso ya estaba activo          3.8     Panthers
+cuando se produce otra vez, se reinicia el          La efectividad del cañón del Panther 4.1.b Pérdidas iniciales. Las pérdidas
+'reloj' para su condición de retirada.          alemán contra otros carros estaba fuera de se especifican con un número de pasos en
+3.5.e General Witt muerto. Kurt Me-             proporción respecto a su efectividad HE. paréntesis (#) en las unidades afectadas.
+yer se convierte en General de División y       Por ello, tratar todos los carros Panther
+
+
+Página 5        Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                             Canadian Crucible: Brigade Fortess at Norrey
+
+Distribuir las pérdidas entre las unidades des del juego y puede ser de utilidad para           5.1      Fortress Norrey
+de la formación como se desee.               familiarizarse con las fichas y las unidades
+                                                                                                     Durante el final de la tarde del 7 de Ju-
+                                             que representan.
+4.1.c Moral. La moral inicial de bata-                                                          nio, los canadienses fueron objeto de ata-
+llón es 0 para todas las unidades, a pesar 4.1.h Control inicial. A menos que se                ques de sondeo por elementos de vanguar-
+de las pérdidas iniciales del despliegue del diga lo contrario, el jugador canadiense           dia de la 12ª SS División Panzer. El I Ba-
+escenario.                                   controla inicialmente Norrey, Putot-en-Be-         tallón del 26º Regimiento de Granaderos
+                                             ssin, Rots y Bretteville. Los alemanes con-        Panzer fue el primero en llegar con sufi-
+4.1.d Despliegue histórico. En algunos trolan Le Mesnil-Patry y Saint-Manvieu.
+                                                                                                cientes efectivos y sus órdenes eran atacar
+escenarios, existe un despliegue histórico.
+                                                                                                Norrey y limpiar de canadienses el pueblo
+Los jugadores pueden decidir desplegar 4.1.i Zonas de entrada. Las unidades
+                                                                                                y la carretera de detrás. Este iba a ser el
+sus unidades recreando el despliegue his- situadas fuera del mapa pueden continuar
+                                                                                                área de concentración del ataque de las di-
+tórico o colocar las unidades dentro de las fuera del mapa tanto como desee el juga-
+                                                                                                visiones panzer.
+áreas designadas y crear su propio plan de dor que las controla. No se ven forzadas a
+                                             entrar en el turno en el que quedan dispo-              Los granaderos del I Batallón marcha-
+batalla.
+                                             nibles.                                            ron hacia Norrey bajo el manto de la oscu-
+4.1.e Hojas ya implementadas. Todos                                                             ridad, las compañías 1ª y 3ª a la derecha y
+los escenarios comienzan con hojas de 4.1.j Área del mapa. Algunos escena-                      las 2ª compañía a la izquierda. Varios
+operaciones ya implementadas con algu- rios definen el área de juego del mapa para              vehículos blindados acompañaron a las
+nas pocas excepciones. Las órdenes histó- un escenario. Las unidades no pueden mo-              tropas, pero carecían de apoyo de la arti-
+ricas (si se dan) pueden convertirse (tal ver en un hex que no esté en el área indi-            llería debido tanto a las interferencias ca-
+cual son) en hojas de operaciones imple- cada del mapa. Las unidades que comien-                nadienses como a la falta de tiempo.
+mentadas o bien los jugadores pueden zan fuera del juego (como las unidades ca-                      Los canadienses estaban bien atrinche-
+crear hojas de operaciones antes de que nadienses de apoyo) pueden disparar nor-                rados y esperando a los alemanes. Este pri-
+comience la partida.                         malmente pero no pueden mover o ser ata-           mer intento de la Hitlerjugend fue deteni-
+                                             cadas.                                             do por un efectivo fuego artillero y de ar-
+4.1.f Minas. Se permiten las minas para                                                         mas ligeras de infantería, principalmente
+ambos jugadores en este juego. Cualquier 4.2 Condiciones de victoria                            de la compañía C de los Regina Rifles que
+campo minado al inicio se lista en las ins-                                                     estaban desplegados en Norrey.
+trucciones de despliegue.                    4.2.a Escenarios. Determinar la victoria
+                                             tras el último turno de un escenario.                   Este escenario favorecerá a los cana-
+4.1.g Abreviaturas.                                                                             dienses pero si los alemanes se mueven
+                                             4.2.b Control. Un hex está controlado si           con efectividad rodeando el pueblo, atacan
+     RR      Regina Rifles                   el jugador o bien lo ocupa actualmente o           desde varias direcciones y pueden conse-
+     QOR Queen's Own Regiment                fue el último en pasar sobre él. Una pobla-        guir algo de apoyo artillero, pueden salvar
+     RWR Royal Winnipeg Rifles               ción está controlada si todos los hexes de         los muebles. Sin embargo, la mayoría de
+     CS      Canadian Scottish Regiment      la misma están controlados. Una vez que            las veces lo mejor que podrá hacer el juga-
+     CHLO Cameron Highlanders de la población está controlada, permanece
+                                                                                                dor alemán es entrar y permanecer en No-
+             Ottawa                          controlada hasta que el jugador contrario          rrey para buscar el empate. Este escenario
+     1Hus 1st Hussars                        retome el control.                                 es una introducción al sistema TCS y el
+     FGH Fort Garry Horse
+                                             4.2.c Un jugador puede declarar durante            bautismo de fuego para la artillería cana-
+     RA      Royal Artillery
+                                             cualquier Fase de Mando que una pobla-             diense: ¡ agachen las cabezas !
+     RCA Royal Canadian Artillery
+     CDB Límites Defensivos Canadien- ción controlada por él pasa a estar contro-
+             ses                             lada por el enemigo si el jugador contrario         Primer Turno:         0300, 8 de Junio
+     Coy     Compañía (abrev. canadiense) tiene al menos una ficha en un hex de la               Último Turno:         0800, 8 de Junio (14
+     Bn      Batallón                        población y todas las unidades amigas de
+                                                                                                                       turnos)
+     Regt    Regimiento                      los hexes de la población (si las hay) están
+     PzGren Granaderos Panzer                sin asignar.                                        Área del Mapa:        Al este de la fila
+     Pz Div División Panzer                                                                                            27.xx (incluida)
+     ID      División de Infantería          5.0 Escenarios
+                                                                                                 Iniciativa:           Alemanes
+                                                 El juego Canadian Crucible incluye
+                                             nueve   escenarios. Los primeros seis son           Coloca Primero: Canadienses
+     Sobre las abreviaturas:
+     Las unidades canadienses se identifi- escenarios pequeños que cubren diversas
+can por compañía y batallón, así C Coy partes de toda la batalla. El escenario de la
+RR = Compañía C de Regina Rifles. Con campaña completa (5.7) puede durar de 1–                  Información canadiense:
+las formaciones de carros y antitanques, el 3 días de la escala del juego y es la mejor
+término 'troop' equivale a una sección manera de experimentar Canadian Cruci-                   Despliegue inicial:
+(platoon).                                   ble para todos aquellos con el tiempo para         Libremente dentro de Norrey CDB:
+     Las unidades alemanas denotan la completarlo. El escenario 5.8 ocurre el 11                •    C Coy RR
+compañía con cifras, los batallones con de Junio como una secuela de la batalla y               •    AT RR [4 x AT]
+números romanos y el regimiento de nue- el escenario 5.9 es una mirada alternativa a            •    A Coy CHLO [2 x MG]
+vo con cifras; así 3/I/26 SS PzGren Regt. una hipotética respuesta alemana mejor                •    3 Minefields A 3 de cualquier C Coy
+es la 3ª compañía del I batallón del 26º Re- coordinada en el día del 7 de Junio.                    Inf
+gimiento de Granaderos Panzer.                                                                  Libremente dentro de Bretteville CDB:
+     El Orden de Batalla y listado de fichas                                                    •    D Coy RR (-7 steps),
+al final de las reglas lista todas las unida-
+
+Página 6        Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                            Canadian Crucible: Brigade Fortess at Norrey
+
+•    Bren RR                             Nota: La regla CC 3.2.a Control de fuego pusieron cuerpo a tierra y soportaron mu-
+A 3 de 32.25:                            está en vigor.                               chas bajas antes de arreglárselas para reti-
+•    Mortar RR [1 x Mtr]                                                              rarse a reorganizarse unos cientos de yar-
+A 3 de 28.28 dentro de Bretteville CDB:  Munición:                                    das más atrás.
+•    D Coy CHLO [1 x Mtr]                •     88mm: 10 HE                                El segundo intento empezó alrededor
+                                         •     105mm: 20 HE, 10 Humo                  de las 0930 después de que los alemanes
+Refuerzos: ninguno.                                                                   fueran capaces de establecer contacto con
+                                         Fuego de barrera pre-anotado: Ninguno sus unidades de artillería. Con la ayuda de
+Artillería:                              al comienzo.                                 los 88s y de las baterías del 12º Regto de
+•    12th Field Regt RCA (no después de                                               Artillería Panzer, los granaderos trataron
+     0620)                               Órdenes:    Ataque.                          de entrar en Putot desde varias direccio-
+•    13th Field Regt RCA .                                                            nes. Las compañías A, B y C de los RWR
+                                         Movimiento restringido: Las unidades fueron arrolladas. Los RWR sufrieron 256
+Munición:                                alemanas no pueden entrar a un hex de vía bajas antes de que se diera la orden de re-
+                                         férrea.                                      plegarse a la posición de la compañía D,
+•    105mm: 35 HE, 15 Humo.
+                                                                                      localizada al este de Putot (hex 18.20).
+                                         Tabla   de  Eventos   Variables: Ignorar los Esto se logró con la ayuda de una cortina
+Fuego de barrera pre-anotado: Ninguno
+                                         siguientes resultados:                       de humo y un grupo de decididos que ac-
+al comienzo.
+                                               •    C Coy CS becomes available.       tuaron de retaguardia para proteger la reti-
+                                               •    German   flank support.           rada. Algunos de los supervivientes, que se
+Apoyo aéreo: Disponible mediante CC
+                                                                                      rindieron tras agotar la munición estuvie-
+2.3.
+                                         Condiciones de Victoria:                     ron entre los 26 soldados que fueron al fi-
+Órdenes: Defensa preparada. Ninguna          La victoria se determina al final de la nal asesinados en el Château d'Audrieu y
+unidad puede comenzar en reserva.        partida de acuerdo al grado de éxito que los 35 soldados que corrieron la misma
+                                         han tenido los alemanes en limpiar Norrey suerte al sur de Le Mesnil-Patry.
+                                         de unidades canadienses.                         Los restos de las compañías de los
+Despliegue histórico opcional:
+                                                                                      RWR se retiraron a La Bergerie, hex 20.32
+Despliegue dentro de Norrey CDB:
+A 5 de 39.12:                                 Mayor alemana: Controlar Norrey y y se desplegaron como reserva de brigada.
+                                         perder 30 o menos pasos.                     La valiente resistencia de los soldados del
+•    C Coy RR
+                                              Menor   alemana:   Controlar  Norrey  y RWR ayudó a ganar tiempo al general de
+•    AT RR [4xAT]                                                                     brigada Foster. Durante la lucha, él ya es-
+A 3 de cualquier C Coy Inf:              perder 45 o menos pasos.
+                                              Menor   canadiense:   Controlar Norrey  taba diseñando un plan para retomar Putot
+•    3 Minefields                                                                     más tarde en aquel mismo día empleando
+                                         y perder 25 o menos pasos.
+A 4 de 37.11 y/o 43.10:
+                                              Mayor canadiense: Controlar Norrey a los Canadienses Escoceses con una com-
+•    A Coy CHLO [2 x MG]                                                              pañía de carros del 1º de Húsares como
+                                         y perder 10 o menos pasos.
+                                                                                      apoyo.
+Despliegue dentro de Bretteville CDB:    5.2 Los Pequeños Diablos
+A 3 de 30.18:                            Negros                                        Primer Turno:        0620, 8 de Junio
+•    D Coy RR (-7 steps)
+                                              El segundo intento de arrollar las po- Último Turno:          1520, 8 de Junio (28
+•    Bren RR
+                                         siciones canadienses tuvo lugar tras el                            turnos)
+A 3 de 32.25:                            amanecer del 8 de Junio y fue en Putot. El
+•    Mortar RR [1 x Mtr]                 II Batallón del 26º Regto. PzGren subió Área del Mapa: Al oeste de la fila
+A 3 de 28.28:                            desde Le Mesnil-Patry. Fueron muy cautos                           23.xx (incluida)
+•    D Coy CHLO [1 x Mtr]                en su movimiento y por ello no coordina-
+                                                                                       Iniciativa:          Alemanes
+                                         ron el ataque con el I Batallón, que co-
+Información alemana:                     menzó más temprano.                           Coloca Primero: Canadienses
+                                              Los “Pequeños Diablos Negros”,
+Despliegue inicial:                      como se conocía a los Royal Winninpeg
+Zona de entrada 3:                       Rifles, estaban posicionados en el ala ex-
+•    2/I/26 SS PzGren Regt               trema derecha de la posición canadiense Información canadiense:
+•    10/III/26 SS PzGren Regt [2 x SdKfz en Putot y estuvieron expuestos a un ata-
+                                                                                      Despliegue inicial:
+     251]                                que desde dos direcciones: el II Batallón Libremente en Putot CDB:
+Zona de entrada 4:                       del 26º Regto. SS PzGrn de Le Mesnil-Pa- •        A Coy RWR (-3 steps)
+•    3/I/26 SS PzGren Regt               try y elementos del III Batallón del 26º
+                                                                                      •    B Coy RWR (-9 steps)
+Zona de entrada 5:                       Regto SS PzGrn delante de Brouay (locali-
+                                                                                      •    C Coy RWR (-2 steps)
+•    1/I/26 SS PzGren Regt               zado justo al oeste fuera del mapa).
+                                              Los jóvenes granaderos del II Batallón  •    D Coy RWR
+•    4/I/26 SS PzGren Regt
+                                         se movieron despacio hacia Putot tras •           Pio RWR
+                                         comprobar que el apoyo artillero prelimi-    •    AT RWR
+Artillería:
+•    4/II/12 SS Pz Arty Regt             nar no  se había producido.                  •    Mtr RWR
+•    5/II/12 SS Pz Arty Regt                  Avanzando   hacia el paso elevado de la •    Bren RWR
+                                         vía ferroviaria, fueron recibidos por un •        H Troop 3 AT
+•    6/II/12 SS Pz Arty Regt
+                                         muro de fuego de armas de pequeño cali- •         A Coy CHLO [ 2x MG]
+•    2/12 SS Flak Bn
+                                         bre y ráfagas de artillería. Los granaderos
+
+Página 7       Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                            Canadian Crucible: Brigade Fortess at Norrey
+
+En o adyacente a Putot CDB:                   A 1 de 12.06:                                    •    Sin unidades canadienses a 3 de 6.17
+•    5 Minefields                                 •7/II/26 SS PzGren Regt                           Brouay Bridge.
+A 1 de 16.34:                                 12.15: 716th ID [1 x MG] (ver CC 3.4)            •    Sin cañón AT canadiense con LdV a
+•    E Troop 62 AT (in Reserve)               17.14: 716th ID [1 x MG]                              6.17 en su alcance nominal.
+•    J Troop, 3 AT (in Reserve)               19.13: 716th ID [1 x MG]                         •    Controlar Putot.
+                                              23.12: 716th ID [1 x MG]                         •    Sin unidades canadienses a 2 hexes
+Libremente dentro de Bretteville CDB:         3.11: Pz Lehr [1x Inf, 1 x MG] (ver CC                de 11.28
+•    D Coy CHLO [1 x Mtr]                     3.10)                                            •    Al menos 1 unidad alemana en 11.28.
+
+Refuerzos: ninguno                            Refuerzos:                                       Menor alemana:
+                                              0800: Zona de entrada 2:                         •  Sin unidades canadienses a 3 de 6.17
+Artillería:                                   •   8/II/26 SS PzGren Regt
+                                                                                                  Brouay Bridge.
+           •12th Field Regt RCA               1000:                                            •  Sin cañón AT canadiense con LdV a
+Munición:                                     •   3/I/12 SS Pz Arty Regt
+                                                                                                  6.17 en su alcance nominal.
+           •105mm: 55 HE, 20 Humo             1200: Zona de entrada 1:                         •  Controlar 5 hexes del pueblo de Pu-
+Fuego de barrera pre-anotado: Ninguno         •   III/26 SS PzGren Regt [menos
+                                                                                                  tot.
+al comienzo.                                      10/III/26 SS PzGren SdKfz] (ver CC           •  Perder 25 o menos pasos.
+                                                  3.5d)
+Apoyo aéreo: Disponible mediante CC           1240: Entra por 23.09:
+                                                                                               Cualquier otro resultado se considera una
+2.3.                                          •   10/III/26 SS PzGren Regt [2 x SdKfz
+                                                                                               victoria canadiense.
+                                                  251]
+Órdenes: Defensa preparada. Nota: Las         Variable (comenzando a las 1100):                5.3 Los Escoceses
+unidades E/62 AT y J/3 AT están en reser-     •   1/I/12 SS Pz Regt. Tirar un dado cada        Canadienses contraatacan
+va y pueden enviarse via TCS v4.01 6.14b          hora completa. Con resultado de 5 – 6             Era imperioso que los canadienses re-
+Reservas.                                         la unidad entra por la Zona 2 ó 3.           cuperaran Putot. Las posiciones fortifica-
+                                                                                               das de toda la 7ª Brigada estaban en peli-
+Despliegue inicial opcional histórico:        Artillería:                                      gro y el general de brigada Foster no per-
+4.19: A Coy RWR [1 x Inf] (-1 step)           •    3/I/12 SS Pz Arty Regt (at 1000)            dió el tiempo en preparar un contraataque.
+5.20: A Coy CHLO [2 x MG]                     •    II/12 SS Pz Arty Regt                       A los Canadienses Escoceses se les ordenó
+6.18: A Coy RWR [1 x Inf] (-1 step)           •    2/12 SS Flak Bn                             que se prepararan para atacar Putot. Se
+6.20: A Coy RWR [1 x Inf ](-1 step)           Regla CC 3.2.a está en vigor.                    hizo volver a la compañía C, que guarne-
+9.19: B Coy RWR [1 x Inf](-2 steps)
+                                                                                               cía las entradas orientales de la posición
+10.20: B Coy RWR [1 x Inf] (-2 steps)         Munición:                                        fortificada. El 1º de Húsares envió la com-
+10.21: H Troop 3 AT [2 x AT]                  •  88mm: 10 HE                                   pañía C para ayudar a liderar el ataque y
+10.23: H Troop 3 AT [2 x AT]                  •  105mm: 30 HE, 5 Humo                          proteger el flanco.
+11.19: C Coy RWR [1 x Inf]
+                                              •  150mm: 10 HE                                       Una vez que los diversos elementos se
+12.20: C Coy RWR [1 x Inf] (-1 step)
+                                                                                               concentraron en los bosques cerca de gran-
+12.23: Pio RWR
+                                              Fuego de barrera pre-anotado: Ninguno            ja La Bergerie – con la compañía C llegan-
+13.19: C Coy RWR [1 x Inf] (-1 step)
+                                              al comienzo.                                     do justo a tiempo – ésta y a compañía D se
+14.20: AT RWR [2 x AT]
+                                                                                               dirigieron a Putot detrás de una barrera ar-
+14.23: Mtr RWR
+                                              Órdenes: Ataque.                                 tillera progresiva confeccionada por cuatro
+15.19: D Coy RWR [1 x Inf]
+                                                                                               regimientos de artillería. Las compañías A
+15.23: AT RWR [2 x AT]
+                                              Tabla de Eventos Variables: Ignorar el           y B de los CS se movían como reserva
+          •Minefields in 6.17, 7.19, 10.18,
+                                              siguiente resultado:                             unos cientos de yardas por detrás. La com-
+14.18 and 15.18
+                                              •    C Coy CS becomes available.                 pañía C y los Bren de los CS flanquearon
+A 1 de 16.34:
+                                                                                               los laterales acompañados por dos escua-
+•    E Troop 62 AT (in Reserve)
+                                              El soporte de flanco alemán se consigue          dras de MG de los CHLO y una sección de
+•    J Troop 3AT (in Reserve)
+                                              automáticamente a las 1200. El SdKfz de          caza-carros M10 del 62º Regto AT.
+A 1 de 10.24 y/o 12.22:                                                                             Los alemanes repartieron tanto como
+                                              10/III 26 SS PzGren se asume que ha co-
+•    Bren RWR                                                                                  recibieron. Apenas se habían atrincherado
+                                              menzado en el mapa y no se retira con el
+17.19: AT RWR [2 x AT]                                                                         los granaderos en su recién ganada posi-
+                                              resto del III/26 SS PzGren Bn si se ven
+17.20: D Coy RWR [1 x Inf]                                                                     ción cuando comenzó el contraataque. Los
+                                              forzados a ello por la tirada de dado (ver
+19.19: D Coy RWR [1 x Inf]                                                                     canadienses siguieron llegando bajo un
+                                              CC 3.5.d).
+Libremente dentro de Bretteville CDB:                                                          sanguinario fuego de MGs, armas de mano
+•    D Coy CHLO [1 x Mtr]                                                                      y artillería. Los alemanes no fueron capa-
+                                              Condiciones de Victoria:
+                                                  La victoria se determina al final de la      ces de aguantar la embestida canadiense y
+Información alemana:                          partida de acuerdo a qué éxito han tenido        finalmente se retiraron a través de la vía
+                                              los alemanes en tomar el cruce de ferroca-       ferroviaria unos cientos de yardas.
+Despliegue inicial:                           rril del puente Brouay y el pueblo de Pu-             Los canadienses estaban una vez más
+A 3 de 19.01:                                 tot.                                             en Putot pero a un coste muy alto. Los Ca-
+   •5/II/26 SS PzGren Regt                                                                     nadienses Escoceses tuvieron un total de
+A 2 de 2.05:                                  Mayor alemana:                                   125 bajas.
+   •6/II/26 SS PzGren Regt
+
+
+Página 8       Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                             Canadian Crucible: Brigade Fortess at Norrey
+
+Primer Turno:        1940, 8 de Junio          Artillería:                                      mente se percató de la nueva disposición
+                                               •    12th Field Regt RCA                         defensiva que tomaron los canadienses en
+Último Turno:        2300, 8 de Junio (9       •    13th Field Regt RCA                         su parte más cercana del frente, decidió
+                     turnos)                   •    14th Field Regt RCA                         ayudar a su regimiento hermano a limpiar
+Área del Mapa:       Al oeste de la fila       •    19th Army Field Regt RCA                    de fuerzas enemigas la carretera desde
+                     23.xx                                                                      Caen a Brouay.
+                                               Munición:
+Iniciativa:          Canadienses                                                                 Primer Turno:        2200, 8 de Junio
+                                               •  105mm: 30 HE, 10 Humo, 5 Illum
+Coloca Primero: Alemanes                                                                         Último Turno:        0820, 9 de Junio (20
+                                               Fuego de barrera pre-anotado: Se per-                                  turnos)
+                                               mite al comienzo.
+Información alemana:                                                                             Área del Mapa:       Al Este de fila 21.xx
+                                               Apoyo aéreo: Ninguno.                                                  y al Norte de la vía.
+Despliegue inicial:
+A 5 de 2.07:                                                                                     Iniciativa:          Alemanes
+•    8/II/26 SS PzGren Regt                    Refuerzos:
+                                               1940 Zona de entrada A:                           Coloca Primero: Canadienses
+6.17: Minefield (breached)
+                                               •   K Troop 62 AT
+7.19: Minefield (breached)
+10.18: Minefield                               •   C+D Coy CS
+                                               •   A Coy CHLO [2 x MG]
+                                                                                                Información canadiense:
+14.18: Minefield (breached)
+15.18: Minefield                               •   C Squadron 1 Hus                             Despliegue inicial:
+A 4 de 17.20:                                  2000 Zona de entrada A:                          Todo el despliegue dentro de Bretteville
+•    5/II/26 SS PzGren Regt (-2 steps)         •   A+B Coy CS                                   CDB.
+Libremente dentro de Putot CDB:                                                                 A 3 de 32.25:
+•    6/II/26 SS PzGren Regt (-4 steps)         Órdenes: Ataque.                                 •    A Coy RR (-2 steps)
+•    7/II/26 SS PzGren Regt (-2 steps)                                                          •    Pio RR
+•    Pz Lehr (-1 step)                         Tabla de Eventos Variables: Ignorar los          A 3 de 41.23:
+•    716 ID [4 x MG]                           resultados siguientes:                           •    B Coy RR
+                                               •    C Coy CS becomes available.                 •    3 Minefields (A 3 de cualquier B Coy
+Refuerzos:                                     •    German flank support.                            Inf)
+Zona de entrada variable 2:                                                                     A 3 de 30.18:
+•    3/I/12 SS Pz Regt                     Condiciones de Victoria:                             •    D Coy RR (-3 steps)
+Tirar un dado cada hora durante la Fase de    La victoria se determina al final de la           A 3 de 32.25:
+Mando. Con un '6', se recibe el refuerzo.  partida de acuerdo al éxito que hayan teni-          •    A Coy CHLO [2 x MG]
+                                           do los canadienses en limpiar Putot de gra-          A 4 de 41.23:
+Control. Los alemanes controlan Putot- naderos alemanes.                                        •    AT RR [2xAT]
+en-Bessin.                                                                                      A 3 de 31.20:
+Artillería:                                    Mayor canadiense: Controlar Putot y per-         •    G Troop 3AT [2 x AT]
+•    II/12 SS Pz Arty Regt                     der 15 o menos pasos.
+                                                                                                A 5 de 32.25:
+                                               Menor canadiense: Controlar Putot y per-
+•    7/III/12 SS Pz Arty Regt                                                                   •    G Troop 3 AT [2 x AT]
+                                               der 16–30 pasos.
+•    3/12 SS Flak Bn                                                                            A 2 de 28.27:
+                                               Empate: Canadienses controlan Putot y
+La regla CC 3.2.a está en vigor.                                                                •    Mtr RR
+                                               pierden 31–50 steps.
+                                                                                                A 3 de 28.28:
+Munición:                                      Cualquier otro resultado es una victoria         •    D Coy CHLO
+•  88mm: 15 HE, 1 Illum                        alemana.                                         Libremente dentro de Bretteville CDB:
+•  105mm: 25 HE, 5 Humo, 3 Illum                                                                •    D Troop 62 AT
+•  150mm: 5 HE                                 5.4      Kampfgruppe Meyer
+                                           El 7 de Junio, la 9ª Brigada canadiense              Refuerzos: ninguno
+Fuego de barrera pre-anotado: Ninguno fue obligada a retirarse 3.5 km por el 25º
+al comienzo.                          SS Regto. PzGren. La reticencia de Meyer                  Artillería:
+                                      para seguir presionando a la 9ª Brigada era               •    12th Field Regt RCA
+Órdenes: Defensa apresurada.          en parte debida a la columna que vio avan-                •    13th Field Regt RCA
+                                      zando hacia Bretteville. Sorprendido al ver
+                                      que la 21ª División Panzer no estaba cu-                  Munición:
+Información canadiense:               briendo su flanco derecho, observaba de-                  •  105mm: 40 HE, 20 Humo, 15 Illum
+Despliegue inicial:                   sarrollarse una peligrosa situación para su
+Libremente dentro de Bretteville CDB: 25º SS Regto. Un saliente crecía ahora en-                Fuego de barrera pre-anotado: Ninguno
+•    D Coy CHLO [1 x Mtr]             tre la 3ª División británica y el resto de la             al comienzo.
+A 2 de 14.34 y/o 17.33:               3ª División canadiense. Cualquier avance
+•    A Coy CHLO [2 x MG]              posterior pondría a los jóvenes granaderos                Apoyo aéreo: Disponible mediante CC
+20.31: Bren CS                        un una peligrosa posición, así que consoli-               2.3.
+20.31: Mtr CS                         daron sus recién ganadas posiciones y es-
+                                      peraron órdenes. Cuando Meyer rápida-                     Órdenes: Defensa preparada
+
+
+Página 9        Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                          Canadian Crucible: Brigade Fortess at Norrey
+
+                                              5.5 Ataque Panzergruppe                       •    2/I/26 SS PzGren Regt (-3 steps)
+Despliegue libre inicial opcional:            en Norrey                                     A 3 de 49.05:
+    Todas las unidades son libres de des-                                                   •    3/I/26 SS PzGren Regt (-2 steps)
+plegar dentro del CDB de Bretteville.             Este fué un ataque rápidamente orga-      Nota: Estas unidades tienen órdenes de
+                                              nizado por una compañía de Panthers so-       Defensa Apresurada. El jugador alemán
+                                              bre Norrey. El plan era asaltar Norrey dis-
+Información alemana:                          parando indiscriminadamente y con un
+                                                                                            puede escribir una hoja de operaciones sin
+                                                                                            implementar al comienzo del juego con 18
+Despliegue inicial:                           poco de suerte tener a los granaderos en      turnos ponderados ya acumulados.
+Zona de entrada 6:                            posición para tomar la iniciativa y eliminar
+•   15/25 SS PzGren Regt                      este punto de resistencia.                   Refuerzos:
+•   1/I/12 SS Pz Regt (-3 steps)                                                           1240 en 62.17:
+•   4/I/12 SS Pz Regt (-3 steps)               Primer Turno:       1240, 9 de Junio        •   3/I/12 SS Pz Regt (–3 steps)
+•   2/I/12 SS Pz Arty Regt [6 x Wespe]        Último Turno:       1600, 9 de Junio (11
+                                                                  turnos)                   Variable: Entra por 62.17:
+Artillería :                                                                                •     9/III/25 SS PzGren Regt
+•    2/I/12 SS Pz Arty Regt (en el mapa)      Área del Mapa:      Al Este de fila 30.xx     Tirar un dado cada hora completa durante
+•    2/12 SS Flak Bn                                              y Sur de vía férrea       la Fase de Mando. Con un '6', se recibe
+                                              Iniciativa:         Alemanes                  este refuerzo.
+Munición:
+•    88mm: 10 HE, 5 Illum                     Coloca Primero: Canadienses                   Artillería:
+•    105mm: 10 HE, 8 Humo, 5 Illum                                                          •    12 SS Flak Bn
+                                                                                            •    7/III/12 SS Pz Arty
+La regla CC 3.2.a está en vigor desde las     Información canadiense:
+2200 hasta las 2400.
+                                           Despliegue inicial:                              Munición:
+Fuego de barrera pre-anotado: Ninguno A 5 de 39.12 dentro de Norrey CDB:                    •  88mm: 15 HE, 10 Humo
+al comienzo.                               •    C Coy RR (-3 steps)                         •  150mm: 20 HE, 5 Humo
+                                           A 3 de cualquier C Coy RR Inf:
+Refuerzos:                                 •    4 Minefields                                Fuego de barrera pre-anotado: Ninguno
+Zona de entrada variable 6:                Libremente dentro de Norrey CDB:                 al comienzo.
+•     9/III/25 SS PzGren Regt              •    AT RR [3 x AT]
+•     3/I/12 SS Pz Regt                    A 4 de 37.11 ó 43.10 dentro de Norrey            Órdenes: Ataque
+    Estas unidades pueden entrar en el CDB:
+mapa una vez que el hex 30.25 haya sido •       A Coy CHLO [2 x MG]                         Tabla de Eventos Variables: No usar la
+ocupado por una unidad alemana al princi- Libremente dentro de Bretteville CDB:             VET en este escenario.
+pio de una Fase de Acción alemana.         •    D Coy CHLO [1 x Mtr]
+                                           31.25: Mtr RR                                    Condiciones de Victoria:
+Variable: A 2 de 53.19 al norte de la vía                                                   La victoria se determina al final de la par-
+férrea:                                    Refuerzos:                                       tida de acuerdo en el grado de éxito de los
+•     1/I/26 SS PzGren Regt (-3 steps)     1240 Entre hexes 36.17–40.17:                    alemanes en su segundo intento de limpiar
+•     4/I/26 SS PzGren Regt [1 x AT]       •    Fort Garry Horse (habiendo gastado          Norrey de unidades canadienses.
+    Tirar un dado en cada Fase de Mando         ya 2 impulsos de movimiento)
+desde las 2200 hasta las 0400. Con una ti-                                                  Mayor alemana: Controlar Norrey y ade-
+rada de 6, estos refuerzos hacen su apari- Artillería:                                      más sin unidades canadienses dentro del
+ción.                                      •    12th Field Regiment RCA                     Norrey CDB.
+                                                                                            Menor alemana: Controlar Norrey.
+Órdenes: Ataque.                            Fuego de barrera pre-anotado: Ninguno
+                                                                                     Cualquier otro resultado es una victoria
+                                            al comienzo.
+Tabla de Eventos Variables: Ignorar los                                              canadiense.
+resultados siguientes:                      Munición:                                5.6 Tercer ataque sobre
+•     C Coy CS becomes available.           •    105mm: 35 HE, 12 Humo               Norrey
+•     German flank support.                 Apoyo aéreo: Disponible mediante CC
+                                                                                         Este fue el último intento de la 12ª SS
+                                            2.3.
+                                                                                     División para limpiar el área de concentra-
+Condiciones de Victoria:
+                                                                                     ción para el próximo contraataque panzer.
+Mayor alemana: Controlar Bretteville.       Órdenes: Defensa preparada.
+                                                                                     Los jóvenes granaderos estaban empezan-
+Menor alemana: Los alemanes controlan
+                                                                                     do a quedar descorazonados y esto se notó
+el hex 30.25 y seis hexes más del pueblo Despliegue libre opcional: Todas las uni-
+                                                                                     en el poco entusiasta esfuerzo de este últi-
+de Bretteville.                             dades son libres de desplegar dentro del
+                                                                                     mo ataque.
+                                            CDB.
+                                                                                         Tres compañías del Batallón Pioneer
+     Cualquier otro resultado es una victo-
+                                                                                     se movieron hacia Norrey. Contaron con
+ria canadiense.                             Información alemana:                     apoyo artillero pero los canadienses res-
+                                                                                     pondieron con el suyo. El feroz fuego
+                                            Despliegue inicial:
+                                                                                     pronto hizo poner cuerpo a tierra a los ale-
+                                            A 3 de 36.01:
+
+
+Página 10 Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                          Canadian Crucible: Brigade Fortess at Norrey
+
+manes y gastaron el resto de la tarde tra- Fuego de barrera pre-anotado: Permiti-           Primer Turno:       0300, 8 de Junio
+tando de salir del fuego letal.            da al comienzo.
+                                                                                            Último Turno:       1800, 8 Jun (44 turn)
+                                              Órdenes:                                                          1800, 9 Jun (104 turn)
+Primer Turno:       0300, 10 de Junio
+                                              •   12 SS Pz Pionier y 13/26 SS PzGren:                           1800, 10 Jun (164 tur)
+Último Turno:       1600,10de Junio (38           Ataque.                                   Área del Mapa: Todas
+                    turnos)                   •   I/26 SS PzGren Regt: Defensa prepa-
+                                                  rada (reserva).                           Iniciativa:         Alemanes
+Área del Mapa:      Al Este de fila 21.xx
+                                                                                            Coloca              Canadienses
+Iniciativa:         Alemanes                  Nota: El I/26 SS PzGren comienza el jue-      Primero:
+Coloca Primero: Canadienses                   go en reserva. Empezando a las 0900 el ju-
+                                              gador alemán puede tirar un dado cada
+                                              hora completa para enviarla de acuerdo        Información canadiense:
+                                              con TCS v4.01 6.14.b.
+Información canadiense:                                                             Despliegue inicial:
+                                      Tabla de Eventos Variables: No usar la Dentro de Norrey CDB:
+Despliegue inicial:                   VET en este escenario.                        •    C Coy RR
+All Despliegue dentro de Norrey CDB:                                                •    AT RR [4 x AT]
+A 5 de 39.12:                         Condiciones de Victoria:                      •    A Coy CHLO [2 x MG]
+•    C Coy RR (-4 steps)              La victoria se determina al final de la par- A tres de cualquier infantería:
+A 6 de 39.12:                         tida de acuerdo con el grado de éxito de •         3 Minefields
+•    AT RR [2 x AT]                   los alemanes en limpiar Norrey de unida- Dentro de Bretteville CDB :
+A 7 de 39.12:                         des canadienses.                              •    A Coy RR (-3 steps)
+•    A Coy CHLO [4 x MG]                                                            •    B Coy RR
+Libremente dentro de Norrey CDB:      Mayor alemana: Controlar Norrey, sin •             D Coy RR (-7 steps)
+•    FGH                              unidades canadiense al sur de la línea de •        Bren RR
+•    6 Minefields                     hex xx.15 y pérdidas de 25 ó menos pasos. •        Mortar RR
+                                                                                    •    AT RR [2 x AT]
+Refuerzos: ninguno                    Menor alemana: No hay unidades cana-
+                                                                                    •    Pio RR
+                                      dienses a 3 hexes de 39.11 y los alemanes
+                                      pierden 15 ó menos pasos.                     •    A Coy CHLO [2 x MG]
+Artillería:
+•    12th Field Regiment RCA                                                        •    D Coy CHLO
+•    13th Field Regiment RCA          Cualquier otro resultado es una victoria      •    G Troop 3 AT
+                                      canadiense.                                   •    D Troop 62 AT
+Munición:                                                                           •    2 Minefields
+                                      5.7 El crisol canadiense                      Dentro de Putot CDB:
+•    105mm: 50 HE, 10 Humo
+                                      (campaña completa)                            •    Royal Winnipeg Rifles (-14 Inf steps)
+Fuego de barrera pre-anotado: Ninguno     Incluso con una comprensión retros- •          H Troop 3 AT
+al comienzo.                          pectiva, apreciarás la pequeña ventaja que •       A Coy CHLO [2 x MG]
+Apoyo aéreo: Disponible mediante CC los canadienses tuvieron en este área. Sin A 1 ó en Putot CDB:
+2.3.                                  la reina del campo de batalla - la artillería •    5 Minefields
+Órdenes: Defensa preparada.           - los canadienses no habrían podido A 2 de 16.34: (pueden tener órdenes de es-
+                                      aguantar frente a la resuelta Hitlerjugend. tar en reserva)
+                                      El tempo de la batalla fue otro factor. Un •       E Troop 62 AT
+Información alemana:                  esfuerzo alemán más coordinado podría •            J Troop 3 AT
+Despliegue inicial:                   haber resultado en la re-escritura de los li-
+Zona de entrada 3:                    bros de Historia.
+                                                                                    Despliegue inicial opcional histórico:
+•    12 SS Pz Pionier                     El juego de campaña puede durar uno,
+                                                                                    Los jugadores pueden optar por el desplie-
+     13/26 SS PzGren                  dos o tres días como se acuerde entre los
+•                                                                                   gue histórico de abajo para el bando cana-
+                                      jugadores, acabando a las 1800 del 8, 9 ó
+A 2 de 32.05:                                                                       diense.
+                                      10 de Junio. En adición, comprobar una
+•    2/I/26 SS PzGren Regt (-3 steps)
+                                      victoria alemana por muerte súbita a las
+A 2 de 46.05:                                                                       Regina Rifles:
+                                      0600 y 1800 de cada día: si el jugador ale-
+•    3/I/26 SS PzGren Regt (-3 steps)                                               Dentro de Norrey CDB:
+                                      mán tiene un nivel de Victoria Mayor en
+                                                                                    A 5 de 39.12:
+                                      ese momento, la partida termina inmedia-
+Artillería:                                                                         •    C Coy RR
+                                      tamente.
+•    II/12 SS Pz Arty Regt                                                          •    AT RR [4 x AT]
+•    12 SS Flak Bn                                                                  A 3 de cualquiera C Coy RR Inf:
+                                                                                    •    3 Minefields
+Munición:                                                                           A 4 de 37.11 y/o 43.10:
+•    88mm: 25 HE, 10 Humo                                                           •    A Coy CHLO [2 x MG]
+•    105mm: 30 HE, 10 Humo                                                          Dentro de Bretteville CDB:
+                                                                                    A 3 de 32.25:
+                                                                                    •    A Coy RR (-3 steps)
+
+
+Página 11 Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                          Canadian Crucible: Brigade Fortess at Norrey
+
+•    Pio RR                                   Regla opcional:                               Nivel de victoria    Num. Poblaciones
+•    Mtr RR                                      Como opción añadida, probar a dejar        Abrumadora                  (*)
+A 3 de 41.23:                                 Norrey sin defender y no controlada ini-      alemana
+•    B Coy RR                                 cialmente por el jugador canadiense, supo-    Mayor alemana                   3
+•    AT RR [2xAT]                             niendo que el general de brigada Foster       Menor alemana                   2
+•    2 x Minefield                            había ganado la discusión con el Mayor        Menor canadiense                1
+                                              Stuart Tubbs y la compañía C de los RR        Mayor canadiense                0
+A 3 de 30.18:
+                                              no tomó posiciones en Norrey. Desplegar       Abrumadora                      -
+•    D Coy RR (-7 steps)
+                                              la compañía C y unidades de apoyo en el       canadiense
+•    Bren RR
+                                              CDB de Bretteville.
+A 3 de 28.28:                                                                               (*) Si los alemanes consiguen una victoria
+•    D Coy CHLO                                                                             mayor a las 0600 del 9 de Junio, se con-
+En cualquier sitio de Bretteville CDB:        Información alemana:                          vierte en una victoria abrumadora.
+•    D Troop 62 AT                            Despliegue inicial:
+A 5 de 32.25:                                 Zonas de entrada 3, 4 y/o 5 como en 4.1.i:    Envío de reserva de emergencia canan-
+•    G Troop 3 AT                             •    I/26 SS PzGren Regt                      diense: Subir una fila el nivel de victoria.
+                                              •    10/III/26 SS PzGren Regt [2 x SdKfz
+Royal Winnipeg Rifles :                       251]                                          40+ pasos vehículos alemanes perdidos:
+4.19: A Coy RWR [1 x Inf] (-1 step)                                                         Bajar una fila el nivel de victoria.
+5.20: A Coy CHLO [2 x MG]                     716th Infantry Division:
+6.18: A Coy RWR [1 x Inf] (-1 step)           Desplegar mediante CC 3.4 en cualquier        Pérdidas de vehículos alemanes: contar el
+6.20: A Coy RWR [1 x Inf ] (-1 step)          hex a sur de xx.13 fuera de cualquier CDB     número de pasos perdidos. Cualquier vehí-
+9.19: B Coy RWR [1 x Inf] (-2 steps)          pero no más cerca que 5 hexes de cual-        culo que sea sustituido via reemplazos NO
+10.20: B Coy RWR [1 x Inf] (-2 steps)         quier unidad canadiense.                      cuentan como eliminados.
+10.21: H Troop 3 AT [2 x AT]
+10.23: H Troop 3 AT [2 x AT]                  Refuerzos: Por la tabla de refuerzos.         Reemplazos. Cada noche a las 2400 al fi-
+11.19: C Coy RWR [1 x Inf]                                                                  nal de la Fase de Mando ambos jugadores
+12.20: C Coy RWR [1 x Inf] (-1 step)          Artillería:                                   tiran 1D6 por cada compañía o escuadrón
+12.23: Pio RWR                                •    II/12 SS Pz Arty Regt                    de las siguientes formaciones: RR, RWR,
+13.19: C Coy RWR [1 x Inf] (-1 step)                                                        CS, QOR y 1º Húsares por un bando y
+                                              •    2/12 SS Flak Bn
+14.20: AT RWR [2 x AT]                                                                      I/26 SS PzGren, II/26 SS PzGren, I/12 SS
+                                              La regla CC 3.2.a está en vigor.
+14.23: Mtr RWR                                                                              Pz y II/12 SS Pz por el otro. Dividir por la
+15.19: D Coy RWR [1 x Inf]                                                                  mitad el número sacado y redondear hacia
+                                              Munición:
+15.23: AT RWR [2 x AT]                                                                      arriba. Éste es el número de pasos que
+                                              •  88mm: 20 HE
+A 1 de 16.34:                                                                               pueden obtener reemplazos. Si todas las fi-
+•    E Troop 62 AT                            •  105mm: 40 HE, 5 Smoke
+                                                                                            chas de una compañía o escuadrón están
+•    J Troop 3 AT                                                                           actualmente fuera del tablero, no se divide
+                                              Fuego de barrera pre-anotado: Ninguno         por dos la tirada (usar el número sacado tal
+A 1 de 10.24 y/o 12.22:
+                                              al comienzo.                                  cual).
+•    Bren RWR
+17.19: AT RWR [2 x AT]                                                                          Los pasos de reemplazo se pueden aña-
+                                        12 SS Flak Bn:                                      dir a cualquier ficha de sección de infante-
+17.20: D Coy RWR [1 x Inf]
+                                            Cuando esté disponible, el jugador ale-         ría o vehículos, pero ninguna sección de
+19.19: D Coy RWR [1 x Inf]
+                                        mán puede elegir traer al 12 SS Flak Bn en          infantería puede ser reconstruida en todos
+                                        le mapa. Puede entrar a través de las Zo-           sus pasos (siempre deben tener una pérdi-
+Refuerzos: Por la tabla de refuerzos.
+                                        nas 3–6 y no puede ejecutar misiones de             da de un paso). Las secciones de infantería
+                                        artillería el turno en el que entra. Deben          eliminadas no pueden recibir reemplazos.
+Artillería:
+                                        estar incluidas en una hoja de operaciones          Los pasos de reemplazo para vehículos
+•    12th Field Regt RCA
+                                        implementada para entrar al mapa.                   pueden añadirse a fichas existentes o usar-
+•    13th Field Regt RCA                    El jugador alemán puede elegir enviar-
+•    14th Field Regt RCA (ver CC 2.4.a)                                                     se para reconstruir fichas eliminadas del
+                                        las de vuelta fuera del mapa mediante una           juego y apilarse con otra ficha de la misma
+•    19th Army Field Regt RCA (ver CC hoja de operaciones o bien ejecutar ins-
+                                                                                            compañía (mientras que haya una). Los
+     2.4.a)                             trucciones de fallo. Después de que salgan          pasos de las armas pesadas o de transpor-
+                                        del mapa deben esperar una hora (del jue-           tes no pueden reemplazarse.
+Munición:                               go) antes de que puedan efectuar misiones           Refuerzos alemanes. Los refuerzos ale-
+•    105mm: 70 HE, 30 Smoke, 5 Illum    de artillería otra vez.                             manes se listan en la German Reinforce-
+                                                                                            ment Chart. Los refuerzos alemanes no
+Fuego de barrera pre-anotado: Ninguno Condiciones de Victoria:
+                                                                                            pueden tener hojas de operaciones escritas
+al comienzo.                          La victoria se determina por el control de            (implementadas o no) hasta que estén dis-
+                                      poblaciones clave, pero se ve modificada              ponibles por la tabla de refuerzos. Notar
+Apoyo aéreo: Disponible mediante CC por las pérdidas de carros alemanas y el
+                                                                                            que ésto sólo pasa en el escenario de cam-
+2.3.                                  envío de las tropas de reserva canadienses.           paña; los refuerzos alemanes en los otros
+                                                                                            escenarios pueden tener hojas de operacio-
+Órdenes: Defensa Preparada (E/62 AT y Poblaciones clave: Norrey, Bretteville,
+                                                                                            nes implementadas al comienzo del juego,
+J/3 AT pueden tener ordenes de Reserva). Putot.
+
+
+Página 12 Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                           Canadian Crucible: Brigade Fortess at Norrey
+
+en conformidad con la regla 6.13.e de TCS causa que el límite de la reserva de infan-         5.8 Asalto a Le Mesnil-
+v4.01.                                    tería se sobrepase.                                 Patry
+Refuerzos canadienses. Todos los refuer-       Regreso a la reserva operacional. Cual-             Este escenario tiene lugar el 11 de Ju-
+zos canadienses pueden entrar por las Zo-      quier formación listada en la Canadian         nio después de que los alemanes hubieran
+nas A – D y se tratan conforme a la regla      Reinforcement Release Chart, así como          decidido suspender el ataque al sector ca-
+6.13.e de TCS v4.01.                           los RR y los RWR pueden volver a la re-        nadiense y tomar un rol más defensivo. El
+                                               serva operacional saliendo a través de las     10 de Junio se formó un Grupo O (Grupo
+Reserva operacional canadiense. Ade-           Zonas A – D. Después de salir, entran a        de Órdenes) con los oficiales de la 2ª Bri-
+más de los refuerzos listados, el jugador      formar parte de la reserva operacional ca-     gada Blindada canadiense. El general de
+canadiense puede traer refuerzos de la re-     nadiense y ya no están en juego. Cualquier     brigada Bob Wyman identifico a los acto-
+serva operacional, que se formó para hacer     formación que regrese a la reserva opera-      res involucrados en el débilmente coordi-
+frente a las amenazas alemanas tanto alre-     cional con menos del 50% de sus pasos a        nado plan. Los 1º de Húsares canadienses,
+dedor de Norrey como en otras áreas no         fuerza completa (listados en el Orden de       casi a fuerza completa de nuevo con sus
+cubiertas en la zona de juego.                 Batalla) se le considera “enviada” a propó-    tres secciones, estaban a cargo de capturar
+    La Canadian Operational Reserve            sitos de contabilizar el modificador -1 a la   el pueblo de Cheux (localizado fuera del
+Chart lista las horas a las que ciertas for-   tirada de dado de envíos de refuerzos. Esto    mapa hacia el sur) y asegurar una colina
+maciones de refuerzo están disponibles.        continúa hasta que se hayan añadido un         pronunciada justo al sur del pueblo, mien-
+Empezando desde el 0300 del 8 de Junio,        número suficiente de pasos para recons-        tras que elementos de la 7ª Brigada Blin-
+el jugador canadiense puede tirar 1D6 du-      truir dicha formación a un nivel de al me-     dada y la 50ª División de Infantería britá-
+rante la Fase de Mando de cada turno de        nos 50% (redondear hacia arriba) de sus        nicas avanzarían hacia Villers-Bocage. El
+hora completa. Con una tirada de '5' ó         pasos a fuerza completa. Por lo demás,         avance canadiense los llevaría a través del
+más, puede enviar una formación disponi-       una formación que regresa a la reserva         pueblo de Le Mesnil-Patry. Desafortuna-
+ble desde la reserva operacional canadien-     operacional estratégica se la trata como       damente, los planes originales fueron
+se. Las formaciones enviadas quedan aho-       cualquier otro refuerzo no enviado y puede     abandonados ya que había una nueva ame-
+ra en juego y comienzan el mismo fuera         regresar a la partida mediante la tirada de    naza inminente. Monty tenía informes de
+del tablero. Comienzan el juego sin órde-      dado de envío de reserva.                      inteligencia que decían que los alemanes
+nes (esto es, no pueden incluirse en ningu-                                                   estaban listos para montar una importante
+na hoja de operaciones hasta que son en-       Reserva de emergencia. Durante cual-           ofensiva blindada hacia el sector canadien-
+viadas) pero por lo demás se tratan como       quier Fase de Mando, el jugador canadien-      se desde el área de Le Mesnil-Patry. Inu-
+refuerzos.                                     se puede declarar que envía a la reserva de    sual en la planificación metódica y prepa-
+    La tirada de dado de envío de la reserva   emergencia si los alemanes controlan ac-       ración de artillería, se implementó un
+tiene los siguientes modificadores:            tualmente Putot o Bretteville. El límite de    apresurado plan de ataque con Le Mesnil-
+                                               la reserva de infantería aumenta hasta tres    Patry como objetivo, esperando dislocar el
+Por cada población clave controlada      +1    durante el resto de la partida y el jugador    plan alemán.
+por los alemanes.                              canadiense puede enviar inmediatamente              A los Queen's Own Rifles se les dijo
+Trip Wire (ver abajo).                   +1    una formación de la reserva, entrando au-      que atacaran junto con el 1º de Húsares.
+Reserva de emergencia enviada.           +1    tomáticamente en juego. Además, el juga-       Una escuadra de MGs de los CHLO acom-
+Por cada formación de refuerzo ya        -1    dor canadiense recibe un modificador de        pañaría también al grupo de batalla. La ar-
+enviada.                                       +1 en las tiradas de dado de envío de re-      tillería no estuvo en posición para apoyar
+                                               serva y las restricciones del CDB quedan       y la infantería canadiense lo pagaría muy
+Notar que las formaciones de refuerzo no       suprimidas. Esta opción da al jugador ale-     caro. Durante los últimos días, los alema-
+tienen por qué estar presentes en el mapa      mán de forma inmediata un desplazamien-        nes tuvieron tiempo suficiente para prepa-
+para tener el modificador -1.                  to hacia arriba del nivel de victoria.         rar posiciones atrincheradas.
+                                                                                                   Durante el ataque hubo graves pérdi-
+Comprobar durante cada Fase de Mando si        Trip Wire. Si cualquier ficha alemana en-      das por ambos bandos. El 1º de Húsares
+el modificador total del dado está por de-     tra en un hex al norte de la fila xx.30 (in-   perdió 37 carros. La compañía D de los
+bajo de -2. Si es así, el jugador canadiense   cluida), el jugador canadiense puede en-       QOR perdió el 70% de su dotación. El
+debe inmediatamente declarar el fallo (en      viar una formación de su reserva operacio-     asalto fue intenso con mucho combate
+las hojas de operaciones) de un número         nal en la próxima Fase de Mando. El mo-        cuerpo a cuerpo entre los Pioniere y las
+suficiente de formaciones del refuerzo         dificador +1 a la tirada de envío de reser-    tropas canadienses. Los alemanes demos-
+como para hacer que el modificador vuel-       vas operacionales queda en vigor para el       traron ser una fuerza muy potente y efecti-
+va a -2 ó más y debe hacerlas salir del        resto de la partida.                           va a la defensiva. Sólo el esfuerzo combi-
+mapa.                                                                                         nado de tres divisiones llevaría finalmente
+Reserva de infantería: El jugador cana-        Regla opcional — CDBs. Ignorar todas           a tomar Caen en Julio y otras tres semanas
+diense sólo puede tener a la vez dos bata-     las restricciones (CC 2.2) para el jugador     más eliminar a la 12ª División SS en la
+llones de infantería con hojas implementa-     canadiense así como las limitaciones a las     bolsa de Falaise.
+das. Si, por ejemplo, quiere hacer entrar a    hojas de operaciones alemanas de 3.1.c.
+los CS, debe hacer ejecutar primero las        Esto puede contribuir a una situación más
+instrucciones de fallo bien a los RR o a los   abierta y fluida.
+RWR de todas las hojas implementadas
+durante la Fase de Mando. No se pueden
+hacer tiradas de implementación si eso
+
+
+
+Página 13 Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                          Canadian Crucible: Brigade Fortess at Norrey
+
+Primer Turno:       1340, 11 de Junio         A 2 de 22.14:
+                                              •    5/II/26 SS PzGren Regt (-4 steps)        Regla opcional: Si ambos jugadores están
+Último Turno:       1940, 11 de Junio (19     A 2 de 24.10:                                 de acuerdo, el jugador canadiense recibe el
+                    turnos)                   •    6/II/26 SS PzGren Regt (-3 steps)        13th Field Regiment RCA al comienzo del
+Área del Mapa:      Toda                      A 2 de 22.05:                                 escenario.
+                                              •    2/12 SS Pz Pionier Bn (-3 steps)
+Iniciativa:         Canadiense                A 2 de 22.01:                                 5.9     Escenario hipotético
+Coloca Primero: Canadiense                    •    3/12 SS Pz Pionier Bn (-3 steps)
+                                                                                                Este escenario está confeccionado en
+                                              Con cualquiera de lo de arriba:
+                                                                                            base a información obtenida de varias
+                                              •    8/II/26 SS PzGren Regt
+Información canadiense:                                                                     fuentes, Meeting of Generals y History of
+                                                                                            the 12th SS y es un intento de ver qué hu-
+Despliegue inicial:                           En reserva:                                   biera ocurrido si el 26º Regto PzGren SS
+En carretera ppal. D83 de 36.24 a 37.29       A 2 de 1.01:                                  hubiera estado en su sitio cuando se orde-
+(incluidos), la infantería puede desplegar    •    8/II/12 SS Pz Regt [1 x 3-step PzIV)     nó a la 7ª Brigada ocupar el área designada
+montada en carros de acuerdo con TCS          A 4 de 1.15:                                  como sus objetivos del Día D.
+V4.01 24.1.e:                                 •    5/II/12 SS Pz Regt
+•    B Sqn 1Hus                               •    7/II/12 SS Pz Regt
+                                                                                            Primer Turno:       0600, 7 de Junio
+•    D Coy QOR                                Fuera del mapa (Zona 1)
+     En carretera ppal. D83 de 37.30 a        •    1/12 SS Pz Pionier Bn (-3 steps)         Último Turno:       2400, 7 de Junio (51
+     38.34 (incluidos), la infantería puede                                                                     turnos)
+     desplegar montada en carros de           Calificación de preparación:
+                                                                                            Área del Mapa: Toda
+     acuerdo con TCS V4.01 24.1.e:            La calificación alemana es de 4 para este
+•    A Coy QOR                                escenario. Las unidades citadas como re- Iniciativa:             Canadiense
+•    C Sqn 1Hus                               serva pueden empezar en una hoja de uni-
+                                                                                            Coloca             Alemanes
+•    FGH                                      dades puramente de reserva (esta es una
+                                                                                            Primero:
+                                              excepción a la regla TCS 4.01 6.14.c).
+A 4 hexes de 31.25:
+                                              Para entrar en acción (o al mapa), deben
+•    A Sqn 1Hus (Reserva)
+                                              dibujar su misión en su (probablemente Información alemana:
+•    B, C Coys QOR (Reserva)
+                                              blanca) hoja de operaciones y pasar una ti-
+•    B/CHLO (Reserva)                         rada de dado de comprobación (TCS 4.01 Despliegue inicial:
+                                              6.14.d)                                      Dentro de Putot CDB:
+Las unidades citadas en reserva se listan                                                  •    II/26 SS PzGren Regt
+en la hoja de operaciones principal pero      Artillería:                                  •    716 ID [2x MG]
+anotadas como reserva.                             •    II/12 SS Pz Arty Regt              Dentro de Bretteville CDB:
+                                                   •    12 SS Flak Bn                      •    I/26 SS PzGren Regt
+Apoyo aéreo: Disponible mediante CC                                                        •    716 ID [2 x MG]
+2.3.
+                                              Munición:
+                                                   •    88mm: 20 HE                        Artillería:
+Refuerzos:
+                                                   •    105mm: 25 HE, 5 Humo               •    I/12 SS Pz Arty Regt
+1640 disponibles:
+•   13th Field Regiment RCA                   Fuego de barrera pre-anotado: Ninguno •           II/12 SS Pz Arty Regt
+                                              al comienzo.
+•   105mm: 55 HE, 15 Humo
+                                                                                           Munición:
+                                              Órdenes: Defensa preparada (menos las            •105mm: 40 HE, 5 Humo
+Fuego de barrera pre-anotado: Ninguno
+                                              citadas como reserva)                            •150mm: 25 HE
+al comienzo.
+                                                                                           Fuego de barrera pre-anotado: Ninguno
+                                              Tabla de Eventos Variables: No usra la al comienzo.
+Órdenes: Ataque.
+                                              VET en este escenario.
+                                                                                           Refuerzos:
+Regla especial canadiense:
+                                              Condiciones de Victoria:                     0900 Zonas de entrada 2–4:
+   Con el apresurado ataque a punto de
+                                              La victoria se determina al final de la par- •    1/I/12 SS Pz Regt
+empezar, los ingenieros canadienses no tu-
+                                              tida de acuerdo al grado de éxito de los ca-
+vieron tiempo de despejar el camino. Por
+                                              nadienses.                                   1020 Zona de entrada 2–4:
+tanto, todas las unidades canadienses de-
+ben seguir la red de carreteras y utilizar                                                 •    2/I/12 SS Pz Regt
+                                              Victoria canadiense: Para ganar, el juga-
+movimiento por carretera hasta que lle-
+                                              dor canadiense debe:                         1140 Zonas de entrada 2–4:
+guen al hex 34.11, momento en el que se
+                                              •    Hacer salir 2 secciones de infantería •      3/I/12 SS PzRegt
+pueden dispersar por la campiña.
+                                                   de la la compañía QOR y 5 pasos de Zonas de entrada 2–3:
+                                                   tanques a través de la Zona 2; y        •    15/26 SS PzGren Regt
+Información alemana:                          •    Controlar los hexes 17.05 y 16.02 así
+Despliegue inicial:                                como los hexes adyacentes a ellos.      1200 Zonas de entrada 2–5:
+A 1 de 21.09:                                                                              •    16/26 SS PzGren Regt
+•    7/II/26 SS PzGren Regt (-4 steps)        Cualquier otro resultado es una victoria
+                                              alemana.
+
+
+Página 14 Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                          Canadian Crucible: Brigade Fortess at Norrey
+
+1400 Available:                               •   105mm: 55 HE, 25 Humo, 10 Illum              Pio Plt 1 x Inf (2-4-1 AA6)
+•   12 SS Flak Bn                             1700 Zonas de entrada B–D:                       AT Pl. 6 x 6pdr AT (3-7-0 PB3)
+•   88mm: 15 HE                               •   A/1 Hus                                      Mtr Plt 3 x 3” Mtr (4-18-1 AA4)
+                                              •   C/1 Hus                                      2 x Bren Carrier (1-6-1 AB12)
+1420 Zona de entrada 2:
+•   13/26 SS PzGren Regt                      Órdenes: Ataque.                         1st Battalion, The Cameron Highlanders
+                                                                                       de Ottawa (Machine Gun)
+1540 Zona de entrada 6:                   Tabla de Eventos Variables: No usar la          A Coy 6 x MG (2-8-1 AA5[12])
+•    Begleit/12 SS Pz Div                 VET en este escenario.                          B Coy 2 x MG (2-8-1 AA5[12])
+                                                                                          D Coy 4 x 4.2" Mtr (6-40-3 AA[12])
+1700 Disponibles:                         Condiciones de Victoria:
+•    105mm: 50 HE, 5 Humo, 5 Illum        La victoria se determina al final de la par- 3rd Anti Tank Regiment RCA
+•    50mm: 15 HE                          tida de acuerdo al grado de éxito de los ca- 94th AT Battery
+                                          nadienses en limpiar de unidades alemanas        G Troop 4 x 6pdr AT (3-7-0 PB3[12])
+•    88mm: 25 HE, 5 Humo, 2 Illum
+                                          de Bretteville y Putot.                          H Troop 4 x 6pdr AT (3-7-0 PB3[12])
+                                                                                           J Troop 4 x 6pdr AT (3-7-0 PB3[12])
+Órdenes: Defensa apresurada.
+                                          Los canadienses deben controlar Brettevi-
+                                                                                       105th AT Battery (SP)
+Control: El jugador alemán controla todos lle y Putot. Cualquier otro resultado es una    I Troop 4 x M10 (4-6-2 PP15) [2 x 2-
+los pueblos.                              victoria alemana.
+                                                                                       step]
+                                                                                          L Troop 4 x M10 (4-6-2 PP15) [2 x 2-
+Información canadiense:                   Orden de batalla                             step]
+                                              canadiense y listado de
+Despliegue inicial:                                                                         6th Armoured Regiment (1st Hussars)
+Zona de entrada D:                            fichas
+                                                                                                A Sqn 19 x Sherman (3-5-3 PP15) [5 x
+•   RR (-2 steps)                             3rd Canadian Infantry Division                3-step, 2 x 2-step]
+•   A Coy CHLO [2 x MG]                       7th Brigade                                       B Sqn 19 x Sherman (3-5-3 PP15) [5 x
+Zona de entrada B:                            1st Battalion, The Regina Rifle Regiment      3-step, 2 x 2-step]
+•   RWR (-4 steps)                               A Coy 3 x Inf (4-6-1 AA6)                      C Sqn 14 x Sherman (3-5-3 PP15) [7 x
+•   A Coy CHLO [2 x MG]                          B Coy 3 x Inf (4-6-1 AA6)                  2-step], 5 x Firefly (5-7-3 PP15)
+Zona de entrada B y/o D                          C Coy 3 x Inf (4-6-1 AA6)                      Recce Trp 11 x Stuart (2-5-2 PP24) [3
+•   D Coy CHLO                                   D Coy 3 x Inf (4-6-1 AA6)                  x 3-step, 1 x 2-step]
+•   94/3 AT                                      Pio Plt 1 x Inf (2-4-1 AA6)
+•   248/62 AT                                    AT Pl. 6 x 6pdr AT (3-7-0 PB3)             10th Armoured Regiment (Fort Garry
+Zona de entrada B or C:                          Mtr Plt 3 x 3” Mtr (4-18-1 AA4)            Horse)
+•   Recce/1 Hus                                  2 x Bren Carrier (1-6-1 AB12)                  6 x Sherman (3-5-3 PP15) [3 x 2-step],
+                                                                                            2 x Firefly (5-7-3 PP15)
+Artillería:                                   1st Battalion, The Royal Winnipeg Rifles
+   •13th Field Regiment RCA                       A Coy 3 x Inf (4-6-1 AA6)                 British 62nd AT Regiment
+                                                  B Coy 3 x Inf (4-6-1 AA6)                 246th Battery
+Munición:                                         C Coy 3 x Inf (4-6-1 AA6)                     D Troop 4 x 17pdr AT (5-7-0 PB[12])
+  •105mm: 45 HE, 20 Humo                          D Coy 3 x Inf (4-6-1 AA6)                     E Troop 4 x 17pdr AT (5-7-0 PB[12])
+                                                  Pio Plt 1 x Inf (2-4-1 AA6)               248th Battery
+Fuego de barrera pre-anotado: Ninguno             AT Pl. 6 x 6pdr AT (3-7-0 PB3)                J Troop 4 x M10 (4-6-2 PP15)
+al comienzo.                                      Mtr Plt 3 x 3” Mtr (4-18-1 AA4)           [2 x 2-step]
+                                                  2 x Bren Carrier (1-6-1 AB12)                 K Troop 4 x M10 (4-6-2 PP15)
+Apoyo aéreo: Disponible mediante CC           1st Battalion, The Canadian Scottish          [2 x 2-step]
+2.3.                                          Regiment
+                                                  A Coy 3 x Inf (4-6-1 AA6)                 12th Field Regt RCA (105mm 16/7)
+Refuerzos:                                        B Coy 3 x Inf (4-6-1 AA6)                    11th Field Battery (105mm 12/5)
+0720 Zonas de entrada B–D:                        C Coy 3 x Inf (4-6-1 AA6)                    16th Field Battery (105mm 12/5)
+•    CS                                           D Coy 3 x Inf (4-6-1 AA6)                    43rd Field Battery (105mm 12/5)
+                                                  Pio Plt 1 x Inf (2-4-1 AA6)
+•    A Coy CHLO [2 x MG]
+                                                  AT Pl. 6 x 6pdr AT (3-7-0 PB3)            13th Field Regt RCA (105mm 16/7)
+Estas unidades comienzan en una hoja de
+                                                  Mtr Plt 3 x 3” Mtr (4-18-1 AA4)              22nd Field Battery (105mm 12/5)
+operaciones de reserva solamente. Pueden
+                                                  2 x Bren Carrier (1-6-1 AB12)                44th Field Battery (105mm 12/5)
+entrar una vez que hayan hecho una tirada
+                                                                                               78th Field Battery (105mm 12/5)
+de dado de comprobación (ver TCS v4.01
+                                          8th Brigade
+6.14.b).
+                                          1st Battalion, The Queen's Own Rifles de          14th Field Regt RCA (105mm 16/7)
+1040 Disponibles:
+                                          Canada
+•    12th Field Regiment
+                                             A Coy 3 x Inf (4-6-1 AA6)                      19th Army Field Regt RCA (105mm
+1200 Zonas de entrada B–D:                   B Coy 3 x Inf (4-6-1 AA6)                      16/7)
+•    105/3 AT                                C Coy 3 x Inf (4-6-1 AA6)
+1500 Munición:                               D Coy 3 x Inf (4-6-1 AA6)                      British 79th Medium Regiment RA
+
+
+Página 15 Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                          Canadian Crucible: Brigade Fortess at Norrey
+
+   108th Battery (4.5" 12/5)                     1 Co 3 x Pio (7-6-1 AA6), 2 x MG
+   109th Battery (4.5" 12/5)                  (2-8-1 AA5), 2 x Halftrack (1-6-1 AB18),      2/101 SS Panzer Battalion (Wittman)
+                                              1 x 81mm Mtr (4-20-1 AA4)                         5 x Tiger (5-8-5 PP12) [1 x 2-step, 1 x
+4 x Typhoons (A:30, P:8)                         2 Co 3 x Pio (7-6-1 AA6), 2 x MG (2-       3-step]
+                                              8-1 AA5), 1 x 81mm Mtr (4-20-1 AA4)
+1 x Naval Gun (HMS Rodney, 167/75)               3 Co 3 x Pio (7-6-1 AA6), 2 x MG (2-       Nota: Los corchetes […] indican movi-
+                                              8-1 AA5), 1 x 81mm Mtr (4-20-1 AA4)           miento a orugas y los paréntesis (…) indi-
+Orden de batalla alemán y                                                                   can movimiento a ruedas.
+                                              12th SS Panzer Regiment
+listado de fichas                             I Battalion                                   Notas del diseñador
+12th SS Panzer Division                           1 Co 17 x PzV (5-7-5 PP18) [4 x 2-
+26th SS Panzer Grenadier Regiment             step, 3 x 3-step]                                  El contingente canadiense recibio la
+I Battalion                                       2 Co 17 x PzV (5-7-5 PP18) [4 x 2-        misma importancia en el desembarco ini-
+    1 Co 3 x Inf (7-6-1 AA6) 1 x 81mm         step, 3 x 3-step]                             cial de Normandía que los americanos y
+Mtr (4-20-1 AA4), 2 x MG (2-8-1 AA5)              3 Co 17 x PzV (5-7-5 PP18) [4 x 2-        británicos. Sin embargo, el balance en tér-
+    2 Co 3 x Inf (7-6-1 AA6) 1 x 81mm         step, 3 x 3-step]                             minos de número de tropas en campaña
+Mtr (4-20-1 AA4), 2 x MG (2-8-1 AA5)              4 Co 15 x PzV (5-7-5 PP18) [6 x 2-        pronto se inclino del lado de los america-
+    3 Co 3xInf (7-6-1 AA6) 1 x 81mm Mtr       step, 1 x 3-step]                             nos y en menor medida a los británicos.
+(4-20-1 AA4), 2 x MG (2-8-1 AA5)              II Battalion                                  Las tropas canadienses y su campo de ope-
+    4 Co 3x81mm Mtr (4-20-1 AA4) 3 x              5 Co 19 x PzIV (4-6-3 PP15) [5 x 2-       ración iban a ser pronto eclipsados por el
+75mm AT (4-6-0 PB2(18), 4 x 75mm IG           step, 3 x 3-step]                             plan más grande de derrotar a la Wehrma-
+(4-14-0 AB2(18)), 1 x Pio (5-6-1 AA6)             7 Co 20 x PzIV (4-6-3 PP15) [7 x 2-       cht atacando hacia la región de Alemania
+                                              step, 2 x 3-step]                             del Ruhr industrial. Sin embargo, los cana-
+II Battalion                                      8 Co 19 x PzIV (4-6-3 PP15) [5 x 2-       dienses jugaron un rol vital.
+     5 Co 3 x Inf (7-6-1 AA6) 1 x 81mm        step, 3 x 3-step]                                  Las batallas libradas por los canadien-
+Mtr (4-20-1 AA4), 2 x MG (2-8-1 AA5)                                                        ses a lo largo de la costa de Francia y Paí-
+     6 Co 3 x Inf (7-6-1 AA6) 1 x 81mm 12th SS Werfer Battalion                             ses Bajos se convirtieron en luchas de te-
+Mtr (4-20-1 AA4), 2 x MG (2-8-1 AA5)         1 Battery 150mm Rockets (24)                   naz determinación y de lentas y metódicas
+     7 Co 3 x Inf (7-6-1 AA6) 1 x 81mm                                                      maniobras. Las batallas por Caen y el
+Mtr (4-20-1 AA4), 2 x MG (2-8-1 AA5)     12th SS Panzer Artillery Regiment                  Scheldt, por ejemplo, vieron algunos de
+    8 Co 3 x 81mm Mtr (4-20-1 AA4) 3 x I Battalion (19/8)                                   los enfrentamientos más sangrientos que
+75mm AT (4-6-0 PB2(18)), 4 x 76.2mm          1 Battery (105mm 12/5)                         se iban a encontrar los canadienses. Sus
+IG (4-14-0 AB2(18)), 1 x Pio (5-6-1 AA6)     2 Battery 6 x Wespe (6-40-1 AB12)              habilidades de lucha tenaz les hicieron ga-
+                                         [3 x 2-step] (105mm 12/5)                          narse el respeto tanto de las tropas alema-
+III Battalion                                3 Battery (150mm 18/8)                         nas en el campo de batalla, así como de
+    10 Co 3 x Inf (7-6-1 AA6), 2 x MG    II Battalion (16/7)                                sus lideres. El 8 de Junio la respuesta re-
+(2-8-1 AA5), 2 x SdKfz 251 (3-3-1 PB18)      4 Battery (105mm 12/5)                         gistrada de Rommel a la pregunta de Hi-
+[1 x 2-step]                                 5 Battery (105mm 12/5)                         tler sobre lo que iba mal con su plan fue
+    11 Co 3 x Inf (7-6-1 AA6), 2 x MG        6 Battery (105mm 12/5)                         “podríamos haber arrojado al mar a cual-
+(2-8-1 AA5), 2 x SdKfz 251 (3-3-1 PB18) III Battalion (29/13)                               quier otro ejercito del mundo en la inva-
+[1 x 2-step]                                 7 Battery (150mm 18/8)                         sión excepto a los canadienses”.
+    12 Co 3 x 75mm AT (4-6-0 PB2[18]),       8 Battery (150mm 18/8)                              La mayoría de los juegos de la 2GM
+2 x 75mm IG (4-14-0 AB2[18])                 9 Battery (150mm 18/8)                         que tratan del frente occidental se han di-
+                                             10 Battery (105mm 12/5)                        señado a tan abstracto nivel de unidades
+Regimental Heavy Weapon Companies                                                           que han diluido cualquier intento de mos-
+    13 Co 6 x 150mm IG (8-24-0 AB[12])    12th SS Flak Battalion                            trar un retrato realista de los sucesos desde
+    15 Co 3 x Inf (7-6-1 AA6(18)), 2 x MG      2 Battery 4 x 88mm AA (6-8-0                 el punto de vista táctico. Gracias a Dean y
+(2-8-1 AA5(18)), 2 x 75mm AT (4-6-0       PB[12]))  (88mm 8/4)                              a la introducción de la Tactical Combat
+PB2(18))                                       3  Battery   4 x 88mm AA (6-8-0              Series muchas historias que se quedaron
+    16 Co 3 x Pio (5-6-1 AA6), 1 x 81mm PB[12]) (88mm 8/4)                                  sin contar pueden ahora examinarse. La
+Mtr (4-20-1 AA4), 2 x MG (2-8-1 AA5)                                                        serie TCS ofrece a los diseñadores con in-
+                                          12th SS Escort Company (Begleit)                  clinaciones históricas una oportunidad de
+25th SS Panzer Grenadier Regiment             1 x Inf (7-6-1 AA6(18)), 1 x MG (2-8-         explorar al máximo la doctrina militar de
+III Battalion                             1  AA5(18)),    1 x 75mm IG (4-14-0               una nación.
+    9 Co 3 x Inf (7-6-1 AA6(18)), 2 x MG  AB2(18))                                               El diseño de Canadian Crucible empe-
+(2-8-1 AA5(18)), 1 x 81mm Mtr (4-20-1                                                       zó su incubación desde 1988, cuando ter-
+AA4(18))                              German support                                        miné de leer una excelente narración de la
+                                      716th Infantry Division                               batalla entre la 3ª División canadiense y la
+Regimental Heavy Weapons Companies       4 x MG (2-8-3 AA5)                                 12ª SS División Panzer escrita por Tony
+   14 Co 2 x 20mm AA (1-4-0 PB3(18))                                                        Foster titulada “Meeting of Generals”.
+   15 Co 3 x Inf (4-6-1 AA6(18)), 3 x Panzer Lehr Division                                  Tony es del hijo del general de brigada
+75mm AT (4-6-0 PB2(18))               5/II/902 PG Lehr Regiment                             H.W. Foster, jefe de la 7ª Brigada de In-
+                                           1 x Inf (7-6-1 AA6), 1 x MG (2-8-1               fantería. Después de mi introducción a la
+12th SS Panzer Pionier Battalion      AA5)                                                  serie TCS en 1993, sentí que esta serie era
+
+
+Página 16 Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                             Canadian Crucible: Brigade Fortess at Norrey
+
+el catalizador necesario para abrir las eta-    intentos de observación, así que se tomó la     Por tanto, se le dio un factor de moral de 1
+pas finales de Canadian Crucible.               decisión de limitar al jugador canadiense       a los alemanes de la 12ª SS.
+     Me llevó más tiempo del inicialmente       el abuso del fuego rápido de batallón todo           La información del mapa era abundan-
+esperado adquirir toda la información ne-       el tiempo. Lo que echaba de menos al leer       te y vino de varias maneras desde fotos aé-
+cesaria para comprobar una y otra vez el        sobre estas batallas era el fuego esporádico    reas, mapas de guerra históricos y fotos
+material de origen. La organización alema-      que ocurría de continuo y desde ambos           personales hasta los mapas actuales
+na resultó ser la más problemática, ya que      bandos, que incluía a francotiradores, fu-      1:25.000 de Francia de la serie azul.
+la mayoría de los registros de la División      siles, ametralladoras, fuego de mortero y            Una vez más, gracias a Mike Bech-
+se habían perdido, pero con la ayuda de         el siempre presente fuego supresor de la        thold, la mayoría de la información sobre
+Dean, fui capaz de obtener información          artillería.                                     el terreno vino de él. Un militar y amigo,
+bastante buena. Uno de los puntos a consi-           La totalidad del frente de la 7ª Brigada   Ken Reid me proporcionó los mapas de la
+derar fue el soporte de artillería alemana.     estaba continuamente siendo sondeado por        escala actual de 1:25.0000 en un reciente
+La 12ª SS tenía bastantes piezas, 52 en to-     la 12ª SS y la RCA hizo un trabajo ejem-        viaje a Francia.
+tal; sin embargo su efecto fue como mu-         plar de defensa de la posición canadiense.           Además, un sentido agradecimento ex-
+cho esporádico durante el lapso de tiempo            Los alemanes tendrán un número             tendido a Stanle Medland y Lorne Hanso
+representado en el juego. Una razón fue-        enorme de carros cuando se juegue al es-        que estuvieron allí en Junio del 44 como
+ron las interferencias electrónicas de los      cenario de campaña. Históricamente la in-       miembros del 3º Regto antitanque. Su con-
+canadienses. Este simple factor ayudo, a        tención alemana era expulsar a los cana-        tribución fue muy apreciada para ayudar-
+nivel táctico, a mantener la confusión y        dienses de sus áreas de concentración           me a atar algunos cabos sueltos. John
+frustración que los alemanes sintieron du-      mientras que mantendrían sus pérdidas de        Mundie y Mike Traynor también me ayu-
+rante los primeros días de la invasión. Las     los carros al mínimo. Decidía ayudar al ju-     daron a comprobar algunos hechos para fi-
+comunicaciones entre las baterías y sus         gador alemán a considerar las consecuen-        jar las localizaciones de algunas unidades;
+observadores adelantados no era fiable. In-     cias al incluir puntos de victoria negativos    y por último, si bien no menos importante,
+cluso no se llegó a enlazar por radio a los     por pérdida de tanques alemanes.                gracias especiales a Perry Andrus por toda
+Regimientos 25º y 26º hasta el 9 de Junio.           El juego tiene siete escenarios que aís-   su ayuda y apoyo. Sin la ayuda y el interés
+Sin embargo, esta guerra electrónica (EW)       lan los diversos encuentros conocidos           sincero de estas personas, este proyecto
+no fue unilateral, ya que la 12ª SS poseía      como “la primera batalla de Caen” y fuer-       nunca habría llegado a su término.
+una compañía cuya sola misión era lidiar        za a los jugadores a observar qué precaria
+con la guerra electrónica (EW) y sus            era la línea canadiense en los primeros         La 3º División de Infantería
+contra-medidas (CEW). Durante los pri-          cuatro días en Normandía. Lo que hagas
+meros días, los canadienses iba a sufrir al-    en el escenario de campaña reflejará lo         Canadiense.
+gunas bajas debido a las operaciones de         que hayas aprendido en los primeros esce-           Pendiente.
+aquella unidad. Después de que fueran           narios.
+capturados unos códigos de radio por los             Unas palabras finales sobre el mapa y
+alemanes, éstos fueron capaces en varias        la información sobe las unidades. Con la        Notas Históricas
+ocasiones de redirigir el fuego artillero ca-   ayuda de Mike Bechthold de la Universi-
+                                                                                                    Pendiente.
+nadiense a las propias líneas canadienses       dad Wilfrid Laurier fui capaz de conseguir
+mientras se organizaban para el ataque.         mucho de la tan ansiada información sobre
+     Es de interés notar que los cuatro regi-   composición de las unidades y su implica-       El Regimiento: ¿ qué
+mientos RCA que tomaron parte en la in-         ción. Traté de ser objetivo en la asignación    significa para el ejército
+vasión comprendían 24 Priest (105 mm)           de los factores de moral. Quería represen-
+cada uno. La sustitución de los cañones de      tar el gran poder de permanencia de ambos
+                                                                                                canadiense ?
+25 libras se realizó justo antes del Día D y    bandos cuando se hiciera contacto con el        Por Rick McKown.
+fué para dar a la 3ª División un extra de       enemigo.                                            Pendiente.
+movilidad. Los regimientos volverían a re-           El factor de moral canadiense (1) pue-
+cuperar sus 25 libras más adelante en la        de suscitar muchos comentarios, pero si
+campaña.                                        lees la historia verás que la mayoría de las    Bibliografía
+     Recibí escasa información de la escue-     rendiciones canadienses ocurrían sólo des-           Bernage, Georges and Jeanne, Frédé-
+la de la RCA en Shilo, Manitoba, lo que         pués de que a munición se hubiera agotado       rik. Trois jours en enfer. Bayeux: Heimdal,
+fue decepcionante por decirlo amablemen-        o después de grandes pérdidas cuando ata-       2009.
+te. La información que sí conseguí sugería      caban. El ejército canadiense era un grupo
+que cada sección de 4 cañones era capaz         de soldados voluntarios bien entrenados,           Copp, Terry and Vogel, Robert. Maple
+de adquirir sus propios objetivos y lanzar      El único inconveniente era su falta de ex-         Leaf Route: Caen. Alma, Ont: Maple
+fuego de supresión sobre el objetivo. Las       periencia en combate. De manera similar,        Leaf Route, 1983.
+bajas alemanas no fueron muy altas inclu-       la Hitlerjugend estaban bien entrenados
+so si el fuego se concentraba (8 de los 24      pero eran inexpertos en combate. Estaban            Copp, Terry and Bechthold, Mike. Ca-
+cañones del regimiento). En el marco tem-       altamente motivados, eran invencibles en        nadian Military History. Vol. 13, No 1-2
+poral en el que se desarrolla el juego, los     su forma de pensar y bien dirigidos por         60thAnniversary D-Day issue. The Cana-
+canadienses estaban acumulando munición         oficiales y suboficiales veteranos del fren-    dian Battlefield in Normandy: A Visitors
+en las playas pero sin embargo era econo-       te Este ¡Menuda combinación! Una y otra         Guide. Wilfrid Laurier University, 2004.
+mizada en situaciones críticas. Esta es la      vez los granaderos aguantaron en defensa
+razón para la poca cantidad de munición         contra las fuerzas británicas y canadienses,       Foster, Tony. Meeting de Generals.
+de artillería de cada escenario. Los altos      incluso con ratios que excedían los 5:1.        Agincourt, Ont: Methuen,1986.
+campos de trigo ofrecían escondite a los
+
+
+Página 17 Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+Multi-Man Publishing, Inc.                                          Canadian Crucible: Brigade Fortess at Norrey
+
+    Foulds, Tony. In support de the Cana-       Roy, Reginald H. 1944: The Cana-               3rd Canadian Anti-Tank Regiment.
+dians: A British Anti-Tank Regiment’s first dians in Normandy. Toronto: Macmillan           War Diary, June 1944. RG24
+five weeks in Normandy. Canadian Milita- de Canada in collaboration with the Cana-
+ry History, Spring, 1998: Vol. 7, No 2., dian War Museum, 1984.                               Cameron Highlanders de Ottawa
+pgs. 71-78.                                                                                 (MG). War Diary, June 1944. RG24.
+                                                Stacey, C.P. The Victory Campaign:
+    Haller, Oliver. The defeat de the 12th The Operation in North-West Europe,                 Maps/Aerial Photos:
+SS, 7-10 June 1944. Canadian Military 1944-1945. Vol. III. Ottawa: Queen's Prin-               French blue series 1:25,000 map de
+History, Spring, 1996: Vol. 3, No 1., pgs. ter, 1966.                                       Caen and area.
+8-25.                                                                                          Aerial photos de Bretteville, Norrey,
+                                                Tascona, Bruce. Little Black Devils: A      Putot and Le Mesnil-Patry. July 1944.
+    Hastings, Max. Overlord: D-Day and History de the Royal Winnipeg Rifles.
+the Battle de Normandy. New York: Simon Winnipeg, Frye Pub. for Royal Winnipeg
+& Schuster, 1984.                           Rifles, c1983.
+
+     Luther, Craig W. H. Blood and Honor:       Zuehlke, Mark. Holding Juno. Toron-
+     The History de the 12th SS Panzer Di- to: Douglas and McIntyre, 2005.
+vision “Hitler Youth”. 1943-1945. Hoover
+Institution Archives, 1988.                     National Archives de Canada, unpu-
+                                           blished war diary’s
+     Martin, Charles. Battle Diary: From
+D-Day and Normandy to the Zuider Zee            1st Bn Queen’s Own Rifles. War Dia-
+and VE. Toronto: Dundurn Press, 1994.      ry, June 1944. RG24
+                                                1st Bn Royal Winnipeg Rifles. War
+     Meyer, Hubert. The History de the Diary, June 1944. RG24
+12th SS Panzerdivision “Hitlerjugend”.          1st Bn Canadian Scottish Regiment.
+Winnipeg: J.J. Fedorowicz Publishing, War Diary, June 1944. RG24
+1994.                                           1st Bn Regina Rifles Regiment. War
+                                           Diary, June 1944. RG24
+     Meyer, Kurt. Grenadiere. Winnipeg:         6th Canadian Armoured Regiment.
+J.J. Fedorowicz Publishing, 1994.          War Diary, June 1944. RG24
+
+
+
+
+Página 18 Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2013 All Rights Reserved.
+

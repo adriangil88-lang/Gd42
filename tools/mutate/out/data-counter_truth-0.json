@@ -1,0 +1,42 @@
+[
+ {
+  "file": "counter_truth.json",
+  "path": "muestras.US-485",
+  "from": "4|10|4",
+  "to": "4|10|4~",
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_truth.json",
+  "path": "muestras.US-485",
+  "from": "4|10|4",
+  "to": "4|10|4~",
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_truth.json",
+  "path": "muestras.US-485",
+  "from": "4|10|4",
+  "to": "4|10|4~",
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_truth.json",
+  "path": "muestras.G-460",
+  "from": "-|-|1",
+  "to": "-|-|1~",
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_truth.json",
+  "path": "muestras.G-460",
+  "from": "-|-|1",
+  "to": "-|-|1~",
+  "killed": false,
+  "by": null
+ }
+]

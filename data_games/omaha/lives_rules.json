@@ -1,0 +1,101 @@
+{
+ "fuente": "OMH_Lives_v31.pdf (Omaha Lives, Playing Omaha under TCS 3.1 Rules; D. Powell, Operations 21, 1996)",
+ "reglas": [
+  {
+   "sec": "1.1",
+   "tema": "terrain",
+   "regla": "Terrain Effects Chart: Open=Open; Beach=Billiard Table; Hedgerow=Partly Protective; Forest=Partly Protective; Red Buildings=Protective; Black Buildings=Partly Protective; Defensive Zone=Protective y unidades consideradas dug in; Shingle=Open para spotting y Partly Protective para fuego que cruza lados de guijarros",
+   "cita": "Defensive\n Zone"
+  },
+  {
+   "sec": "1.2",
+   "tema": "movement",
+   "regla": "Excepción a 20.1b: +1 MP por cada 2 niveles de elevación cambiados (cada 2 curvas); en pendiente extrema solo se paga el coste de pendiente extrema",
+   "cita": "units must pay only +1 MP for each 2"
+  },
+  {
+   "sec": "1.3",
+   "tema": "mines",
+   "regla": "Minefield imposible por MP: la unidad gasta todos sus MP, se resuelve overwatch (21.0d), luego el intento de brecha (21.3); queda en el hex de partida y puede pasar a modo combate; en la siguiente Action Phase cruza la brecha; nunca cruza un lado prohibido",
+   "cita": "may attempt to breach it"
+  },
+  {
+   "sec": "2.1",
+   "tema": "landing",
+   "regla": "No más de 1/3 (redondeado hacia arriba) de las lanchas disponibles por playa (Dog Red, Easy Green…); no hace falta dividir cada clase de barco en tercios; ej.: 12 LCA + 4 LCT = 16 barcos → máx. 6 por playa",
+   "cita": "more than one third of available landing craft"
+  },
+  {
+   "sec": "2.2",
+   "tema": "naval/LCTR",
+   "regla": "Los fuegos de LCT(R) según 17.7a de la serie 3.1; el jugador US sigue teniendo 4 fuegos al inicio",
+   "cita": "The US player still has 4 available fires"
+  },
+  {
+   "sec": "2.4",
+   "tema": "beach obstacles",
+   "regla": "La regla 20.0b sirve para probar o despejar hexes de obstáculo de playa; si el lado opuesto de un hex abierto es impasable, el jugador elige otro lado alternativo",
+   "cita": "beach obstacle hexes"
+  },
+  {
+   "sec": "2.6",
+   "tema": "naval",
+   "regla": "Desde el turno 0940 del 6 junio: una misión de destructor por turno, fast fire con potencia de fuego equivalente a 155mm; se usa siempre la última tabla de ajuste (7 hexes o más) y la fila US; autoobservada con LOS según las reglas",
+   "cita": "one destroyer mission"
+  },
+  {
+   "sec": "2.9",
+   "tema": "ammo",
+   "regla": "Toda la munición como en la serie 3.1 (HE y humo divididos entre 4); inicial: procedimiento de Omaha y luego dividir el resultado entre 4; cañones en mapa en fuego directo gastan un Battery Fire por turno",
+   "cita": "HE and smoke divided by 4"
+  },
+  {
+   "sec": "2.10",
+   "tema": "air",
+   "regla": "Tabla de poder aéreo US: 2-5 ninguna; 6-8 1xA-20; 9-10 2xA-20; 11-12 4xA-20",
+   "cita": "4x A-20"
+  },
+  {
+   "sec": "3.3",
+   "tema": "pillbox",
+   "regla": "Pillbox = tanque inmóvil, blanco puntual (Point Fire o AT Roll), Buttoned Up por Area Fire, siempre dug in; defensa 6 (ignorar la de 4); Point Fire: terreno Protective (Defensive Zone), blanco -1 dug in, -1 fire mode, -1 humo/zona de artillería; Area Fire: terreno -3, blanco -1 humo/zona, -2 punto con defensa ≥2, +1 crossfire; AT roll puede hacerse desde hexes adyacentes",
+   "cita": "Pillbox units have a defense of 6"
+  },
+  {
+   "sec": "3.10",
+   "tema": "ammo",
+   "regla": "Munición de artillería alemana según serie 3.1: HE y humo divididos entre 4",
+   "cita": "divided by 4"
+  },
+  {
+   "sec": "3.13",
+   "tema": "TRP",
+   "regla": "TRP alemanes: 4 en el mapa A y 5 en el B; anotados antes de empezar; ninguno a más de 6 hexes del guijarro ni hacia el mar; sirven de punto de observación para misiones (se cuenta distancia, sin LOS) usando la banda de alcance de la tabla de ajuste",
+   "cita": "On Map A, the German player may use 4 TRPs"
+  },
+  {
+   "sec": "4.6a",
+   "tema": "overwatch",
+   "regla": "Una unidad que saca 64-66 en la tabla de área o puntual disparando overwatch contra una unidad/pila en la playa (hex hacia el mar del guijarro) recibe marcador Fired y no puede volver a disparar overwatch en esa fase; el pillbox marcado lo está para ambas armas",
+   "cita": "immediately marked with a Fired marker"
+  },
+  {
+   "sec": "4.6b",
+   "tema": "shingle",
+   "regla": "Unidades que entran en un hex protegido por guijarros desde uno no protegido no reciben protección; las que parten de uno protegido a otro protegido sí",
+   "cita": "do not get the benefit of Shingle protection"
+  },
+  {
+   "sec": "5.1",
+   "tema": "command",
+   "regla": "Command Prep US = 8 desde el inicio hasta 1200 del 7 junio (incluido); después 4 para la 1.ª División y 5 para la 29.ª",
+   "cita": "the US Command Prep Rating is 8"
+  },
+  {
+   "sec": "6.0",
+   "tema": "victory",
+   "regla": "En los escenarios 1, 2, 5, 8 y 9 el jugador US debe controlar completamente St. Laurent sur Mer a las 1800 del 6 junio o el nivel de victoria se desplaza uno a favor alemán",
+   "cita": "St. Laurent sur Mer by 1800 6 June"
+  }
+ ]
+}

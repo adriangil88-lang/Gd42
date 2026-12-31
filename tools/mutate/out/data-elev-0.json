@@ -1,0 +1,322 @@
+[
+ {
+  "file": "elev.json",
+  "path": "1.01.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "2.19.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "4.03.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "5.23.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "7.07.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "8.26.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "10.10.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "11.30.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "13.14.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "14.33.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "16.17.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "18.02.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "19.21.0",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "21.06.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "22.24.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "24.09.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "25.28.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "27.13.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "28.31.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "30.16.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "31.35.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "33.19.0",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "35.04.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "36.22.0",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "38.07.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "39.26.0",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "41.11.0",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "42.29.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "44.14.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "45.33.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "47.18.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "49.02.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "50.21.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "52.05.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "53.25.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "55.09.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "56.28.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "58.12.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "59.32.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "elev.json",
+  "path": "61.16.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "file": "unit_names.json",
+  "path": "unidades.Smith.piezas",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.Bingham.piezas",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.10/1716 Artillery.piezas",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.3/1/352 Battery.piezas",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.AT/1 Flak.piezas",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.E/2/115 M.piezas",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.B/197.piezas",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.A/467.piezas",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.B/1/16.piezas",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.H/2/115 AT.piezas",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.C/1/115.piezas",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.F/2/16.piezas",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.D/1/16 MG.piezas",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.M/3/116 M.piezas",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.AT/115.piezas",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.D/1/18 MG.piezas",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.186 FA Bn.piezas",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.M/3/18 M.piezas",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.B/1/26.piezas",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.K/3/18 M.piezas",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.L/3/115 M.piezas",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.3/517 M.piezas",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.6/2/915 M.piezas",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.Pio/915.piezas",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.3/1/901 IG75.piezas",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.1/Fus.piezas",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.2/Fus.piezas",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.1/1/901.piezas",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.1/513.piezas",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ },
+ {
+  "file": "unit_names.json",
+  "path": "unidades.Ersatz M.piezas",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_vsav_oracle.js"
+ }
+]

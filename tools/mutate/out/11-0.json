@@ -1,0 +1,182 @@
+[
+ {
+  "file": "web/src/engine/fire.js",
+  "line": 33,
+  "from": "2",
+  "to": "3",
+  "killed": true,
+  "by": "fire_mods_oracle.js",
+  "code": "if (mods.roadMoving) oth += 2;"
+ },
+ {
+  "file": "web/src/engine/tables.js",
+  "line": 8,
+  "from": "6",
+  "to": "7",
+  "killed": true,
+  "by": "sentence9_oracle.js",
+  "code": "T.d6 = () => { T.rolls++; return 1 + Math.floor(T.rng() * 6); };"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 179,
+  "from": "!==",
+  "to": "===",
+  "killed": true,
+  "by": "mines_oracle.js",
+  "code": "if (side === 'german' && st.phase !== 'command') return { ok: false, why: 'el alemán sólo retira Minefields en su Command Phase (1.5e)' };"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 56,
+  "from": "3",
+  "to": "4",
+  "killed": true,
+  "by": "impulse_oracle.js",
+  "code": "const b = i + n >= 3 ? ma - i * ma / 3 : n === 1 ? ma / 3 : A.impCum(ma, i + n) - A.impCum(ma, i); return Math.max(0, Math.min(rem, b)); };"
+ },
+ {
+  "file": "web/src/engine/state.js",
+  "line": 151,
+  "from": "17",
+  "to": "18",
+  "killed": true,
+  "by": "errata_oracle.js",
+  "code": "if (/(14|16|17) TR#/.test(key)) return TRACKS.cb;"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 364,
+  "from": "===",
+  "to": "!==",
+  "killed": true,
+  "by": "sentence9_oracle.js",
+  "code": "A.areaVulnerable = (u, firerCls) => { const d = u.ty && u.ty.defense; if (!d) return true; if (d.target_class === 'Point') return false; if (d.label === 'B-1' &"
+ },
+ {
+  "file": "web/src/engine/artmission.js",
+  "line": 284,
+  "from": "===",
+  "to": "!==",
+  "killed": false,
+  "by": null,
+  "code": "for (const side of [st.firstArt || st.first, other(st.firstArt || st.first)]) for (const m of st.arty.missions.filter(x => x.side === side && x.state === 'place"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 142,
+  "from": "<=",
+  "to": "<",
+  "killed": false,
+  "by": null,
+  "code": "A.canCarry = (st, p, v) => { if (!p || !v || !p.hex || p.hex !== v.hex || p.side !== v.side || v.category !== 'vehicle' || v.steps <= 0 || p.steps <= 0 || p.mou"
+ },
+ {
+  "file": "web/src/engine/opsheet.js",
+  "line": 228,
+  "from": "||",
+  "to": "&&",
+  "killed": false,
+  "by": null,
+  "code": "OP.fail = (st, sheet, ids) => { const part = ids || sheet.units; if (!ids) sheet.state = 'failed'; else sheet.units = sheet.units.filter(id => !ids.includes(id)"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 630,
+  "from": "&&",
+  "to": "||",
+  "killed": false,
+  "by": null,
+  "code": "const outcome = aLeft && !dLeft ? 'attacker' : dLeft && !aLeft ? 'defender' : 'draw';"
+ },
+ {
+  "file": "web/src/engine/movement.js",
+  "line": 23,
+  "from": "===",
+  "to": "!==",
+  "killed": true,
+  "by": "move_oracle.js",
+  "code": "c = (b === 0 && col(base, cls, snow) === 'ot') ? num(col(rowOf('Clear'), cls, snow)) : b; // Buildings/Village: 'otro terreno' del hex (se asume despejado)"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 692,
+  "from": "||",
+  "to": "&&",
+  "killed": false,
+  "by": null,
+  "code": "for (const [nm, k] of [['fireArea', 'fire'], ['firePoint', 'fire'], ['assault', 'assault'], ['overrun', 'assault']]) { const f = A[nm]; if (f) A[nm] = (st, map,"
+ },
+ {
+  "file": "web/src/engine/deploy.js",
+  "line": 93,
+  "from": "===",
+  "to": "!==",
+  "killed": false,
+  "by": null,
+  "code": "let i = 0; for (const id of unplaced) { const u = st.units[id]; let tries = 0, h; while (tries++ < pool.length) { h = pool[i++ % pool.length]; if (D.deployOk(st"
+ },
+ {
+  "file": "web/src/engine/status.js",
+  "line": 147,
+  "from": "&&",
+  "to": "||",
+  "killed": false,
+  "by": null,
+  "code": "if (!stk.some(u => u.status.paralyzed) && stk.some(u => u.status.asSup) && stk.reduce((a, u) => a + u.steps, 0) >= 2 && S.asSupDecider && S.asSupDecider(st, map"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 569,
+  "from": "&&",
+  "to": "||",
+  "killed": false,
+  "by": null,
+  "code": "if (st.arty && st.arty.cont && st.arty.cont.length && entered[0]) { const b = (R ? require('./artmission.js') : root.ARTMISSION).entering(st, map, entered[0].ui"
+ },
+ {
+  "file": "web/src/engine/victory.js",
+  "line": 20,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "control_oracle.js",
+  "code": "for (const u of Object.values(st.units)) if (u.side === 'german' && u.hex && u.steps > 0 && !u.isMarker) { taint.add(u.hex); for (const n of map.neighbors(u.hex"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 508,
+  "from": "===",
+  "to": "!==",
+  "killed": false,
+  "by": null,
+  "code": "let t = A.pfPicker ? A.pfPicker(st, who, cands.slice(), who === side ? 'firer' : 'defender') : null; if (!t || !cands.includes(t)) t = cands.slice().sort((a, b)"
+ },
+ {
+  "file": "web/src/engine/artmission.js",
+  "line": 99,
+  "from": "||",
+  "to": "&&",
+  "killed": true,
+  "by": "errata_oracle.js",
+  "code": "const sd = a.side.soviet, bats = (plan.bats || []).map(n => sd.bats[n]); if (!bats.length || bats.some(b => !b)) return { ok: false, why: 'batería desconocida' "
+ },
+ {
+  "file": "web/src/engine/opsheet.js",
+  "line": 94,
+  "from": "||",
+  "to": "&&",
+  "killed": true,
+  "by": "mines_oracle.js",
+  "code": "if (!map || sheet.type !== 'Prep.Defense' || sheet.minesLaid || sheet.side !== 'german') return [];   // GD'42 1.5e: solo el alemán usa minefields"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 484,
+  "from": "||",
+  "to": "&&",
+  "killed": false,
+  "by": null,
+  "code": "for (const id of uids) { const u = st.units[id]; if (!u || !u.ty || !u.ty.fire || u.ty.fire.firer_class !== 'P') continue; const d = A.dist(map, u.hex, hex); if"
+ }
+]

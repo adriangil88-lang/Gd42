@@ -1,0 +1,170 @@
+[
+ {
+  "file": "beach_map.json",
+  "path": "limites_sector_x.1",
+  "from": 1686,
+  "to": 1687,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "limites_sector_x.3",
+  "from": 2660,
+  "to": 2661,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "limites_sector_x.5",
+  "from": 3636,
+  "to": 3637,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "limites_sector_x.7",
+  "from": 4610,
+  "to": 4611,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "limites_sector_x.9",
+  "from": 5585,
+  "to": 5586,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "limites_sector_x.11",
+  "from": 6559,
+  "to": 6560,
+  "killed": true,
+  "by": "omaha_beach_oracle.js"
+ },
+ {
+  "file": "beach_map.json",
+  "path": "limites_sector_x.13",
+  "from": 7537,
+  "to": 7538,
+  "killed": true,
+  "by": "omaha_beach_oracle.js"
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Dog Red.2",
+  "from": 1160,
+  "to": 1161,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Dog Red.4",
+  "from": 2000,
+  "to": 2001,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Easy Green.0",
+  "from": 2100,
+  "to": 2101,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Easy Green.2",
+  "from": 2550,
+  "to": 2551,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Easy Green.4",
+  "from": 3250,
+  "to": 3251,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Easy Red.0",
+  "from": 2640,
+  "to": 2641,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Easy Red.2",
+  "from": 3530,
+  "to": 3531,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Easy Red.4",
+  "from": 4280,
+  "to": 4281,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Fox Green.0",
+  "from": 4060,
+  "to": 4061,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Fox Green.2",
+  "from": 4800,
+  "to": 4801,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Fox Green.4",
+  "from": 5651,
+  "to": 5652,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Fox Red.0",
+  "from": 5965,
+  "to": 5966,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Fox Red.2",
+  "from": 6850,
+  "to": 6851,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "beach_map.json",
+  "path": "puntas_de_flecha_x_px.Fox Red.4",
+  "from": 7617,
+  "to": 7618,
+  "killed": false,
+  "by": null
+ }
+]

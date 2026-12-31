@@ -1,0 +1,191 @@
+[
+ {
+  "file": "web/src/engine/deploy.js",
+  "line": 38,
+  "from": "1",
+  "to": "2",
+  "killed": false,
+  "by": null,
+  "code": "const A = pts[bi], B = pts[bi + 1], dx = B[0] - A[0], dy = B[1] - A[1], len = Math.hypot(dx, dy) || 1; let nx = -dy / len, ny = dx / len; if (nx * dir[0] + ny *"
+ },
+ {
+  "file": "web/src/engine/victory.js",
+  "line": 78,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "for (const t of data.towns) { const hs = V.villageHexes(map, t.hex); const sov = Object.values(st.units).some(u => u.side === 'soviet' && u.hex && hs.includes(u"
+ },
+ {
+  "file": "web/src/engine/artmission.js",
+  "line": 284,
+  "from": "===",
+  "to": "!==",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "for (const side of [st.firstArt || st.first, other(st.firstArt || st.first)]) for (const m of st.arty.missions.filter(x => x.side === side && x.state === 'place"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 142,
+  "from": "<=",
+  "to": "<",
+  "killed": false,
+  "by": null,
+  "code": "A.canCarry = (st, p, v) => { if (!p || !v || !p.hex || p.hex !== v.hex || p.side !== v.side || v.category !== 'vehicle' || v.steps <= 0 || p.steps <= 0 || p.mou"
+ },
+ {
+  "file": "web/src/engine/opsheet.js",
+  "line": 228,
+  "from": "||",
+  "to": "&&",
+  "killed": false,
+  "by": null,
+  "code": "OP.fail = (st, sheet, ids) => { const part = ids || sheet.units; if (!ids) sheet.state = 'failed'; else sheet.units = sheet.units.filter(id => !ids.includes(id)"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 425,
+  "from": "||",
+  "to": "&&",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "A.isIllum = (st, map, hex) => { if (!st.arty || Cl.kind(st.turn) !== 'Night') return false; for (const h of Object.keys(st.arty.illum || {})) if (A.dist(map, h,"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 630,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "const outcome = aLeft && !dLeft ? 'attacker' : dLeft && !aLeft ? 'defender' : 'draw';"
+ },
+ {
+  "file": "web/src/engine/carriers.js",
+  "line": 44,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "C.canBatteryMission = b => b.steps >= 2 && b.mode === 'fire' && !b.status.fired && !b.status.suppressed && !b.status.paralyzed;   // 24.6e"
+ },
+ {
+  "file": "web/src/engine/opsheet.js",
+  "line": 143,
+  "from": "42",
+  "to": "43",
+  "killed": false,
+  "by": null,
+  "code": "if (s.type === 'Attack' && K.noAttackImpl(st.turn)) { rep.push({ sheet: s.id, weighted: s.weighted, skipped: 'GD\\'42 1.4f: no se tira para implementar un Attack"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 692,
+  "from": "||",
+  "to": "&&",
+  "killed": false,
+  "by": null,
+  "code": "for (const [nm, k] of [['fireArea', 'fire'], ['firePoint', 'fire'], ['assault', 'assault'], ['overrun', 'assault']]) { const f = A[nm]; if (f) A[nm] = (st, map,"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 573,
+  "from": "1",
+  "to": "2",
+  "killed": false,
+  "by": null,
+  "code": "if (stk.length) { const r = ML.attackFoot(sm); const e = { step: 'mines', r }; log.push(e); const ms = /^-(\\d+) step/.exec(r.result || ''); if (ms) removeArea(s"
+ },
+ {
+  "file": "web/src/engine/deploy.js",
+  "line": 93,
+  "from": "===",
+  "to": "!==",
+  "killed": false,
+  "by": null,
+  "code": "let i = 0; for (const id of unplaced) { const u = st.units[id]; let tries = 0, h; while (tries++ < pool.length) { h = pool[i++ % pool.length]; if (D.deployOk(st"
+ },
+ {
+  "file": "web/src/engine/fire.js",
+  "line": 52,
+  "from": "3",
+  "to": "4",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "cols.forEach((c, i) => { const l = lab[c]; if (!l) return; const m = /^(\\d+)(?:-(\\d+))?(\\+)?$/.exec(l); const lo = +m[1], hi = m[3] ? Infinity : (m[2] ? +m[2] :"
+ },
+ {
+  "file": "web/src/engine/status.js",
+  "line": 147,
+  "from": "&&",
+  "to": "||",
+  "killed": false,
+  "by": null,
+  "code": "if (!stk.some(u => u.status.paralyzed) && stk.some(u => u.status.asSup) && stk.reduce((a, u) => a + u.steps, 0) >= 2 && S.asSupDecider && S.asSupDecider(st, map"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 569,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "if (st.arty && st.arty.cont && st.arty.cont.length && entered[0]) { const b = (R ? require('./artmission.js') : root.ARTMISSION).entering(st, map, entered[0].ui"
+ },
+ {
+  "file": "web/src/engine/carriers.js",
+  "line": 43,
+  "from": "24",
+  "to": "25",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "C.defaultGun = mm => mm < 100 ? { fs: 4, range: 14 } : mm <= 130 ? { fs: 6, range: 24 } : { fs: 8, range: 40 };"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 508,
+  "from": "===",
+  "to": "!==",
+  "killed": false,
+  "by": null,
+  "code": "let t = A.pfPicker ? A.pfPicker(st, who, cands.slice(), who === side ? 'firer' : 'defender') : null; if (!t || !cands.includes(t)) t = cands.slice().sort((a, b)"
+ },
+ {
+  "file": "web/src/engine/mines.js",
+  "line": 22,
+  "from": "===",
+  "to": "!==",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "X.sortieBase = terr => terr === 'fullWoods' ? 7 : (terr === 'protective' || terr === 'partly') ? 5 : 3;"
+ },
+ {
+  "file": "web/src/engine/deploy.js",
+  "line": 34,
+  "from": "330",
+  "to": "331",
+  "killed": false,
+  "by": null,
+  "code": "let sx = 0, sy = 0, k = 0; for (const m of M) if ((m[0] - best[0]) ** 2 + (m[1] - best[1]) ** 2 <= 330 * 330) { sx += m[0]; sy += m[1]; k++; } const mx = sx / k"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 484,
+  "from": "||",
+  "to": "&&",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "for (const id of uids) { const u = st.units[id]; if (!u || !u.ty || !u.ty.fire || u.ty.fire.firer_class !== 'P') continue; const d = A.dist(map, u.hex, hex); if"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 183,
+  "from": "===",
+  "to": "!==",
+  "killed": true,
+  "by": "mutant_oracle.js",
+  "code": "A.removeFarMines = (st, map, prob, rnd) => { const out = []; for (const h of A.removableMines(st, map, 'soviet')) if (prob === undefined || rnd() < prob) { dele"
+ }
+]

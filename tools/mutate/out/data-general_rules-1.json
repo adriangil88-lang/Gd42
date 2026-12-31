@@ -1,0 +1,26 @@
+[
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Clear",
+  "from": 75,
+  "to": 76,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Hvy Rain",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.playa adyacente a la correcta",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ }
+]

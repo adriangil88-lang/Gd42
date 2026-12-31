@@ -1,0 +1,146 @@
+[
+ {
+  "file": "module_tables.json",
+  "path": "tirada_base.9-10",
+  "from": "Release Company or Battery",
+  "to": "Release Company or Battery~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "tirada_base.11-12",
+  "from": "Formation DR",
+  "to": "Formation DR~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "formation_dr.2",
+  "from": "PzJg Bn (5x StuG, máx. 10) o una compañía Pio",
+  "to": "PzJg Bn (5x StuG, máx. 10) o una compañía Pio~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "formation_dr.3",
+  "from": "2/915: compañía, o unidades de Bn, o unidades regimentales",
+  "to": "2/915: compañía, o unidades de Bn, o unidades regimentales~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "formation_dr.4",
+  "from": "1/916: compañía, o unidades de Bn, o unidades regimentales",
+  "to": "1/916: compañía, o unidades de Bn, o unidades regimentales~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "formation_dr.10",
+  "from": "30 Mobile Brigade: una compañía",
+  "to": "30 Mobile Brigade: una compañía~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "formation_dr.11",
+  "from": "Fus Bn: una compañía o armas de Bn",
+  "to": "Fus Bn: una compañía o armas de Bn~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "formation_dr.5-9",
+  "from": "(en blanco en el tablero)",
+  "to": "(en blanco en el tablero)~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "pz_lehr_dr.2",
+  "from": "901/Lehr: una compañía",
+  "to": "901/Lehr: una compañía~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "pz_lehr_dr.3",
+  "from": "901/Lehr: cualquier 3 unidades regimentales de 901/Lehr",
+  "to": "901/Lehr: cualquier 3 unidades regimentales de 901/Lehr~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "pz_lehr_dr.11",
+  "from": "130/Lehr: 6x Pz Mk IV (máx. 18)",
+  "to": "130/Lehr: 6x Pz Mk IV (máx. 18)~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "pz_lehr_dr.12",
+  "from": "Recon/Lehr: una compañía",
+  "to": "Recon/Lehr: una compañía~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "pz_lehr_dr.4-10",
+  "from": "(en blanco en el tablero)",
+  "to": "(en blanco en el tablero)~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "cabeceras_refuerzos_historicos.0",
+  "from": "1020 June 6",
+  "to": "1020 June 6~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "cabeceras_refuerzos_historicos.1",
+  "from": "1100 June 6",
+  "to": "1100 June 6~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "cabeceras_refuerzos_historicos.3",
+  "from": "1700 June 6",
+  "to": "1700 June 6~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "cabeceras_refuerzos_historicos.4",
+  "from": "2300 June 6",
+  "to": "2300 June 6~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ },
+ {
+  "file": "module_tables.json",
+  "path": "cabeceras_refuerzos_historicos.7",
+  "from": "1700 June 7",
+  "to": "1700 June 7~",
+  "killed": true,
+  "by": "omaha_germanchart_oracle.js"
+ }
+]

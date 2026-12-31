@@ -1,0 +1,182 @@
+[
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 484,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "sentence7_oracle.js",
+  "code": "for (const id of uids) { const u = st.units[id]; if (!u || !u.ty || !u.ty.fire || u.ty.fire.firer_class !== 'P') continue; const d = A.dist(map, u.hex, hex); if"
+ },
+ {
+  "file": "web/src/engine/deploy.js",
+  "line": 38,
+  "from": "1",
+  "to": "2",
+  "killed": false,
+  "by": null,
+  "code": "const A = pts[bi], B = pts[bi + 1], dx = B[0] - A[0], dy = B[1] - A[1], len = Math.hypot(dx, dy) || 1; let nx = -dy / len, ny = dx / len; if (nx * dir[0] + ny *"
+ },
+ {
+  "file": "web/src/engine/artmission.js",
+  "line": 41,
+  "from": "||",
+  "to": "&&",
+  "killed": true,
+  "by": "sentence8_oracle.js",
+  "code": "const bats = {}; for (const b of (st.artillery && st.artillery[side]) || []) {"
+ },
+ {
+  "file": "web/src/engine/artillery.js",
+  "line": 6,
+  "from": "<=",
+  "to": "<",
+  "killed": true,
+  "by": "arty_oracle.js",
+  "code": "A.sizeIdx = mm => mm <= 100 ? 0 : mm <= 120 ? 1 : mm <= 130 ? 2 : mm <= 200 ? 3 : mm <= 300 ? 4 : 5;"
+ },
+ {
+  "file": "web/src/engine/victory.js",
+  "line": 78,
+  "from": "&&",
+  "to": "||",
+  "killed": false,
+  "by": null,
+  "code": "for (const t of data.towns) { const hs = V.villageHexes(map, t.hex); const sov = Object.values(st.units).some(u => u.side === 'soviet' && u.hex && hs.includes(u"
+ },
+ {
+  "file": "web/src/engine/opsheet.js",
+  "line": 96,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "mines_oracle.js",
+  "code": "const inf = sheet.units.map(id => st.units[id]).filter(u => u && u.steps > 0 && u.hex && u.category === 'infantry' && !u.isMarker);"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 332,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "sentence7_oracle.js",
+  "code": "A.canFire = (u, rangeHexes) => u.mode === 'fire' && !u.status.paralyzed && !u.status.modeChg && !u.status.fired && !u.status.atSFA && !u.status.moved && !u.stat"
+ },
+ {
+  "file": "web/src/engine/artmission.js",
+  "line": 192,
+  "from": "===",
+  "to": "!==",
+  "killed": true,
+  "by": "sentence7_oracle.js",
+  "code": "for (const m of st.arty.missions) { if (m.state !== 'adjusted' || m.type === 'Smoke' || m.type === 'Illum') continue; out.push(m); }"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 425,
+  "from": "||",
+  "to": "&&",
+  "killed": false,
+  "by": null,
+  "code": "A.isIllum = (st, map, hex) => { if (!st.arty || Cl.kind(st.turn) !== 'Night') return false; for (const h of Object.keys(st.arty.illum || {})) if (A.dist(map, h,"
+ },
+ {
+  "file": "web/src/engine/carriers.js",
+  "line": 44,
+  "from": "&&",
+  "to": "||",
+  "killed": false,
+  "by": null,
+  "code": "C.canBatteryMission = b => b.steps >= 2 && b.mode === 'fire' && !b.status.fired && !b.status.suppressed && !b.status.paralyzed;   // 24.6e"
+ },
+ {
+  "file": "web/src/engine/opsheet.js",
+  "line": 143,
+  "from": "42",
+  "to": "43",
+  "killed": false,
+  "by": null,
+  "code": "if (s.type === 'Attack' && K.noAttackImpl(st.turn)) { rep.push({ sheet: s.id, weighted: s.weighted, skipped: 'GD\\'42 1.4f: no se tira para implementar un Attack"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 573,
+  "from": "1",
+  "to": "2",
+  "killed": false,
+  "by": null,
+  "code": "if (stk.length) { const r = ML.attackFoot(sm); const e = { step: 'mines', r }; log.push(e); const ms = /^-(\\d+) step/.exec(r.result || ''); if (ms) removeArea(s"
+ },
+ {
+  "file": "web/src/engine/fire.js",
+  "line": 52,
+  "from": "3",
+  "to": "4",
+  "killed": false,
+  "by": null,
+  "code": "cols.forEach((c, i) => { const l = lab[c]; if (!l) return; const m = /^(\\d+)(?:-(\\d+))?(\\+)?$/.exec(l); const lo = +m[1], hi = m[3] ? Infinity : (m[2] ? +m[2] :"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 157,
+  "from": "||",
+  "to": "&&",
+  "killed": true,
+  "by": "sentence7_oracle.js",
+  "code": "p.mounted = false; p.mountedOn = null; v.mpUsed = (v.mpUsed || 0) + 3; p.mpUsed = (p.mpUsed || 0) + 1; return { ok: true }; };"
+ },
+ {
+  "file": "web/src/engine/carriers.js",
+  "line": 43,
+  "from": "24",
+  "to": "25",
+  "killed": false,
+  "by": null,
+  "code": "C.defaultGun = mm => mm < 100 ? { fs: 4, range: 14 } : mm <= 130 ? { fs: 6, range: 24 } : { fs: 8, range: 40 };"
+ },
+ {
+  "file": "web/src/engine/movement.js",
+  "line": 33,
+  "from": "||",
+  "to": "&&",
+  "killed": true,
+  "by": "sentence8_oracle.js",
+  "code": "MV.canEnter = (cost, mpLeft, mpFull) => cost !== Infinity && (cost <= mpLeft || mpLeft === mpFull);"
+ },
+ {
+  "file": "web/src/engine/mines.js",
+  "line": 22,
+  "from": "===",
+  "to": "!==",
+  "killed": false,
+  "by": null,
+  "code": "X.sortieBase = terr => terr === 'fullWoods' ? 7 : (terr === 'protective' || terr === 'partly') ? 5 : 3;"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 72,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "sentence8_oracle.js",
+  "code": "if (st.command === false || (u.assigned && !sheetTreated) || !u.rally || !map.hexes[u.rally] || OP.canDigIn === undefined) return reach;"
+ },
+ {
+  "file": "web/src/engine/deploy.js",
+  "line": 34,
+  "from": "330",
+  "to": "331",
+  "killed": false,
+  "by": null,
+  "code": "let sx = 0, sy = 0, k = 0; for (const m of M) if ((m[0] - best[0]) ** 2 + (m[1] - best[1]) ** 2 <= 330 * 330) { sx += m[0]; sy += m[1]; k++; } const mx = sx / k"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 183,
+  "from": "===",
+  "to": "!==",
+  "killed": false,
+  "by": null,
+  "code": "A.removeFarMines = (st, map, prob, rnd) => { const out = []; for (const h of A.removableMines(st, map, 'soviet')) if (prob === undefined || rnd() < prob) { dele"
+ }
+]

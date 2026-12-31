@@ -1,0 +1,482 @@
+[
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.5.3",
+  "from": 62,
+  "to": 63,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.5.5",
+  "from": 52,
+  "to": 53,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.5.7",
+  "from": 42,
+  "to": 43,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.5.9",
+  "from": 32,
+  "to": 33,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.6.1",
+  "from": 65,
+  "to": 66,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.6.3",
+  "from": 64,
+  "to": 65,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.6.5",
+  "from": 56,
+  "to": 57,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.6.7",
+  "from": 46,
+  "to": 47,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.6.9",
+  "from": 34,
+  "to": 35,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.7.2",
+  "from": 65,
+  "to": 66,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.7.4",
+  "from": 64,
+  "to": 65,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.7.6",
+  "from": 56,
+  "to": 57,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.7.8",
+  "from": 51,
+  "to": 52,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.7.10",
+  "from": 35,
+  "to": 36,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.8.4",
+  "from": 65,
+  "to": 66,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.8.6",
+  "from": 62,
+  "to": 63,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.8.8",
+  "from": 54,
+  "to": 55,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.8.10",
+  "from": 46,
+  "to": 47,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.9.5",
+  "from": 64,
+  "to": 65,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.9.7",
+  "from": 62,
+  "to": 63,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "command_prep.rows_by_command_prep_plus_op_sheet_size.9.9",
+  "from": 54,
+  "to": 55,
+  "killed": true,
+  "by": "cmd_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_success_table.base_number_to_roll_one_die.Open/Billiard",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_success_table.base_number_to_roll_one_die.Full woods hex (no roads or trails)",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_success_table.modifiers.1.mod",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_success_table.modifiers.3.mod",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_point_fire_table.modifiers.1.mod",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "sortie.sortie_point_fire_table.modifiers.3.mod",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.1",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.3",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.5",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.7",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.9",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.columns.11",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.modifiers_column_shifts.0.shift",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.modifiers_column_shifts.2.shift",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.modifiers_column_shifts.4.shift",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.modifiers_column_shifts.6.shift",
+  "from": -2,
+  "to": -1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.starting_column_if_not_otherwise_given.CW, German",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_adjustment.starting_column_if_not_otherwise_given.Soviet, Japanese",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_point_fire.modifiers.1.mod",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_point_fire.modifiers.3.mod",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.base_number_2d6.Billiard or Open.in_hex",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.base_number_2d6.Partly Protective.in_hex",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.base_number_2d6.Protective.in_hex",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.modifiers.0.mod",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.modifiers.2.mod",
+  "from": -2,
+  "to": -1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.modifiers.4.mod",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "at_roll.modifiers.6.mod",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.range_columns_hexes.1",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.range_columns_hexes.3",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.range_columns_hexes.5",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.range_columns_hexes.7",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.base_range_by_target_type.IG, AA, Artillery",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_target.0.shift",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_target.2.shift",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_target.4.shift",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_target.6.shift",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_firer.0.shift",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_both_cumulative.1.shift",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_target_stacking.rows.0.mod",
+  "from": -3,
+  "to": -2,
+  "killed": false,
+  "by": null
+ }
+]

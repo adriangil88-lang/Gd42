@@ -1,0 +1,46 @@
+// ORÁCULO frase a frase (Ronda 55): 17.4g, 18.10b, 20.1h, 20.2e, 21.0d, 22.0h/k, 23.0c/j/k.
+const fs = require('fs'), path = require('path'), root = path.join(__dirname, '../..');
+require(root + '/web/src/engine/tables.js').load(require(root + '/web/assets/tables.json'));
+const GD = require(root + '/web/assets/gd42_data.json'), R = require(root + '/web/assets/roster.json'), T = require(root + '/web/assets/unit_types.json'), UT = T.types;
+const A = require(root + '/web/src/engine/actions.js'), AM = require(root + '/web/src/engine/artmission.js'), G = require(root + '/web/src/engine/state.js'), H = require(root + '/web/src/engine/hexmap.js'), F = require(root + '/web/src/engine/fire.js');
+const hx = require(root + '/web/assets/hexes.json'), map = H.build(hx, require(root + '/web/assets/elev.json'));
+let n = 0, bad = 0; const viol = (r, m) => { bad++; console.log('VIOL', r, m); }, eq = (r, got, exp, w) => { n++; if (JSON.stringify(got) !== JSON.stringify(exp)) viol(r, `${w}: motor ${JSON.stringify(got)}, texto ${JSON.stringify(exp)}`); };
+let seed = 4242; Math.random = () => { seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0; return seed / 4294967296; };
+const nb = h => Object.values(hx[h][5]).filter(q => hx[q]), clear = h => hx[h][2] === 'clear' && !Object.values(hx[h][3] || {}).some(f => f.includes('river'));
+const c0 = Object.keys(hx).find(h => h[0] === 'W' && clear(h) && nb(h).length === 6 && nb(h).every(q => clear(q) && nb(q).length === 6 && nb(q).every(clear))); const D = hx[c0][5];
+const mk = (uid, side, hex, key, steps, extra) => Object.assign({ uid, side, hex, steps, stepsMax: Math.max(steps, UT[key].steps || 4), mode: 'fire', ty: UT[key], category: UT[key].category, status: {}, battalion: 'X', type: key, mpUsed: 0, ma: (UT[key].move && (UT[key].move.ma || UT[key].move.ma_foot)) || 6, moveClass: UT[key].move && UT[key].move.move_class || 'foot' }, extra || {});
+const sinf = Object.keys(UT).find(k => /^su_/.test(k) && UT[k].category === 'infantry'), inf = 'de_inf_d3_f5', tank = 'de_stugIIIF';
+const mkSt = us => { const st = { turn: '1000', day: 1, phase: 'action1', active: 'german', snow: false, units: {}, arty: { illum: {}, cont: [], missions: [] }, smoke: {}, mines: {}, log: [], scenario: '4.1', command: false, sfaHex: {} }; for (const u of us) { u.phaseHex = u.hex; st.units[u.uid] = u; } return st; };
+const fresh = () => { const st = G.newGame(R, T.types, '4.1', { seed: 1 }); AM.init(st, GD); st.turn = '1000'; st.active = 'german'; st.first = 'german'; return st; };
+// 17.4g: los Barrages atacan a la pila que ENTRA en/adyacente a su Attack Zone (adyacente = mitad); fuera no
+{ const st = fresh(); const b = Object.values(st.arty.side.german.bats).find(x => x.kind === 'battery' && x.onmap.length); const adj = D.N, far = hx[hx[hx[D.N][5].N][5].N][5].N;
+  st.arty.cont = [{ side: 'german', type: 'HE', bats: [b.name], hex: c0, good: true, continuous: true, state: 'adjusted' }];
+  const run = (h) => { const us = [mk('s1', 'soviet', h, sinf, 5, { stepsMax: 5 })]; us.forEach(u => { st.units[u.uid] = u; }); const r = AM.enteringStack(st, map, us, h, { rollF: 66, rollM: 11 }); delete st.units.s1; return r; };
+  const rz = run(c0), ra = run(adj), rf = run(far); eq('17.4g', [!!rz, !!ra, rf], [true, true, null], 'ataca en zona y adyacente, no lejos'); eq('17.4g', rz[0].strength > ra[0].strength || rz[0].col !== undefined, true, 'adyacente con la mitad de fuerza'); }
+// 18.10b: la artillería On-Map que dispara una Misión ofrece UN Trigger Fire-based; Continuous se retira si quedan <2 pasos sin Suppressed/Paralyzed
+{ const st = fresh(); const b = Object.values(st.arty.side.german.bats).find(x => x.kind === 'battery' && x.onmap.length); for (const id of b.onmap) { const u = st.units[id]; u.hex = D.S; u.steps = 1; u.mode = 'fire'; u.status = {}; }
+  const w = mk('w', 'soviet', D.SE, sinf, 4); st.units.w = w; st.overwatch = true; st.arty.missions = [{ side: 'german', type: 'HE', bats: [b.name], hex: c0, state: 'adjusted', good: true, continuous: true }]; st.arty.cont = [];
+  const rep = AM.resolve(st, map, { rolls: [], rollF: 11, rollM: 11, rollP: 2 }); eq('18.10b', [Array.isArray(rep.ow), rep.ow.length <= 1], [true, true], 'un solo Trigger'); const low = b.onmap.map(id => st.units[id]).filter(u => u.steps > 0 && !u.status.suppressed && !u.status.paralyzed).reduce((a, u) => a + u.steps, 0);
+  eq('18.10b', st.arty.cont.some(c => c.bats.includes(b.name)), low >= 2, 'Continuous sólo se mantiene con >=2 pasos operativos'); }
+// 20.1h: Slow Go / Blocks ya no se usan (la TEC no tiene tales filas)
+{ const rows = require(root + '/web/assets/tables.json').gd42_terrain_effects.rows.map(r => r.terrain); eq('20.1h', rows.filter(t => /slow|block/i.test(t)), [], 'sin Slow Go ni Blocks'); }
+// 20.2e: un Impulse de Vehicles sólo se hace entre Vehicles (infantería no entra en el stack de Impulse); los transportados no cuentan
+{ const v = mk('v', 'german', D.N, tank, 2, { mode: 'move', ma: 12, moveClass: 'tracked' }), i = mk('i', 'german', D.N, inf, 3, { mode: 'move' }), v2 = mk('v2', 'german', D.N, tank, 2, { mode: 'move', ma: 12, moveClass: 'tracked' }); const st = mkSt([v, i, v2]);
+  eq('20.2e', [!!A.moveStack(st, map, ['v', 'i'], c0, { impK: 1 }), v.hex, i.hex], [false, D.N, D.N], 'vehículo+infantería no mueven juntos en Impulse');
+  const p = mk('p', 'german', D.N, inf, 3, { mode: 'move', mounted: true, mountedOn: { carrier: false, uid: 'v' } }); st.units.p = p; const r = A.moveStack(st, map, ['v', 'v2'], c0, { impK: 1 }); eq('20.2e', [!!r, p.hex === v.hex], [true, true], 'dos Vehicles sí; el pasajero va con su Vehicle'); }
+// 21.0d: no hay Dummy Minefields: ni en el motor ni en los datos
+{ let src = ''; const walk = d => { for (const f of fs.readdirSync(d)) { const p = path.join(d, f); fs.statSync(p).isDirectory() ? walk(p) : /\.js$/.test(f) && (src += fs.readFileSync(p, 'utf8')); } }; walk(path.join(root, 'web/src/engine')); eq('21.0d', [/dummy/i.test(src.replace(/\/\/.*$/gm, '').replace(/'dummy'/g, '')), /dummy/i.test(JSON.stringify(GD))], [false, false], 'sin Dummy Minefields'); }
+// 22.0h: en Asalto: AT Rolls, Point Fires y Area Fires en cualquier orden y todas las Area consolidadas en UN fuego por bando y ronda
+{ let rounds = 0, ok = true; for (let k = 0; k < 60; k++) { const st = mkSt([mk('a', 'german', D.N, inf, 4, { mode: 'move' }), mk('a2', 'german', D.N, inf, 4, { mode: 'move' }), mk('t', 'soviet', c0, sinf, 4), mk('t2', 'soviet', c0, sinf, 4)]); st.overwatch = false; const r = A.assault(st, map, ['a', 'a2'], c0, { defSYR: false }); if (!r.ok) continue;
+    for (const l of r.log || []) if (l.ra !== undefined || l.rd !== undefined) { rounds++; if (Array.isArray(l.ra) || Array.isArray(l.rd)) ok = false; } }
+  eq('22.0h', [rounds > 0, ok], [true, true], 'un solo fuego de Área consolidado por bando'); }
+// 22.0k: la formación con Vehicle Morale fallido hace SYR inmediata; el resto del hex sigue; 17.8c
+{ const v = mk('v', 'german', D.N, tank, 2, { mode: 'move', moraleKind: 'vehicle', battalion: 'VX' }), i = mk('i', 'german', D.N, inf, 3), e = mk('e', 'soviet', c0, sinf, 3); const st = mkSt([v, i, e]); const GS = require(root + '/web/src/engine/state.js'); st.vmFails = [GS.vmKey(v)]; const out = A.resolveVMFails(st, map, [c0]); eq('22.0k', [out.length, v.hex !== D.N, i.hex], [1, true, D.N], 'sólo el Vehicle se retira'); }
+// 23.0c: Overrun usa el terreno del hex objetivo en la Fire Table; Asalto normal no (sin modificadores de terreno)
+{ const wood = Object.keys(hx).find(h => h[0] === 'W' && hx[h][2] === 'buildings' && nb(h).length === 6 && nb(h).some(q => clear(q))); const att = nb(wood).find(clear); const exit = nb(wood).find(q => q !== att && clear(q)); const orig = F.area; const seen = []; F.area = function (f, tgt, mods, roll) { seen.push(tgt.terrain + '|' + (mods && mods.terrainOverride)); return orig.apply(this, arguments); };
+  for (let k = 0; k < 30 && !seen.length; k++) { const st = mkSt([mk('v', 'german', att, tank, 2, { mode: 'move', ma: 12, moveClass: 'tracked' }), mk('t', 'soviet', wood, sinf, 4), mk('t2', 'soviet', wood, sinf, 4)]); st.overwatch = false; const rr = A.overrun(st, map, ['v'], wood, exit, {}); if (process.env.DBG) console.log(rr.ok, rr.why); } F.area = orig;
+  eq('23.0c', seen.length > 0 && seen.every(x => /Protective/.test(x) && /undefined$/.test(x)), true, 'Overrun: terreno del hex objetivo sin anularlo ' + seen.slice(0, 2)); }
+// 23.0k / 23.0j: Overrun consecutivo no ofrece Trigger de Overwatch de Movimiento; Impulses consecutivos suman MP (1/3, 2/3, total)
+{ let ow = 0, ran = 0; for (let k = 0; k < 40; k++) { const st = mkSt([mk('v', 'german', D.N, tank, 2, { mode: 'move', ma: 12, moveClass: 'tracked' }), mk('t', 'soviet', c0, sinf, 3), mk('o', 'soviet', hx[D.S][5].S, sinf, 3)]); st.overwatch = true; const r = A.overrun(st, map, ['v'], c0, D.S, { consecutive: true }); if (!r.ok) continue; ran++; if (r.ow) ow++; }
+  eq('23.0k', [ran > 0, ow], [true, 0], 'sin Trigger de movimiento en Overrun consecutivo'); eq('23.0j', [A.impCum(12, 1), A.impCum(12, 2), A.impCum(12, 3), A.impCum(10, 2)], [4, 8, 12, 7], 'Impulses consecutivos: 1/3, 2/3 redondeado, total'); }
+console.log(`sentence10_oracle: ${n} comprobaciones, ${bad} violaciones`); process.exit(bad ? 1 : 0);

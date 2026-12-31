@@ -1,0 +1,242 @@
+[
+ {
+  "file": "terrain.json",
+  "path": "hexes.A04.26.stip",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.A10.03.rbrown",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "omaha_module_oracle.js"
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.A17.02.prim",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.A25.20.bld",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.A33.26.blk",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.A41.19.prim",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.A49.03.bld",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.B08.18.blk",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.B16.06.sec",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.B25.21.redb",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.B33.05.river",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.B42.12.tint",
+  "from": 3,
+  "to": 4,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.B50.05.rgrey",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.C06.13.defband",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.C13.27.stip",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.C19.07.rgrey",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.C26.21.defband",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.C33.35.stip",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.C39.15.rbrown",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.C46.29.prim",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.D02.08.bld",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.D09.20.blk",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.D16.34.sec",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.D22.13.redb",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.D29.28.river",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.D35.08.sec",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.D42.21.redb",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "hexes.D48.01.river",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "edges.B17.05|B18.04.hedge",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "terrain.json",
+  "path": "edges.D50.31|D51.31.hedge",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ }
+]

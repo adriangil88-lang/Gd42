@@ -1,0 +1,962 @@
+[
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.0.id",
+  "from": "0",
+  "to": "0~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.4.t",
+  "from": "Steep Slope Steep Slopes can affect lines of sight between non-adjacent units. A Steep Slope symbol (shown on the Terrain Effects Chart) blocks LOS to and from units which are down hill of, and adjacent to, this symbol. Steep Slopes also affect movement, as shown on the Terrain Effects Chart.",
+  "to": "Steep Slope Steep Slopes can affect lines of sight between non-adjacent units. A Steep Slope symbol (shown on the Terrain Effects Chart) blocks LOS to and from units which are down hill of, and adjacent to, this symbol. Steep Slopes also affect movement, as shown on the Terrain Effects Chart.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.9.id",
+  "from": "1.4a",
+  "to": "1.4a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.13.t",
+  "from": "Initial Orders In all scenarios, players may draw up Op Sheets of their choice before play begins. Such Op Sheets can also be drawn up for reinforcements. All such Op Sheets are implemented before play begins. If the player waits until the game begins to issue Op Sheets to reinforcements, those reinforcements are handled according to series rule 6.13e.",
+  "to": "Initial Orders In all scenarios, players may draw up Op Sheets of their choice before play begins. Such Op Sheets can also be drawn up for reinforcements. All such Op Sheets are implemented before play begins. If the player waits until the game begins to issue Op Sheets to reinforcements, those reinforcements are handled according to series rule 6.13e.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.18.id",
+  "from": "1.5b",
+  "to": "1.5b~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.22.c",
+  "from": "2.0 German Special Rules",
+  "to": "2.0 German Special Rules~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.27.id",
+  "from": "2.3",
+  "to": "2.3~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.31.c",
+  "from": "3.0 Soviet Special Rules",
+  "to": "3.0 Soviet Special Rules~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.36.t",
+  "from": "Pre-planned Barrages The Soviet player may utilize pre-planned artillery barrages in order to mass the fire of his artillery. This method of fire is the only way in which the Katyusha or Fast Fire rules may be used. Pre-planned missions may be plotted for any turn desired at the start of each scenario, including the first turn. However, new missions may not be scheduled to arrive for at least six hours after the last turn of execution. No artillery working on a pre-planned mission may fire in any other way. Plotting requires the player to record the firing unit, mission start time, initial target hex, and Fast Fire option. The duration of pre-plotted missions can be one, two or three turns but is determined when the mission is planned and may not be changed. Artillery with a pre-plotted mission pending may not fire other (regular) missions until after the preplotted mission is completed. Pre-plotted missions may not be cancelled. Missions may be plotted regardless of ammunition supply but barrages will cease the moment that there is insufficient ammunition to conduct fire. Pre-planned barrages may be HE\nor Continuous Fire missions as desired by the Soviet player, but this is also determined when the mission is planned. Pre-planned Fire Missions are conducted during the Air & Artillery Phase as listed in the TCS 4.0 rules. Spotting is not required but all fire must roll for scatter. Roll a single die for direction and then another die for distance: 2–3 4–5\nNo scatter 1 hex 2 hexes 3 hexes\nRockets scatter per TCS rule 18.6c, rolling a die for direction and a die for distance. To determine the mission adjustment, roll another single die: 1-3 is a Good Shoot, 4-6 is a Bad Shoot.",
+  "to": "Pre-planned Barrages The Soviet player may utilize pre-planned artillery barrages in order to mass the fire of his artillery. This method of fire is the only way in which the Katyusha or Fast Fire rules may be used. Pre-planned missions may be plotted for any turn desired at the start of each scenario, including the first turn. However, new missions may not be scheduled to arrive for at least six hours after the last turn of execution. No artillery working on a pre-planned mission may fire in any other way. Plotting requires the player to record the firing unit, mission start time, initial target hex, and Fast Fire option. The duration of pre-plotted missions can be one, two or three turns but is determined when the mission is planned and may not be changed. Artillery with a pre-plotted mission pending may not fire other (regular) missions until after the preplotted mission is completed. Pre-plotted missions may not be cancelled. Missions may be plotted regardless of ammunition supply but barrages will cease the moment that there is insufficient ammunition to conduct fire. Pre-planned barrages may be HE\nor Continuous Fire missions as desired by the Soviet player, but this is also determined when the mission is planned. Pre-planned Fire Missions are conducted during the Air & Artillery Phase as listed in the TCS 4.0 rules. Spotting is not required but all fire must roll for scatter. Roll a single die for direction and then another die for distance: 2–3 4–5\nNo scatter 1 hex 2 hexes 3 hexes\nRockets scatter per TCS rule 18.6c, rolling a die for direction and a die for distance. To determine the mission adjustment, roll another single die: 1-3 is a Good Shoot, 4-6 is a Bad Shoot.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.40.c",
+  "from": "3.0 Soviet Special Rules",
+  "to": "3.0 Soviet Special Rules~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.45.t",
+  "from": "Replacements\nEach day on the 0300 turn during the Command Phase the Soviet player rolls three dice and receives that number of steps as replacements (actually stragglers and reorganized troops.) These may be added to any Infantry or MG unit. Also roll one die for recovered vehicles: that number of Vehicle steps may be added to any multi-step vehicle counters (i.e. tanks) with step losses.",
+  "to": "Replacements\nEach day on the 0300 turn during the Command Phase the Soviet player rolls three dice and receives that number of steps as replacements (actually stragglers and reorganized troops.) These may be added to any Infantry or MG unit. Also roll one die for recovered vehicles: that number of Vehicle steps may be added to any multi-step vehicle counters (i.e. tanks) with step losses.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.50.id",
+  "from": "4.4",
+  "to": "4.4~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.0.blocks.54.t",
+  "from": "Storm Across the Luchessa\nThe Soviet steamroller finally gets moving and threatens a breakthrough. First Turn: 0700, 1 Dec Last Turn: 1600, 1 Dec (26 turns) Map Area: All - except the area on the South Map that is south of the Luchessa River and east of S11.xx.\nSoviet Information:\nSet up: south of Luchessa River west of W23.xx or on road west of Starukhi: • 185 Rifle (-18xInf, -3xMG) south of Luchessa River west of S06.xx: • 1Gd TB (-12xT-34s, -18xInf) • 49 TB (-12xT-34s, -12xInf) • 1 MB [1 & 2 Co, 14 TR + 445 & 446 Mot] (-6xT-34, -30xInf, -4xMG) • 1 Bn, 35AT (-3xAT) Bogoroditskoe Bridge: Repaired Artillery: • 1-695 Art (w/ barrage pre-plot) • 461 Art (w/ barrage pre-plot) • 1-405 Rkt (w/ barrage pre-plot) • 1-376 How (w/ barrage pre-plot) Ammunition: • 76mm: 24xHE, 6xSmk, 1xIll • 122mm: 6xHE • Katyusha: 3xBarrages Orders: • 185 Rifle - take Travino • 1Gd TB/49 TB/1 MB take Vasil'tsova.\nGerman Information:\nSet up: north of Luchessa River west of W18.xx: • Jagd.110 (-15xInf) • 2 Co, Pio.186 (-6xInf) • 1 Co, Pio.110 (-2xInf) north of Luchessa River from W18.xx –W31.xx: • II Bn, Gr.R.GD less 10 Co\n(-30xInf, -10xMG) north of Luchessa River fromW32.xx –W37.xx: • Pio.GD (-12xInf) • 19 Co, Gr.R.GD • 1 Co, Fla.GD [2x20mm] • 7 Co, Fla.49 [2x88mm] north of Luchessa River from W38.30– S04.26 • II Bn, Gr.R.252 (-6xInf, -2xMG) • 3 Co, Pz.Jg.GD [2x50mm] w/i 1 of S08.26: • 17 Co, Gr.R.GD • 3 Co, Pz.Jg.GD [1x50mm] w/i 5 of S06.29: • 7 Co, Fla.49 [2x88mm]\nat N06.06 • 16 Co, Gr.R.GD [1x20mm] Reinforcements: NE reinforcements for 1 Dec 1200 and 1420 are received. Travino Bridge: Blown Smolkovo Bridge: Blown Artillery: • 7-III-GD • 8-III-GD • 9-III-GD • 4-II-120 • 6-II-120 Ammunition: • 105mm: 120xHE, 25xSmk, 10xIll • 150mm: 50xHE, 10xSmk Orders: • Prepared Defense. Victory Determination: The Soviets must hold Travino, Voronino, Boevka, Lapkovo, Bolshie Merkushi, and the forest around N08.05. [Historical Soviet Victory]",
+  "to": "Storm Across the Luchessa\nThe Soviet steamroller finally gets moving and threatens a breakthrough. First Turn: 0700, 1 Dec Last Turn: 1600, 1 Dec (26 turns) Map Area: All - except the area on the South Map that is south of the Luchessa River and east of S11.xx.\nSoviet Information:\nSet up: south of Luchessa River west of W23.xx or on road west of Starukhi: • 185 Rifle (-18xInf, -3xMG) south of Luchessa River west of S06.xx: • 1Gd TB (-12xT-34s, -18xInf) • 49 TB (-12xT-34s, -12xInf) • 1 MB [1 & 2 Co, 14 TR + 445 & 446 Mot] (-6xT-34, -30xInf, -4xMG) • 1 Bn, 35AT (-3xAT) Bogoroditskoe Bridge: Repaired Artillery: • 1-695 Art (w/ barrage pre-plot) • 461 Art (w/ barrage pre-plot) • 1-405 Rkt (w/ barrage pre-plot) • 1-376 How (w/ barrage pre-plot) Ammunition: • 76mm: 24xHE, 6xSmk, 1xIll • 122mm: 6xHE • Katyusha: 3xBarrages Orders: • 185 Rifle - take Travino • 1Gd TB/49 TB/1 MB take Vasil'tsova.\nGerman Information:\nSet up: north of Luchessa River west of W18.xx: • Jagd.110 (-15xInf) • 2 Co, Pio.186 (-6xInf) • 1 Co, Pio.110 (-2xInf) north of Luchessa River from W18.xx –W31.xx: • II Bn, Gr.R.GD less 10 Co\n(-30xInf, -10xMG) north of Luchessa River fromW32.xx –W37.xx: • Pio.GD (-12xInf) • 19 Co, Gr.R.GD • 1 Co, Fla.GD [2x20mm] • 7 Co, Fla.49 [2x88mm] north of Luchessa River from W38.30– S04.26 • II Bn, Gr.R.252 (-6xInf, -2xMG) • 3 Co, Pz.Jg.GD [2x50mm] w/i 1 of S08.26: • 17 Co, Gr.R.GD • 3 Co, Pz.Jg.GD [1x50mm] w/i 5 of S06.29: • 7 Co, Fla.49 [2x88mm]\nat N06.06 • 16 Co, Gr.R.GD [1x20mm] Reinforcements: NE reinforcements for 1 Dec 1200 and 1420 are received. Travino Bridge: Blown Smolkovo Bridge: Blown Artillery: • 7-III-GD • 8-III-GD • 9-III-GD • 4-II-120 • 6-II-120 Ammunition: • 105mm: 120xHE, 25xSmk, 10xIll • 150mm: 50xHE, 10xSmk Orders: • Prepared Defense. Victory Determination: The Soviets must hold Travino, Voronino, Boevka, Lapkovo, Bolshie Merkushi, and the forest around N08.05. [Historical Soviet Victory]~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.2.id",
+  "from": "1.1a",
+  "to": "1.1a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.6.c",
+  "from": "1.0 General Game Concepts",
+  "to": "1.0 General Game Concepts~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.11.id",
+  "from": "1.6",
+  "to": "1.6~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.15.c",
+  "from": "3.0 Units",
+  "to": "3.0 Units~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.20.t",
+  "from": "Target and Firer Types\nThere are two classifications for each unit’s firer and target characteristics.",
+  "to": "Target and Firer Types\nThere are two classifications for each unit’s firer and target characteristics.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.24.c",
+  "from": "3.0 Units",
+  "to": "3.0 Units~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.29.t",
+  "from": "Counters Fire Strength: White = Area-firer, yellow = Point-firer. Range: Black = Low-trajectory firer, white = High-trajectory firer. Defense Strength: White = Area target\n(morale value), yellow = Point target, black = B-target. Movement: White = Foot, black = Wheeled, yellow = Track. ID Band: color shows battalion, gray = not attached to particular battalion [17.1c].",
+  "to": "Counters Fire Strength: White = Area-firer, yellow = Point-firer. Range: Black = Low-trajectory firer, white = High-trajectory firer. Defense Strength: White = Area target\n(morale value), yellow = Point target, black = B-target. Movement: White = Foot, black = Wheeled, yellow = Track. ID Band: color shows battalion, gray = not attached to particular battalion [17.1c].~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.34.id",
+  "from": "4.1c",
+  "to": "4.1c~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.38.t",
+  "from": "Handling Rules",
+  "to": "Handling Rules~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.43.id",
+  "from": "6.1",
+  "to": "6.1~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.47.t",
+  "from": "Unassigned units that begin their Action Phase more than five hexes from their Rally Point may not voluntarily end any movement or Voluntary SYR closer to enemy units that they can spot at any point during their move or retreat, nor may they end movement further from their Rally Point. Unassigned units that begin their Action Phase within five hexes of their Rally Point can move/SYR closer to a spotted enemy unit and/or end movement further from their Rally Point as long as they remain within the five-hex envelope. [Exception: Units executing Preliminary Instructions [6.14a], units executing implemented Move Op Sheets [6.6d], and units moving on implemented Defensive Op Sheets [6.6e] are subject to the restrictions on movement/ SYR closer to a spotted enemy unit but are permitted to end movement further away from their Rally Point.].",
+  "to": "Unassigned units that begin their Action Phase more than five hexes from their Rally Point may not voluntarily end any movement or Voluntary SYR closer to enemy units that they can spot at any point during their move or retreat, nor may they end movement further from their Rally Point. Unassigned units that begin their Action Phase within five hexes of their Rally Point can move/SYR closer to a spotted enemy unit and/or end movement further from their Rally Point as long as they remain within the five-hex envelope. [Exception: Units executing Preliminary Instructions [6.14a], units executing implemented Move Op Sheets [6.6d], and units moving on implemented Defensive Op Sheets [6.6e] are subject to the restrictions on movement/ SYR closer to a spotted enemy unit but are permitted to end movement further away from their Rally Point.].~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.52.id",
+  "from": "6.5c",
+  "to": "6.5c~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.56.c",
+  "from": "6.0 Command",
+  "to": "6.0 Command~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.61.id",
+  "from": "6.7b",
+  "to": "6.7b~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.65.c",
+  "from": "6.0 Command",
+  "to": "6.0 Command~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.70.t",
+  "from": "Command Prep Table. During each Command Phase, the player can attempt to implement any of his unimplemented Op Sheets. The player is never forced to try to implement an Op Sheet. Use the Command Prep Table to implement Op Sheets. Add the total weighted turns accrued so far and follow the row for the Op Sheet’s type across to the furthest right column that does not exceed that number. Add your Command Prep Rating to the Op Sheet’s Size [6.9b & 6.9c]. Find the row containing the modified Command Prep Rating and cross index it with the column found earlier to locate the table’s value. Roll two dice (11…66). If the dice roll is greater than or equal to the table’s value, implement the Op Sheet. Otherwise, the attempt fails, and you can try again next turn. Roll separately for each Op Sheet. Example: A player has an unimplemented Attack Op Sheet with a full regiment on it awaiting implementation. So far, it has accrued 27 weighted turns. It has a size of two (three battalions less the staff modifier). The player has a Command Prep Rating of three. Cross indexing the modified Command Prep Rating (5) with the 27 weighted turns (along the Attack-type line, using the 22 line since 27 is less than 28) gives a required roll of 52 or more. The player rolls two dice and gets a 43. The order does not implement and the player curses his bad luck and threatens to sack the regimental commander. The next turn, he tries again. This time he has accrued 30 weighted turns (three more for this last turn) that changes the needed roll to a 45. The player grits his teeth and rolls the dice getting a 61, implementing the Op Sheet. Elated at this turn of events, the player chortles his approval thereby warning the sly mug across the table to watch out. Our hero realizes this and kicks himself for his lack of a poker face and promises himself to do better next time.",
+  "to": "Command Prep Table. During each Command Phase, the player can attempt to implement any of his unimplemented Op Sheets. The player is never forced to try to implement an Op Sheet. Use the Command Prep Table to implement Op Sheets. Add the total weighted turns accrued so far and follow the row for the Op Sheet’s type across to the furthest right column that does not exceed that number. Add your Command Prep Rating to the Op Sheet’s Size [6.9b & 6.9c]. Find the row containing the modified Command Prep Rating and cross index it with the column found earlier to locate the table’s value. Roll two dice (11…66). If the dice roll is greater than or equal to the table’s value, implement the Op Sheet. Otherwise, the attempt fails, and you can try again next turn. Roll separately for each Op Sheet. Example: A player has an unimplemented Attack Op Sheet with a full regiment on it awaiting implementation. So far, it has accrued 27 weighted turns. It has a size of two (three battalions less the staff modifier). The player has a Command Prep Rating of three. Cross indexing the modified Command Prep Rating (5) with the 27 weighted turns (along the Attack-type line, using the 22 line since 27 is less than 28) gives a required roll of 52 or more. The player rolls two dice and gets a 43. The order does not implement and the player curses his bad luck and threatens to sack the regimental commander. The next turn, he tries again. This time he has accrued 30 weighted turns (three more for this last turn) that changes the needed roll to a 45. The player grits his teeth and rolls the dice getting a 61, implementing the Op Sheet. Elated at this turn of events, the player chortles his approval thereby warning the sly mug across the table to watch out. Our hero realizes this and kicks himself for his lack of a poker face and promises himself to do better next time.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.74.c",
+  "from": "6.0 Command",
+  "to": "6.0 Command~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.79.t",
+  "from": "Rally Points\nRally Points are locations where Unassigned units gather to reorganize. There are no markers for Rally Points—their location and composition are noted on Op Sheets.",
+  "to": "Rally Points\nRally Points are locations where Unassigned units gather to reorganize. There are no markers for Rally Points—their location and composition are noted on Op Sheets.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.84.id",
+  "from": "6.13a",
+  "to": "6.13a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.88.t",
+  "from": "Reinforcements. Handle these according to 6.13c, 6.13d, or write up a new Op Sheet for them. It is also perfectly acceptable to write up Op Sheets for reinforcements ahead of their arrival. Op Sheets for reinforcements written before the game begins are automatically implemented. Reinforcements may not enter the map until they are on an implemented Op Sheet or executing Preliminary Instructions.",
+  "to": "Reinforcements. Handle these according to 6.13c, 6.13d, or write up a new Op Sheet for them. It is also perfectly acceptable to write up Op Sheets for reinforcements ahead of their arrival. Op Sheets for reinforcements written before the game begins are automatically implemented. Reinforcements may not enter the map until they are on an implemented Op Sheet or executing Preliminary Instructions.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.93.id",
+  "from": "6.14d",
+  "to": "6.14d~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.97.c",
+  "from": "6.0 Command",
+  "to": "6.0 Command~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.102.id",
+  "from": "6.16d",
+  "to": "6.16d~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.106.c",
+  "from": "7.0 Visibility and Spotting",
+  "to": "7.0 Visibility and Spotting~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.111.t",
+  "from": "An SFA [11.0] is unspotted if the target hex does not contain at least one spotted unit. Unspotted SFAs that include any Low-Trajectory firers use the bold Target Terrain/Posture modifiers, and, if applicable, the Stacking modifiers with an asterisk.",
+  "to": "An SFA [11.0] is unspotted if the target hex does not contain at least one spotted unit. Unspotted SFAs that include any Low-Trajectory firers use the bold Target Terrain/Posture modifiers, and, if applicable, the Stacking modifiers with an asterisk.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.115.c",
+  "from": "8.0 Line of Sight",
+  "to": "8.0 Line of Sight~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.120.t",
+  "from": "A coastline (the line where the land touches the sea) is a contour line with an elevation of zero meters. Sea hexes are at an elevation of zero meters.",
+  "to": "A coastline (the line where the land touches the sea) is a contour line with an elevation of zero meters. Sea hexes are at an elevation of zero meters.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.125.id",
+  "from": "8.2a",
+  "to": "8.2a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.129.t",
+  "from": "Whenever a player declares an attack, check any PoCs along the LOS that may block the LOS.",
+  "to": "Whenever a player declares an attack, check any PoCs along the LOS that may block the LOS.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.134.id",
+  "from": "8.5",
+  "to": "8.5~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.138.t",
+  "from": "Fire Combat\nFire combat occurs in two forms: Area and Point. A-firers can only conduct Area Fires. P-firers may conduct either Point Fires or Area Fires. All fire combat is resolved using the Fire Table, but each type of fire uses a somewhat different procedure. Fire combats can occur during the Action Phases as Suppressive Fire Actions (SFAs), Point Fire Actions (PFAs), Overwatch Fires, Assault, and Overrun combats.",
+  "to": "Fire Combat\nFire combat occurs in two forms: Area and Point. A-firers can only conduct Area Fires. P-firers may conduct either Point Fires or Area Fires. All fire combat is resolved using the Fire Table, but each type of fire uses a somewhat different procedure. Fire combats can occur during the Action Phases as Suppressive Fire Actions (SFAs), Point Fire Actions (PFAs), Overwatch Fires, Assault, and Overrun combats.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.143.id",
+  "from": "9.1d",
+  "to": "9.1d~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.147.c",
+  "from": "9.0 Fire Combat",
+  "to": "9.0 Fire Combat~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.152.id",
+  "from": "9.3b",
+  "to": "9.3b~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.156.c",
+  "from": "10.0 Losses",
+  "to": "10.0 Losses~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.161.t",
+  "from": "When a unit (Carrier or Vehicle) carrying another unit or units loses one or more steps, eliminate the same proportion of the carried steps, using 10.0f to assign losses. Thus, if a 2-step truck which is car-\nrying a 5-step Infantry platoon loses one step, the Infantry platoon loses three steps (50% rounded up). Example: Player A makes a large Area Fire attack against a stack of Player B’s units. The Fire Table result turns out to be eight steps. After Player B gets done screaming at Player A and kicking furniture around the room, they must inflict the eight steps. There are two full-strength Infantry platoons and an AT gun in the target hex. First, Player B takes the very first step loss from one of the Infantry platoons. This leaves seven steps to distribute. They divide the seven by two and round normally to get four. Player B inflicts four step losses between the two Infantry platoons. Player A then gets to inflict the remaining three step losses. He takes great care to kill off the AT Gun and then to hit the Infantry platoon hard which has the worst Morale of the two—thereby setting up the target hex for a big failure when it comes time to do the Morale Check required by the Fire Table result. Player B swears under his breath and starts planning a large artillery barrage for the next turn.",
+  "to": "When a unit (Carrier or Vehicle) carrying another unit or units loses one or more steps, eliminate the same proportion of the carried steps, using 10.0f to assign losses. Thus, if a 2-step truck which is car-\nrying a 5-step Infantry platoon loses one step, the Infantry platoon loses three steps (50% rounded up). Example: Player A makes a large Area Fire attack against a stack of Player B’s units. The Fire Table result turns out to be eight steps. After Player B gets done screaming at Player A and kicking furniture around the room, they must inflict the eight steps. There are two full-strength Infantry platoons and an AT gun in the target hex. First, Player B takes the very first step loss from one of the Infantry platoons. This leaves seven steps to distribute. They divide the seven by two and round normally to get four. Player B inflicts four step losses between the two Infantry platoons. Player A then gets to inflict the remaining three step losses. He takes great care to kill off the AT Gun and then to hit the Infantry platoon hard which has the worst Morale of the two—thereby setting up the target hex for a big failure when it comes time to do the Morale Check required by the Fire Table result. Player B swears under his breath and starts planning a large artillery barrage for the next turn.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.165.c",
+  "from": "11.0 Area Fires",
+  "to": "11.0 Area Fires~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.170.t",
+  "from": "Multi-step Vehicle, gun, and On-Map Artillery units have an Area Fire strength equal to the number of steps in the unit multiplied by its Fire rating. Thus, a 5-step Tiger unit (P-5 firer) has an Area Fire strength of 25. Example: Player A announces an SFA on a hex containing a 5-step Infantry platoon in Move Mode, a full-strength half-track unit (B-1) with a mounted Infantry platoon, and another half-track unit with only one step remaining that is towing an AT Gun. The hex is Open terrain. The attacking Fire strength is 11. The attacking units include two Infantry platoons at range 4 and a Mortar. A Fire strength of 11 uses the 11–13 column, but is shifted +2 (to the right) for Move Mode in Open terrain and –1 (to the left) for range 4. The mounted platoon does not count for stacking, nor do the half-track units since they cannot be harmed by this attack [11.1b], but the AT Gun does count because it is being towed and is vulnerable, so there are six steps in the hex for determining a stacking modifier, yielding no shift. The total shift is +1 to the right and the fire is resolved on the 14-16 column. The firing player rolls two dice and gets a 65 (ouch!) which results in three step losses. Because an Infantry platoon was involved in the fire, the B–1 targets (AND their passengers) are immune to losses. The towed AT Gun, however, is vulnerable to loss. The defending player assigns one step loss to the dismounted platoon since it is the unit with the most steps. The remaining two step losses are split between the firing player and the defending player. The defending player applies his to the Infantry platoon again, while the firing player elects to destroy the AT gun. The defending player then makes his Morale Check using the weakened platoon’s Morale since it is the unit with the worst Morale in the hex (and now even worse with –2 steps).",
+  "to": "Multi-step Vehicle, gun, and On-Map Artillery units have an Area Fire strength equal to the number of steps in the unit multiplied by its Fire rating. Thus, a 5-step Tiger unit (P-5 firer) has an Area Fire strength of 25. Example: Player A announces an SFA on a hex containing a 5-step Infantry platoon in Move Mode, a full-strength half-track unit (B-1) with a mounted Infantry platoon, and another half-track unit with only one step remaining that is towing an AT Gun. The hex is Open terrain. The attacking Fire strength is 11. The attacking units include two Infantry platoons at range 4 and a Mortar. A Fire strength of 11 uses the 11–13 column, but is shifted +2 (to the right) for Move Mode in Open terrain and –1 (to the left) for range 4. The mounted platoon does not count for stacking, nor do the half-track units since they cannot be harmed by this attack [11.1b], but the AT Gun does count because it is being towed and is vulnerable, so there are six steps in the hex for determining a stacking modifier, yielding no shift. The total shift is +1 to the right and the fire is resolved on the 14-16 column. The firing player rolls two dice and gets a 65 (ouch!) which results in three step losses. Because an Infantry platoon was involved in the fire, the B–1 targets (AND their passengers) are immune to losses. The towed AT Gun, however, is vulnerable to loss. The defending player assigns one step loss to the dismounted platoon since it is the unit with the most steps. The remaining two step losses are split between the firing player and the defending player. The defending player applies his to the Infantry platoon again, while the firing player elects to destroy the AT gun. The defending player then makes his Morale Check using the weakened platoon’s Morale since it is the unit with the worst Morale in the hex (and now even worse with –2 steps).~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.175.id",
+  "from": "11.3a",
+  "to": "11.3a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.179.t",
+  "from": "Stacking. To find the stacking modifier, count the steps in the hex, excluding all Point targets, units being carried inside a Carrier, and any B-1 targets that cannot be affected by the attack. Include towed units, units being carried by Vehicles, and eligible B-1 targets when counting steps.",
+  "to": "Stacking. To find the stacking modifier, count the steps in the hex, excluding all Point targets, units being carried inside a Carrier, and any B-1 targets that cannot be affected by the attack. Include towed units, units being carried by Vehicles, and eligible B-1 targets when counting steps.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.184.id",
+  "from": "12.1a",
+  "to": "12.1a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.188.c",
+  "from": "12.0 Point Fires",
+  "to": "12.0 Point Fires~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.193.id",
+  "from": "12.2e",
+  "to": "12.2e~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.197.c",
+  "from": "13.0 Suppressive Fire Actions",
+  "to": "13.0 Suppressive Fire Actions~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.202.t",
+  "from": "Units in different stacks may combine their fires to do an SFA.",
+  "to": "Units in different stacks may combine their fires to do an SFA.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.206.c",
+  "from": "13.0 Suppressive Fire Actions",
+  "to": "13.0 Suppressive Fire Actions~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.211.t",
+  "from": "A unit may participate in up to three PFAs in a single Action Phase. Units which conduct one or more PFAs in an Action Phase may not move [Exception: see 20.2 Vehicle Impulses] or fire an SFA; they may conduct Overwatch Fires [15.0].",
+  "to": "A unit may participate in up to three PFAs in a single Action Phase. Units which conduct one or more PFAs in an Action Phase may not move [Exception: see 20.2 Vehicle Impulses] or fire an SFA; they may conduct Overwatch Fires [15.0].~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.216.id",
+  "from": "14.1h",
+  "to": "14.1h~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.220.t",
+  "from": "Movement-based Overwatch Cycle. This cycle occurs in an Action Phase the instant a unit moves into a hex (note: this cycle can also occur in the Aircraft & Artillery Phase or in either Action Phase in response to an SYR [17.4f & 18.10]). •Movement-based Overwatch Trigger (Player A). •Overwatch Fire (Player B). •Overwatch Return Fire (Player A).",
+  "to": "Movement-based Overwatch Cycle. This cycle occurs in an Action Phase the instant a unit moves into a hex (note: this cycle can also occur in the Aircraft & Artillery Phase or in either Action Phase in response to an SYR [17.4f & 18.10]). •Movement-based Overwatch Trigger (Player A). •Overwatch Fire (Player B). •Overwatch Return Fire (Player A).~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.225.id",
+  "from": "15.2a",
+  "to": "15.2a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.229.t",
+  "from": "Recovery Triggers. A Recoverybased Trigger occurs immediately after a unit or stack recovers from being Suppressed or Paralyzed. Non-mortar units marked as Fired may fire at these Triggers normally.",
+  "to": "Recovery Triggers. A Recoverybased Trigger occurs immediately after a unit or stack recovers from being Suppressed or Paralyzed. Non-mortar units marked as Fired may fire at these Triggers normally.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.234.id",
+  "from": "15.3a",
+  "to": "15.3a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.238.c",
+  "from": "15.0 Overwatch",
+  "to": "15.0 Overwatch~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.243.id",
+  "from": "15.3j",
+  "to": "15.3j~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.247.c",
+  "from": "16.0 AT Rolls",
+  "to": "16.0 AT Rolls~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.252.t",
+  "from": "AT Rolls may be resolved before or after Area Fires and Point Fires as desired by the firing player. Thus, in an Assault combat the firing player could execute Area Fire first, hoping to eliminate defending infantry and then execute his AT Rolls afterwards.",
+  "to": "AT Rolls may be resolved before or after Area Fires and Point Fires as desired by the firing player. Thus, in an Assault combat the firing player could execute Area Fire first, hoping to eliminate defending infantry and then execute his AT Rolls afterwards.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.256.c",
+  "from": "17.0 Morale",
+  "to": "17.0 Morale~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.261.t",
+  "from": "Battalion Morale affects all units of the battalion when they make Morale Checks, but the Battalion Morale value of a battalion only affects the units in that battalion.",
+  "to": "Battalion Morale affects all units of the battalion when they make Morale Checks, but the Battalion Morale value of a battalion only affects the units in that battalion.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.266.id",
+  "from": "17.2",
+  "to": "17.2~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.270.t",
+  "from": "Units in Move Mode that become Suppressed automatically change to Fire Mode unless mounted in a Carrier. Units mounted on Vehicles dismount, switch to Fire Mode and are Suppressed.",
+  "to": "Units in Move Mode that become Suppressed automatically change to Fire Mode unless mounted in a Carrier. Units mounted on Vehicles dismount, switch to Fire Mode and are Suppressed.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.275.id",
+  "from": "17.4c",
+  "to": "17.4c~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.279.c",
+  "from": "17.0 Morale",
+  "to": "17.0 Morale~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.284.id",
+  "from": "17.4l",
+  "to": "17.4l~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.288.c",
+  "from": "17.0 Morale",
+  "to": "17.0 Morale~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.293.t",
+  "from": "Recovery\nAt the end of each friendly Action Phase, a player may, at his option, have Suppressed and Paralyzed units recover. Paralyzed units become Suppressed, and Suppressed units lose their Suppressed marker. This offers the opponent an Overwatch Trigger [15.1c].",
+  "to": "Recovery\nAt the end of each friendly Action Phase, a player may, at his option, have Suppressed and Paralyzed units recover. Paralyzed units become Suppressed, and Suppressed units lose their Suppressed marker. This offers the opponent an Overwatch Trigger [15.1c].~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.297.c",
+  "from": "17.0 Morale",
+  "to": "17.0 Morale~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.302.t",
+  "from": "Vehicle formations recover Morale in the same fashion as Infantry battalions [17.1d]. Roll a single die each full hour: if the roll is less than or equal to the formation’s current Vehicle Morale, reduce the Vehicle Morale by 1. Units on an Attack Op Sheet with an attack mission may not roll to reduce Vehicle Morale.",
+  "to": "Vehicle formations recover Morale in the same fashion as Infantry battalions [17.1d]. Roll a single die each full hour: if the roll is less than or equal to the formation’s current Vehicle Morale, reduce the Vehicle Morale by 1. Units on an Attack Op Sheet with an attack mission may not roll to reduce Vehicle Morale.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.307.id",
+  "from": "18.1a",
+  "to": "18.1a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.311.t",
+  "from": "Players must keep a running record of their remaining ammunition by type and caliber. Delete used ammunition the moment it is fired. A player can never use more total Battery Fires than he has available—either batteries or ammunition.",
+  "to": "Players must keep a running record of their remaining ammunition by type and caliber. Delete used ammunition the moment it is fired. A player can never use more total Battery Fires than he has available—either batteries or ammunition.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.316.id",
+  "from": "18.4a",
+  "to": "18.4a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.320.t",
+  "from": "HE Missions. This is the most common type of Artillery Mission, dumping several sheaves in rapid succession on a target hex. An HE Mission doubles the printed Fire strength of the Barrage marker. The Attack Zone of a Battery HE Mission is the hex in which the Barrage marker is located. Hexes adjacent to an Attack Zone are attacked at half the strength of the Attack Zone. Barrage markers for HE Missions are removed at the end of the Aircraft & Artillery Phase.",
+  "to": "HE Missions. This is the most common type of Artillery Mission, dumping several sheaves in rapid succession on a target hex. An HE Mission doubles the printed Fire strength of the Barrage marker. The Attack Zone of a Battery HE Mission is the hex in which the Barrage marker is located. Hexes adjacent to an Attack Zone are attacked at half the strength of the Attack Zone. Barrage markers for HE Missions are removed at the end of the Aircraft & Artillery Phase.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.325.id",
+  "from": "18.6a",
+  "to": "18.6a~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.329.c",
+  "from": "18.0 Artillery",
+  "to": "18.0 Artillery~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.334.id",
+  "from": "18.8",
+  "to": "18.8~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.338.c",
+  "from": "18.0 Artillery",
+  "to": "18.0 Artillery~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.343.t",
+  "from": "Overwatch during Artillery & Aircraft Phase\nOverwatch Triggers are generated normally during the Aircraft & Artillery Phase.",
+  "to": "Overwatch during Artillery & Aircraft Phase\nOverwatch Triggers are generated normally during the Aircraft & Artillery Phase.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.347.c",
+  "from": "19.0 Smoke",
+  "to": "19.0 Smoke~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.352.t",
+  "from": "Smoke Reduction\nIn each Clean Up Phase, first remove all Level 1 Smoke Barrage markers, then flip all Level 2 Smoke Barrage markers to Level 1 Smoke Barrage markers. At the beginning of\nhis Action Phase, each player removes any Mortar and Infantry Gun Smoke markers that he placed during the previous turn.",
+  "to": "Smoke Reduction\nIn each Clean Up Phase, first remove all Level 1 Smoke Barrage markers, then flip all Level 2 Smoke Barrage markers to Level 1 Smoke Barrage markers. At the beginning of\nhis Action Phase, each player removes any Mortar and Infantry Gun Smoke markers that he placed during the previous turn.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.357.id",
+  "from": "20.0",
+  "to": "20.0~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.361.t",
+  "from": "Units cannot save unused movement points from turn to turn or transfer them from unit to unit. The only time that the movement of one friendly unit assists another is when Carriers and Vehicles act as transports [24.1].",
+  "to": "Units cannot save unused movement points from turn to turn or transfer them from unit to unit. The only time that the movement of one friendly unit assists another is when Carriers and Vehicles act as transports [24.1].~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.366.id",
+  "from": "20.1",
+  "to": "20.1~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.370.c",
+  "from": "20.0 Movement",
+  "to": "20.0 Movement~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.375.id",
+  "from": "20.1i",
+  "to": "20.1i~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.379.c",
+  "from": "20.0 Movement",
+  "to": "20.0 Movement~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.384.t",
+  "from": "Once emplaced, Minefields attack both sides in the same manner. There are no “friendly” Minefields.",
+  "to": "Once emplaced, Minefields attack both sides in the same manner. There are no “friendly” Minefields.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.388.c",
+  "from": "21.0 Minefields",
+  "to": "21.0 Minefields~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.393.t",
+  "from": "If the breaching unit is still in the Minefield hex, attack the breaching unit on the 9 column of the Fire Table, applying only the stacking modifier. If the unit still occupies the Minefield hex and is not Suppressed or Paralyzed, it has successfully created a Breach. Place a Minefield Breach marker in the hex.",
+  "to": "If the breaching unit is still in the Minefield hex, attack the breaching unit on the 9 column of the Fire Table, applying only the stacking modifier. If the unit still occupies the Minefield hex and is not Suppressed or Paralyzed, it has successfully created a Breach. Place a Minefield Breach marker in the hex.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.398.id",
+  "from": "22.0c",
+  "to": "22.0c~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.402.t",
+  "from": "Terrain. If both sides have negative terrain modifiers, cancel enough shifts for both sides to bring the smaller negative modifier to 0. For instance, in a Protective terrain hex the assaulting stack is in Fire Mode (-3 shift) and the defender is Dug-In (-5 shift). The smaller negative modifier is the -3 for Fire Mode, so cancel three negative shifts for both sides. There is now no shift due to terrain for fires against the assaulting stack (originally –3, now 0) and a -2 shift for fires against the defender (originally –5, now –2).",
+  "to": "Terrain. If both sides have negative terrain modifiers, cancel enough shifts for both sides to bring the smaller negative modifier to 0. For instance, in a Protective terrain hex the assaulting stack is in Fire Mode (-3 shift) and the defender is Dug-In (-5 shift). The smaller negative modifier is the -3 for Fire Mode, so cancel three negative shifts for both sides. There is now no shift due to terrain for fires against the assaulting stack (originally –3, now 0) and a -2 shift for fires against the defender (originally –5, now –2).~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.407.id",
+  "from": "23.0",
+  "to": "23.0~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.411.t",
+  "from": "Any number of Overruns can be conducted against a single target hex in one phase.",
+  "to": "Any number of Overruns can be conducted against a single target hex in one phase.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.416.id",
+  "from": "23.0i",
+  "to": "23.0i~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.420.c",
+  "from": "24.0 Special Units",
+  "to": "24.0 Special Units~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.425.id",
+  "from": "24.1d",
+  "to": "24.1d~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.429.c",
+  "from": "24.0 Special Units",
+  "to": "24.0 Special Units~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.434.t",
+  "from": "Mortars do not require an unblocked LOS to the target from their own hex. They must, however, have an appropriate observer from the same next-higherechelon as the Mortar itself—the same company (in the case of company mortars), same battalion (in the case of battalion mortar platoons or heavy weapons companies), or the same regiment (in the case of regimental heavy weapons companies or battalions). Suppressed and Paralyzed units cannot observe for Mortars. Mode has no effect on a unit’s ability to observe for Mortars.",
+  "to": "Mortars do not require an unblocked LOS to the target from their own hex. They must, however, have an appropriate observer from the same next-higherechelon as the Mortar itself—the same company (in the case of company mortars), same battalion (in the case of battalion mortar platoons or heavy weapons companies), or the same regiment (in the case of regimental heavy weapons companies or battalions). Suppressed and Paralyzed units cannot observe for Mortars. Mode has no effect on a unit’s ability to observe for Mortars.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.438.c",
+  "from": "24.0 Special Units",
+  "to": "24.0 Special Units~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.443.t",
+  "from": "On-Map Artillery\nMost games will restrict artillery to being off-map, but sometimes the situation will require these units to be on the map. On-Map Artillery functions like its off-map cousin in all ways except the following:",
+  "to": "On-Map Artillery\nMost games will restrict artillery to being off-map, but sometimes the situation will require these units to be on the map. On-Map Artillery functions like its off-map cousin in all ways except the following:~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.448.id",
+  "from": "24.6e",
+  "to": "24.6e~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.452.t",
+  "from": "Sorties\nConduct Sorties in the first subphase of the Aircraft & Artillery Phase. Each player (in initiative order) places all Sortie attacks at once and then executes each Sortie separately, in any order desired.",
+  "to": "Sorties\nConduct Sorties in the first subphase of the Aircraft & Artillery Phase. Each player (in initiative order) places all Sortie attacks at once and then executes each Sortie separately, in any order desired.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.457.id",
+  "from": "25.1e",
+  "to": "25.1e~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.461.c",
+  "from": "26.0 Night",
+  "to": "26.0 Night~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.466.id",
+  "from": "26.1f",
+  "to": "26.1f~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.470.c",
+  "from": "26.0 Night",
+  "to": "26.0 Night~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.475.t",
+  "from": "“w/i X” means set up the unit at or within X hexes of the listed hex.",
+  "to": "“w/i X” means set up the unit at or within X hexes of the listed hex.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.479.c",
+  "from": "27.0 Scenario SetUp",
+  "to": "27.0 Scenario SetUp~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ },
+ {
+  "file": "rules.json",
+  "path": "docs.1.blocks.484.t",
+  "from": "Unless otherwise noted, all reinforcing units enter with their full movement allowances. They are not “lined up” behind each other off the map.",
+  "to": "Unless otherwise noted, all reinforcing units enter with their full movement allowances. They are not “lined up” behind each other off the map.~",
+  "killed": true,
+  "by": "rulestext_oracle.js"
+ }
+]

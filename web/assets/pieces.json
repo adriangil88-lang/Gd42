@@ -1,0 +1,6713 @@
+{
+ "_meta": {
+  "count": 266,
+  "note": "Pieces with stats; MISC/Referee in markers.json. images.move=images[0]; images.fire=images[1] in pieces_raw.json order for units (verified visually: arrow side = Move). Off-map artillery/rocket markers and aircraft use different side semantics (see unit_types.json)."
+ },
+ "pieces": [
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-1-i-gd-inf",
+   "index": 0,
+   "name": "1-I-GD Inf",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#c4e9f9",
+    "name": "light-blue"
+   },
+   "type_key": "de_inf_d2_f7",
+   "category": "infantry",
+   "images": {
+    "move": "GD_1-I_inf_b.png",
+    "fire": "GD_1-I_inf_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-1-i-gd-mg",
+   "index": 1,
+   "name": "1-I-GD MG",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#c4e9f9",
+    "name": "light-blue"
+   },
+   "type_key": "de_mg_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_1-I_mg_b.png",
+    "fire": "GD_1-I_mg_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-1-i-gd-81mm",
+   "index": 2,
+   "name": "1-I-GD 81mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#c4e9f9",
+    "name": "light-blue"
+   },
+   "type_key": "de_81mm_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_1-I_81mm_b.png",
+    "fire": "GD_1-I_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-5-i-gd-75ig",
+   "index": 3,
+   "name": "5-I-GD 75IG",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#badae5",
+    "name": "light-blue"
+   },
+   "type_key": "de_75IG_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "GD_5-I_75mm_b.png",
+    "fire": "GD_5-I_75IG_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-5-i-gd-50at",
+   "index": 4,
+   "name": "5-I-GD 50AT",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#badae5",
+    "name": "light-blue"
+   },
+   "type_key": "de_50AT_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "GD_5-I_50mm_b.png",
+    "fire": "GD_5-I_50mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-2-i-gd-81mm",
+   "index": 5,
+   "name": "2-I-GD 81mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#c4e9f9",
+    "name": "light-blue"
+   },
+   "type_key": "de_81mm_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_2-I_81mm_b.png",
+    "fire": "GD_2-I_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-2-i-gd-inf",
+   "index": 6,
+   "name": "2-I-GD Inf",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#c4e9f9",
+    "name": "light-blue"
+   },
+   "type_key": "de_inf_d2_f7",
+   "category": "infantry",
+   "images": {
+    "move": "GD_2-I_inf_b.png",
+    "fire": "GD_2-I_inf_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-2-i-gd-mg",
+   "index": 7,
+   "name": "2-I-GD MG",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#c4e9f9",
+    "name": "light-blue"
+   },
+   "type_key": "de_mg_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_2-I_mg_b.png",
+    "fire": "GD_2-I_mg_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-3-i-gd-81mm",
+   "index": 8,
+   "name": "3-I-GD 81mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#c4e9f7",
+    "name": "light-blue"
+   },
+   "type_key": "de_81mm_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_3-I_81mm_b.png",
+    "fire": "GD_3-I_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-3-i-gd-inf",
+   "index": 9,
+   "name": "3-I-GD Inf",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#c4e9f7",
+    "name": "light-blue"
+   },
+   "type_key": "de_inf_d2_f7",
+   "category": "infantry",
+   "images": {
+    "move": "GD_3-I_inf_b.png",
+    "fire": "GD_3-I_inf_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-3-i-gd-mg",
+   "index": 10,
+   "name": "3-I-GD MG",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#c4e9f7",
+    "name": "light-blue"
+   },
+   "type_key": "de_mg_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_3-I_mg_b.png",
+    "fire": "GD_3-I_mg_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-4-i-gd-81mm",
+   "index": 11,
+   "name": "4-I-GD 81mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#badae5",
+    "name": "light-blue"
+   },
+   "type_key": "de_81mm_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_4-I_81mm_b.png",
+    "fire": "GD_4-I_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-i-gd-bn-4-i-gd-mg",
+   "index": 12,
+   "name": "4-I-GD MG",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "I",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#c4e9f7",
+    "name": "light-blue"
+   },
+   "type_key": "de_mg_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_4-I_mg_b.png",
+    "fire": "GD_4-I_mg_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-6-ii-gd-81mm",
+   "index": 13,
+   "name": "6-II-GD 81mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79bbd6",
+    "name": "dark-blue"
+   },
+   "type_key": "de_81mm_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_6-II_81mm_b.png",
+    "fire": "GD_6-II_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-6-ii-gd-inf",
+   "index": 14,
+   "name": "6-II-GD inf",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79bddd",
+    "name": "dark-blue"
+   },
+   "type_key": "de_inf_d2_f7",
+   "category": "infantry",
+   "images": {
+    "move": "GD_6-II_inf_b.png",
+    "fire": "GD_6-II_inf_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-6-ii-gd-mg",
+   "index": 15,
+   "name": "6-II-GD mg",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79bbd6",
+    "name": "dark-blue"
+   },
+   "type_key": "de_mg_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_6-II_mg_b.png",
+    "fire": "GD_6-II_mg_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-7-ii-gd-81mm",
+   "index": 16,
+   "name": "7-II-GD 81mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79bbd6",
+    "name": "dark-blue"
+   },
+   "type_key": "de_81mm_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_7-II_81mm_b.png",
+    "fire": "GD_7-II_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-7-ii-gd-inf",
+   "index": 17,
+   "name": "7-II-GD inf",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79bbd6",
+    "name": "dark-blue"
+   },
+   "type_key": "de_inf_d2_f7",
+   "category": "infantry",
+   "images": {
+    "move": "GD_7-II_inf_b.png",
+    "fire": "GD_7-II_inf_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-7-ii-gd-mg",
+   "index": 18,
+   "name": "7-II-GD mg",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79bbd6",
+    "name": "dark-blue"
+   },
+   "type_key": "de_mg_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_7-II_mg_b.png",
+    "fire": "GD_7-II_mg_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-8-ii-gd-81mm",
+   "index": 19,
+   "name": "8-II-GD 81mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79c0dd",
+    "name": "dark-blue"
+   },
+   "type_key": "de_81mm_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_8-II_81mm_b.png",
+    "fire": "GD_8-II_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-8-ii-gd-inf",
+   "index": 20,
+   "name": "8-II-GD inf",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79bbd6",
+    "name": "dark-blue"
+   },
+   "type_key": "de_inf_d2_f7",
+   "category": "infantry",
+   "images": {
+    "move": "GD_8-II_inf_b.png",
+    "fire": "GD_8-II_inf_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-8-ii-gd-mg",
+   "index": 21,
+   "name": "8-II-GD mg",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79c0dd",
+    "name": "dark-blue"
+   },
+   "type_key": "de_mg_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_8-II_mg_b.png",
+    "fire": "GD_8-II_mg_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-9-ii-gd-81mm",
+   "index": 22,
+   "name": "9-II-GD 81mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79c0dd",
+    "name": "dark-blue"
+   },
+   "type_key": "de_81mm_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_9-II_81mm_b.png",
+    "fire": "GD_9-II_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-9-ii-gd-mg",
+   "index": 23,
+   "name": "9-II-GD mg",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79c0dd",
+    "name": "dark-blue"
+   },
+   "type_key": "de_mg_d2",
+   "category": "weapon",
+   "images": {
+    "move": "GD_9-II_mg_b.png",
+    "fire": "GD_9-II_mg_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-10-ii-gd-50mm",
+   "index": 24,
+   "name": "10-II-GD 50mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79c0dd",
+    "name": "dark-blue"
+   },
+   "type_key": "de_50AT_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "GD_10-II_50mm_b.png",
+    "fire": "GD_10-II_50mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-ii-gd-bn-10-ii-gd-75mm",
+   "index": 25,
+   "name": "10-II-GD 75mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "II",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#79c0dd",
+    "name": "dark-blue"
+   },
+   "type_key": "de_75IG_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "GD_10-II_75mm_b.png",
+    "fire": "GD_10-II_75IG_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-iv-gd-bn-16-iv-gd-20mm",
+   "index": 26,
+   "name": "16-IV-GD 20mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "IV",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "IV",
+   "id_band": {
+    "rgb": "#bfc5ba",
+    "name": "gray"
+   },
+   "type_key": "de_20AA_integ_wh",
+   "category": "weapon",
+   "images": {
+    "move": "GD_16-IV_20mm_b.png",
+    "fire": "GD_16-IV_20mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-iv-gd-bn-17-iv-gd-inf",
+   "index": 27,
+   "name": "17-IV-GD inf",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "IV",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "IV",
+   "id_band": {
+    "rgb": "#bfc5ba",
+    "name": "gray"
+   },
+   "type_key": "de_inf_d2_f7_mc",
+   "category": "infantry",
+   "images": {
+    "move": "GD_17-IV_mc_b.png",
+    "fire": "GD_17-IV_mc_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-iv-gd-bn-18-iv-gd-marder-ii",
+   "index": 28,
+   "name": "18-IV-GD Marder II",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "IV",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "IV",
+   "id_band": {
+    "rgb": "#1dafe4",
+    "name": "dark-blue"
+   },
+   "type_key": "de_marderII",
+   "category": "vehicle",
+   "images": {
+    "move": "GD_18-IV_MardII_b.png",
+    "fire": "GD_18-IV_MardII_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-iv-gd-bn-19-iv-gd-150mm",
+   "index": 29,
+   "name": "19-IV-GD 150mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "GD bn",
+    "path": [
+     "KG Hoernlein",
+     "IV",
+     "GD bn"
+    ]
+   },
+   "battalion_numeral": "IV",
+   "id_band": {
+    "rgb": "#c8ccc3",
+    "name": "gray"
+   },
+   "type_key": "de_150IG_trk12",
+   "category": "weapon",
+   "images": {
+    "move": "GD_19-IV_150mm_b.png",
+    "fire": "GD_19-IV_150IG_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-1-pio-gd-eng",
+   "index": 30,
+   "name": "1-Pio-GD eng",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#98bbe0",
+    "name": "dark-blue"
+   },
+   "type_key": "de_eng_d2_f6",
+   "category": "infantry",
+   "images": {
+    "move": "GD_1-Pio_eng_b.png",
+    "fire": "GD_1-Pio_eng_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-2-pio-gd-eng",
+   "index": 31,
+   "name": "2-Pio-GD eng",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#98bbe0",
+    "name": "dark-blue"
+   },
+   "type_key": "de_eng_d2_f6",
+   "category": "infantry",
+   "images": {
+    "move": "GD_2-Pio_eng_b.png",
+    "fire": "GD_2-Pio_eng_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-2-stug-gd",
+   "index": 32,
+   "name": "2-StuG-GD",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#789cc7",
+    "name": "dark-blue"
+   },
+   "type_key": "de_stugIIIF",
+   "category": "vehicle",
+   "images": {
+    "move": "GD_2-Stug_stGIIIF_b.png",
+    "fire": "GD_2-StuG_IIIF_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-3-stug-gd",
+   "index": 33,
+   "name": "3-StuG-GD",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#789cc7",
+    "name": "dark-blue"
+   },
+   "type_key": "de_stugIIIF",
+   "category": "vehicle",
+   "images": {
+    "move": "GD_3-Stug_stGIIIF_b.png",
+    "fire": "GD_3-StuG_IIIF_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-3-pz-gd-pziv",
+   "index": 34,
+   "name": "3-Pz-GD PzIV",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#4b7da8",
+    "name": "steel-blue"
+   },
+   "type_key": "de_pzIVF2",
+   "category": "vehicle",
+   "images": {
+    "move": "GD_3-Pz_PzIV_b.png",
+    "fire": "GD_3-Pz_IVF2_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-1-pzj-gd-marder-ii",
+   "index": 35,
+   "name": "1-PzJ-GD Marder II",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#5d6799",
+    "name": "blue"
+   },
+   "type_key": "de_marderII",
+   "category": "vehicle",
+   "images": {
+    "move": "GD_1-PzJ_MardII_b.png",
+    "fire": "GD_1-PzJ_MardII_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-3-pzj-gd-50mm",
+   "index": 36,
+   "name": "3-PzJ-GD 50mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#b5bbaf",
+    "name": "gray"
+   },
+   "type_key": "de_50AT_trk12",
+   "category": "weapon",
+   "images": {
+    "move": "GD_3-PzJ_50mm_b.png",
+    "fire": "GD_3-PzJ_50mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-1-fla-gd-20mm",
+   "index": 37,
+   "name": "1-Fla-GD 20mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a6aca1",
+    "name": "beige"
+   },
+   "type_key": "de_20AA_integ_trk",
+   "category": "weapon",
+   "images": {
+    "move": "GD_1-Fla_20mm_b.png",
+    "fire": "GD_1-Fla_20mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-1-fla-gd-88mm",
+   "index": 38,
+   "name": "1-Fla-GD 88mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#b5bbaf",
+    "name": "gray"
+   },
+   "type_key": "de_88AA_trk12",
+   "category": "weapon",
+   "images": {
+    "move": "GD_1-Fla_88mm_b.png",
+    "fire": "GD_1-Fla_88mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-4-fla-gd-sdkfz-6-2",
+   "index": 39,
+   "name": "4-Fla-GD Sdkfz 6/2",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a6aca1",
+    "name": "beige"
+   },
+   "type_key": "de_sdkfz62",
+   "category": "vehicle",
+   "images": {
+    "move": "GD_4-Fla_Sdkfz-6-2_b.png",
+    "fire": "GD_4-Fla_Sdkfz6-2_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-5-fla-gd-sdkfz-6-2",
+   "index": 40,
+   "name": "5-Fla-GD Sdkfz 6/2",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a6aca1",
+    "name": "beige"
+   },
+   "type_key": "de_sdkfz62",
+   "category": "vehicle",
+   "images": {
+    "move": "GD_5-Fla_Sdkfz-6-2_b.png",
+    "fire": "GD_5-Fla_Sdkfz6-2_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-hq-gd-alarm",
+   "index": 41,
+   "name": "HQ-GD Alarm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a6ad9f",
+    "name": "beige"
+   },
+   "type_key": "de_alarm_d5_f3",
+   "category": "infantry",
+   "images": {
+    "move": "GD_HQ_Alarm_b.png",
+    "fire": "GD_HQ_Alarm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-mp-gd-alarm",
+   "index": 42,
+   "name": "MP-GD Alarm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a6ad9e",
+    "name": "beige"
+   },
+   "type_key": "de_alarm_d5_f2",
+   "category": "infantry",
+   "images": {
+    "move": "GD_MP_Alarm_b.png",
+    "fire": "GD_MP_Alarm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-pzj-gd-alarm",
+   "index": 43,
+   "name": "PzJ-GD Alarm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a6ad9e",
+    "name": "beige"
+   },
+   "type_key": "de_alarm_d4_f5",
+   "category": "infantry",
+   "images": {
+    "move": "GD_PzJ_Alarm_b.png",
+    "fire": "GD_PzJ_Alarm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-sup-gd-alarm",
+   "index": 44,
+   "name": "Sup-GD Alarm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a6ad9e",
+    "name": "beige"
+   },
+   "type_key": "de_alarm_d5_f4",
+   "category": "infantry",
+   "images": {
+    "move": "GD_Sup_Alarm_b.png",
+    "fire": "GD_Sup_Alarm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-4-ii-gd-bty-good",
+   "index": 45,
+   "name": "4-II-GD Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_105",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "GD_4-II_105BtyBad.png",
+    "good_or_rocket_side": "GD_4-II_105_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-4-ii-gd-art-105mm",
+   "index": 46,
+   "name": "4-II-GD Art 105mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#a7ab9f",
+    "name": "beige"
+   },
+   "type_key": "de_art105_4",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "GD_4-II-Art_105mm_b.png",
+    "fire": "GD_4-II-Art_105mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-5-ii-gd-bty-good",
+   "index": 47,
+   "name": "5-II-GD Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_105",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "GD_5-II_105BtyBad.png",
+    "good_or_rocket_side": "GD_5-II_105_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-5-ii-gd-art-105mm",
+   "index": 48,
+   "name": "5-II-GD Art 105mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#bdc1b9",
+    "name": "gray"
+   },
+   "type_key": "de_art105_4",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "GD_5-II-Art_105mm_b.png",
+    "fire": "GD_5-II-Art_105mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-6-ii-gd-bty-good",
+   "index": 49,
+   "name": "6-II-GD Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_150",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "GD_6-II_150BtyBad.png",
+    "good_or_rocket_side": "GD_6-II_150_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-6-ii-gd-art-150mm",
+   "index": 50,
+   "name": "6-II-GD Art 150mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#bdc0b8",
+    "name": "gray"
+   },
+   "type_key": "de_art150_2",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "GD_6-II-Art_150mm_b.png",
+    "fire": "GD_6-II-Art_150mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-7-iii-gd-bty-good",
+   "index": 51,
+   "name": "7-III-GD Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_150",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "GD_7-III_150BtyBad.png",
+    "good_or_rocket_side": "GD_7-III_150_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-7-iii-gd-art-150mm",
+   "index": 52,
+   "name": "7-III-GD Art 150mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#bcc1b8",
+    "name": "gray"
+   },
+   "type_key": "de_art150_3",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "GD_7-III-Art_150mm_b.png",
+    "fire": "GD_7-III-Art_150mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-8-iii-gd-bty-good",
+   "index": 53,
+   "name": "8-III-GD Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_150",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "GD_8-III_150BtyBad.png",
+    "good_or_rocket_side": "GD_8-III_150_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-8-iii-gd-art-150mm",
+   "index": 54,
+   "name": "8-III-GD Art 150mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#bdc0b8",
+    "name": "gray"
+   },
+   "type_key": "de_art150_2",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "GD_8-III-Art_150mm_b.png",
+    "fire": "GD_8-III-Art_150mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-9-iii-gd-bty-good",
+   "index": 55,
+   "name": "9-III-GD Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_105",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "GD_9-III_105BtyBad.png",
+    "good_or_rocket_side": "GD_9-III_105_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-9-iii-gd-art-105mm",
+   "index": 56,
+   "name": "9-III-GD Art 105mm",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#bdc1b8",
+    "name": "gray"
+   },
+   "type_key": "de_art105_3",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "GD_9-III-Art_105mm_b.png",
+    "fire": "GD_9-III-Art_105mm_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-ii-gd-bn-good",
+   "index": 57,
+   "name": "II-GD Bn Good",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bn_II_105_150",
+   "category": "offmap_artillery_battalion_marker",
+   "images": {
+    "bad_or_radius_side": "GD_II_105-150BnBad.png",
+    "good_or_rocket_side": "GD_II_105-150_BnGood_f.png"
+   }
+  },
+  {
+   "id": "german-kg-hoernlein-assorted-iii-gd-bn-good",
+   "index": 58,
+   "name": "III-GD Bn Good",
+   "side": "german",
+   "formation": {
+    "top": "KG Hoernlein",
+    "unit": "Assorted",
+    "path": [
+     "KG Hoernlein",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bn_III_105_150",
+   "category": "offmap_artillery_battalion_marker",
+   "images": {
+    "bad_or_radius_side": "GD_III_105-150BnBad.png",
+    "good_or_rocket_side": "GD_III_105-150_BnGood_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-184-gren-reg-9-iii-184-inf",
+   "index": 59,
+   "name": "9-III-184 inf",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "184 Gren Reg",
+    "path": [
+     "86 Inf Div",
+     "184 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#e0e1af",
+    "name": "salmon"
+   },
+   "type_key": "de_inf_d3_f5",
+   "category": "infantry",
+   "images": {
+    "move": "184_9-III_inf_b.png",
+    "fire": "184_9-III_inf_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-184-gren-reg-10-iii-184-inf",
+   "index": 60,
+   "name": "10-III-184 inf",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "184 Gren Reg",
+    "path": [
+     "86 Inf Div",
+     "184 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#e0e1af",
+    "name": "salmon"
+   },
+   "type_key": "de_inf_d3_f5",
+   "category": "infantry",
+   "images": {
+    "move": "184_10-III_inf_b.png",
+    "fire": "184_10-III_inf_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-184-gren-reg-11-iii-184-inf",
+   "index": 61,
+   "name": "11-III-184 inf",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "184 Gren Reg",
+    "path": [
+     "86 Inf Div",
+     "184 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#fffbbc",
+    "name": "cream"
+   },
+   "type_key": "de_inf_d3_f5",
+   "category": "infantry",
+   "images": {
+    "move": "184_11-III_inf_b.png",
+    "fire": "184_11-III_inf_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-184-gren-reg-12-iii-184-81mm",
+   "index": 62,
+   "name": "12-III-184 81mm",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "184 Gren Reg",
+    "path": [
+     "86 Inf Div",
+     "184 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#fffbbc",
+    "name": "cream"
+   },
+   "type_key": "de_81mm_d3",
+   "category": "weapon",
+   "images": {
+    "move": "184_12-III_81mm_b.png",
+    "fire": "184_12-III_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-184-gren-reg-12-iii-184-mg",
+   "index": 63,
+   "name": "12-III-184 mg",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "184 Gren Reg",
+    "path": [
+     "86 Inf Div",
+     "184 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#fffbbc",
+    "name": "cream"
+   },
+   "type_key": "de_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "184_12-III_mg_b.png",
+    "fire": "184_12-III_mg_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-216-gren-reg-3-iii-216-inf",
+   "index": 64,
+   "name": "3-III-216 inf",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "216 Gren Reg",
+    "path": [
+     "86 Inf Div",
+     "216 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#fee000",
+    "name": "olive-green"
+   },
+   "type_key": "de_inf_d3_f5",
+   "category": "infantry",
+   "images": {
+    "move": "216_3-III_inf_b.png",
+    "fire": "216_3-III_inf_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-216-gren-reg-10-iii-216-inf",
+   "index": 65,
+   "name": "10-III-216 inf",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "216 Gren Reg",
+    "path": [
+     "86 Inf Div",
+     "216 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#fee000",
+    "name": "olive-green"
+   },
+   "type_key": "de_inf_d3_f5",
+   "category": "infantry",
+   "images": {
+    "move": "216_10-III_inf_b.png",
+    "fire": "216_10-III_inf_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-216-gren-reg-11-iii-216-inf",
+   "index": 66,
+   "name": "11-III-216 inf",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "216 Gren Reg",
+    "path": [
+     "86 Inf Div",
+     "216 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#fee000",
+    "name": "olive-green"
+   },
+   "type_key": "de_inf_d3_f5",
+   "category": "infantry",
+   "images": {
+    "move": "216_11-III_inf_b.png",
+    "fire": "216_11-III_inf_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-216-gren-reg-12-iii-216-81mm",
+   "index": 67,
+   "name": "12-III-216 81mm",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "216 Gren Reg",
+    "path": [
+     "86 Inf Div",
+     "216 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#ead416",
+    "name": "olive-green"
+   },
+   "type_key": "de_81mm_d3",
+   "category": "weapon",
+   "images": {
+    "move": "216_12-III_81mm_b.png",
+    "fire": "216_12-III_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-216-gren-reg-12-iii-216-mg",
+   "index": 68,
+   "name": "12-III-216 mg",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "216 Gren Reg",
+    "path": [
+     "86 Inf Div",
+     "216 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#fee000",
+    "name": "olive-green"
+   },
+   "type_key": "de_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "216_12-III_mg_b.png",
+    "fire": "216_12-III_mg_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-assorted-sa-186-50mm",
+   "index": 69,
+   "name": "SA-186 50mm",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "86 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bdc2b9",
+    "name": "gray"
+   },
+   "type_key": "de_50AT_tow12",
+   "category": "weapon",
+   "images": {
+    "move": "186_SA_50mm_b.png",
+    "fire": "186_SA-AT_50mm_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-assorted-sa-186-76-2mm",
+   "index": 70,
+   "name": "SA-186 76.2mm",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "86 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bdc2b9",
+    "name": "gray"
+   },
+   "type_key": "de_762AT_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "186_SA_76mm_b.png",
+    "fire": "186_SA-AT_76mm_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-assorted-2-pio-186-eng",
+   "index": 71,
+   "name": "2-Pio-186 eng",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "86 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#fff876",
+    "name": "yellow"
+   },
+   "type_key": "de_eng_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "186_2-Pio_eng_b.png",
+    "fire": "186_2-Pio_eng_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-assorted-3-pio-186-eng",
+   "index": 72,
+   "name": "3-Pio-186 eng",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "86 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#ebe776",
+    "name": "yellow"
+   },
+   "type_key": "de_eng_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "186_3-Pio_eng_b.png",
+    "fire": "186_3-Pio_eng_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-assorted-12-iii-186-art-150mm",
+   "index": 73,
+   "name": "12-III-186 Art 150mm",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "86 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#97a08f",
+    "name": "beige"
+   },
+   "type_key": "de_art150_3",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "186_12-III-Art_150mm_b.png",
+    "fire": "186_12-III-Art_150mm_f.png"
+   }
+  },
+  {
+   "id": "german-86-inf-div-assorted-12-iii-186-bty-good",
+   "index": 74,
+   "name": "12-III-186 Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "86 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "86 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_150",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "186_12-III_150BtyBad.png",
+    "good_or_rocket_side": "186_12-III_150_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-95-inf-div-278-gren-reg-9-iii-278-inf",
+   "index": 75,
+   "name": "9-III-278 inf",
+   "side": "german",
+   "formation": {
+    "top": "95 Inf Div",
+    "unit": "278 Gren Reg",
+    "path": [
+     "95 Inf Div",
+     "278 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#ebede9",
+    "name": "light-blue"
+   },
+   "type_key": "de_inf_d4_f5",
+   "category": "infantry",
+   "images": {
+    "move": "278_9-III_inf_b.png",
+    "fire": "278_9-III_inf_f.png"
+   }
+  },
+  {
+   "id": "german-95-inf-div-278-gren-reg-10-iii-278-inf",
+   "index": 76,
+   "name": "10-III-278 inf",
+   "side": "german",
+   "formation": {
+    "top": "95 Inf Div",
+    "unit": "278 Gren Reg",
+    "path": [
+     "95 Inf Div",
+     "278 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#ebece9",
+    "name": "light-blue"
+   },
+   "type_key": "de_inf_d4_f5",
+   "category": "infantry",
+   "images": {
+    "move": "278_10-III_inf_b.png",
+    "fire": "278_10-III_inf_f.png"
+   }
+  },
+  {
+   "id": "german-95-inf-div-278-gren-reg-11-iii-278-inf",
+   "index": 77,
+   "name": "11-III-278 inf",
+   "side": "german",
+   "formation": {
+    "top": "95 Inf Div",
+    "unit": "278 Gren Reg",
+    "path": [
+     "95 Inf Div",
+     "278 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#ebece9",
+    "name": "light-blue"
+   },
+   "type_key": "de_inf_d4_f5",
+   "category": "infantry",
+   "images": {
+    "move": "278_11-III_inf_b.png",
+    "fire": "278_11-III_inf_f.png"
+   }
+  },
+  {
+   "id": "german-95-inf-div-278-gren-reg-12-iii-278-37mm",
+   "index": 78,
+   "name": "12-III-278 37mm",
+   "side": "german",
+   "formation": {
+    "top": "95 Inf Div",
+    "unit": "278 Gren Reg",
+    "path": [
+     "95 Inf Div",
+     "278 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#f5f8f6",
+    "name": "light-blue"
+   },
+   "type_key": "de_37AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "278_12-III_37mm_b.png",
+    "fire": "278_12-III_37mm_f.png"
+   }
+  },
+  {
+   "id": "german-95-inf-div-278-gren-reg-12-iii-278-81mm",
+   "index": 79,
+   "name": "12-III-278 81mm",
+   "side": "german",
+   "formation": {
+    "top": "95 Inf Div",
+    "unit": "278 Gren Reg",
+    "path": [
+     "95 Inf Div",
+     "278 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#f5f8f6",
+    "name": "light-blue"
+   },
+   "type_key": "de_81mm_d4",
+   "category": "weapon",
+   "images": {
+    "move": "278_12-III_81mm_b.png",
+    "fire": "278_12-III_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-95-inf-div-278-gren-reg-12-iii-278-mg",
+   "index": 80,
+   "name": "12-III-278 mg",
+   "side": "german",
+   "formation": {
+    "top": "95 Inf Div",
+    "unit": "278 Gren Reg",
+    "path": [
+     "95 Inf Div",
+     "278 Gren Reg"
+    ]
+   },
+   "battalion_numeral": "III",
+   "id_band": {
+    "rgb": "#ebece9",
+    "name": "light-blue"
+   },
+   "type_key": "de_mg_d4",
+   "category": "weapon",
+   "images": {
+    "move": "278_12-III_mg_b.png",
+    "fire": "278_12-III_mg_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-i-252-gren-bn-1-i-252-inf",
+   "index": 81,
+   "name": "1-I-252 inf",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren bn",
+    "path": [
+     "110 Inf Div",
+     "I",
+     "252 Gren bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#b5c51a",
+    "name": "olive-green"
+   },
+   "type_key": "de_inf_d4_f5",
+   "category": "infantry",
+   "images": {
+    "move": "252_1-I_inf_b.png",
+    "fire": "252_1-I_inf_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-i-252-gren-bn-2-i-252-inf",
+   "index": 82,
+   "name": "2-I-252 inf",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren bn",
+    "path": [
+     "110 Inf Div",
+     "I",
+     "252 Gren bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#b5c51a",
+    "name": "olive-green"
+   },
+   "type_key": "de_inf_d4_f5",
+   "category": "infantry",
+   "images": {
+    "move": "252_2-I_inf_b.png",
+    "fire": "252_2-I_inf_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-i-252-gren-bn-3-i-252-inf",
+   "index": 83,
+   "name": "3-I-252 inf",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren bn",
+    "path": [
+     "110 Inf Div",
+     "I",
+     "252 Gren bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#b5c51a",
+    "name": "olive-green"
+   },
+   "type_key": "de_inf_d4_f5",
+   "category": "infantry",
+   "images": {
+    "move": "252_3-I_inf_b.png",
+    "fire": "252_3-I_inf_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-i-252-gren-bn-4-i-252-81mm",
+   "index": 84,
+   "name": "4-I-252 81mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren bn",
+    "path": [
+     "110 Inf Div",
+     "I",
+     "252 Gren bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#b8c812",
+    "name": "olive-green"
+   },
+   "type_key": "de_81mm_d4",
+   "category": "weapon",
+   "images": {
+    "move": "252_4-I_81mm_b.png",
+    "fire": "252_4-I_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-i-252-gren-bn-4-i-252-mg",
+   "index": 85,
+   "name": "4-I-252 mg",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren bn",
+    "path": [
+     "110 Inf Div",
+     "I",
+     "252 Gren bn"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#b8c812",
+    "name": "olive-green"
+   },
+   "type_key": "de_mg_d4",
+   "category": "weapon",
+   "images": {
+    "move": "252_4-I_mg_b.png",
+    "fire": "252_4-I_mg_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-ii-252-gren-bn-7-ii-252-inf",
+   "index": 86,
+   "name": "7-II-252 inf",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren bn",
+    "path": [
+     "110 Inf Div",
+     "II",
+     "252 Gren bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#8ab51f",
+    "name": "green"
+   },
+   "type_key": "de_inf_d4_f5",
+   "category": "infantry",
+   "images": {
+    "move": "252_7-II_inf_b.png",
+    "fire": "252_7-II_inf_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-ii-252-gren-bn-8-ii-252-81mm",
+   "index": 87,
+   "name": "8-II-252 81mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren bn",
+    "path": [
+     "110 Inf Div",
+     "II",
+     "252 Gren bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#8ab521",
+    "name": "green"
+   },
+   "type_key": "de_81mm_d4",
+   "category": "weapon",
+   "images": {
+    "move": "252_8-II_81mm_b.png",
+    "fire": "252_8-II_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-ii-252-gren-bn-8-ii-252-mg",
+   "index": 88,
+   "name": "8-II-252 mg",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren bn",
+    "path": [
+     "110 Inf Div",
+     "II",
+     "252 Gren bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#8ab521",
+    "name": "green"
+   },
+   "type_key": "de_mg_d4",
+   "category": "weapon",
+   "images": {
+    "move": "252_8-II_mg_b.png",
+    "fire": "252_8-II_mg_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-252-gren-reg-troops-13-iv-252-75mm",
+   "index": 89,
+   "name": "13-IV-252 75mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren Reg troops",
+    "path": [
+     "110 Inf Div",
+     "252 Gren Reg troops"
+    ]
+   },
+   "battalion_numeral": "IV",
+   "id_band": {
+    "rgb": "#c9ccc5",
+    "name": "gray"
+   },
+   "type_key": "de_75IG_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "252_13-IV_75IG_b.png",
+    "fire": "252_13-IV_75IG_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-252-gren-reg-troops-14-iv-252-37mm",
+   "index": 90,
+   "name": "14-IV-252 37mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren Reg troops",
+    "path": [
+     "110 Inf Div",
+     "252 Gren Reg troops"
+    ]
+   },
+   "battalion_numeral": "IV",
+   "id_band": {
+    "rgb": "#c9ccc5",
+    "name": "gray"
+   },
+   "type_key": "de_37AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "252_14-IV_37mm_b.png",
+    "fire": "252_14-IV_37mm_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-252-gren-reg-troops-14-iv-252-50mm",
+   "index": 91,
+   "name": "14-IV-252 50mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren Reg troops",
+    "path": [
+     "110 Inf Div",
+     "252 Gren Reg troops"
+    ]
+   },
+   "battalion_numeral": "IV",
+   "id_band": {
+    "rgb": "#c9ccc5",
+    "name": "gray"
+   },
+   "type_key": "de_50AT_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "252_14-IV_50mm_b.png",
+    "fire": "252_14-IV_50mm_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-252-gren-reg-troops-14-iv-252-75mm",
+   "index": 92,
+   "name": "14-IV-252 75mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "252 Gren Reg troops",
+    "path": [
+     "110 Inf Div",
+     "252 Gren Reg troops"
+    ]
+   },
+   "battalion_numeral": "IV",
+   "id_band": {
+    "rgb": "#c9ccc5",
+    "name": "gray"
+   },
+   "type_key": "de_75AT_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "252_14-IV_75mm_b.png",
+    "fire": "252_14-IV_75mm_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-1-jagd-110-ski",
+   "index": 93,
+   "name": "1-Jagd-110 ski",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#5ba140",
+    "name": "dark-green"
+   },
+   "type_key": "de_ski_10",
+   "category": "infantry",
+   "images": {
+    "move": "110_1-Jagd_ski_b.png",
+    "fire": "110_1-Jagd_ski_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-1-pio-110-eng",
+   "index": 94,
+   "name": "1-Pio-110 eng",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bbbeb6",
+    "name": "gray"
+   },
+   "type_key": "de_eng_d4_f4",
+   "category": "infantry",
+   "images": {
+    "move": "110_1-Pio_eng_b.png",
+    "fire": "110_1-Pio_eng_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-2-jagd-110-inf",
+   "index": 95,
+   "name": "2-Jagd-110 inf",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#5ba140",
+    "name": "dark-green"
+   },
+   "type_key": "de_inf_d5_f3",
+   "category": "infantry",
+   "images": {
+    "move": "110_2-Jagd_inf_b.png",
+    "fire": "110_2-Jagd_inf_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-at-jagd-110-37mm",
+   "index": 96,
+   "name": "AT-Jagd-110 37mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#5b9f40",
+    "name": "dark-green"
+   },
+   "type_key": "de_37AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "110_AT-Jagd_37mm_b.png",
+    "fire": "110_AT-Jagd_37mm_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-mt-jagd-110-81mm",
+   "index": 97,
+   "name": "Mt-Jagd-110 81mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#599a40",
+    "name": "dark-green"
+   },
+   "type_key": "de_81mm_d4",
+   "category": "weapon",
+   "images": {
+    "move": "110_Mt-Jagd_81mm_b.png",
+    "fire": "110_Mt-Jagd_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-pio-jagd-110-eng",
+   "index": 98,
+   "name": "Pio-Jagd-110 eng",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#5d983f",
+    "name": "dark-green"
+   },
+   "type_key": "de_eng_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "110_Pio-Jagd_eng_b.png",
+    "fire": "110_Pio-Jagd_eng_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-4-ii-120-art-105mm",
+   "index": 99,
+   "name": "4-II-120 Art 105mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#b9beb4",
+    "name": "gray"
+   },
+   "type_key": "de_art105_3",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "120_4-II-Art_105mm_b.png",
+    "fire": "120_4-II-Art_105mm_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-4-ii-120-art-bty-good",
+   "index": 100,
+   "name": "4-II-120 Art Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_105",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "120_4-II_105BtyBad.png",
+    "good_or_rocket_side": "120_4-II_105_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-5-ii-120-art-105mm",
+   "index": 101,
+   "name": "5-II-120 Art 105mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#babeb5",
+    "name": "gray"
+   },
+   "type_key": "de_art105_3",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "120_5-II-Art_105mm_b.png",
+    "fire": "120_5-II-Art_105mm_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-5-ii-120-art-bty-good",
+   "index": 102,
+   "name": "5-II-120 Art Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_105",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "120_5-II_105BtyBad.png",
+    "good_or_rocket_side": "120_5-II_105_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-6-ii-120-art-105mm",
+   "index": 103,
+   "name": "6-II-120 Art 105mm",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#b9beb4",
+    "name": "gray"
+   },
+   "type_key": "de_art105_3",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "120_6-II-Art_105mm_b.png",
+    "fire": "120_6-II-Art_105mm_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-6-ii-120-art-bty-good",
+   "index": 104,
+   "name": "6-II-120 Art Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_105",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "120_6-II_105BtyBad.png",
+    "good_or_rocket_side": "120_6-II_105_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-110-inf-div-assorted-ii-120-art-bn-good",
+   "index": 105,
+   "name": "II-120 Art Bn Good",
+   "side": "german",
+   "formation": {
+    "top": "110 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "110 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bn_II_120_105",
+   "category": "offmap_artillery_battalion_marker",
+   "images": {
+    "bad_or_radius_side": "120_II_105BnBad.png",
+    "good_or_rocket_side": "120_II_105_BnGood_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-ii-473-gren-bn-5-ii-473-inf",
+   "index": 106,
+   "name": "5-II-473 inf",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "473 Gren bn",
+    "path": [
+     "253 Inf Div",
+     "II",
+     "473 Gren bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#b0a990",
+    "name": "beige"
+   },
+   "type_key": "de_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "473_5-II_inf_b.png",
+    "fire": "473_5-II_inf_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-ii-473-gren-bn-6-ii-473-inf",
+   "index": 107,
+   "name": "6-II-473 inf",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "473 Gren bn",
+    "path": [
+     "253 Inf Div",
+     "II",
+     "473 Gren bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#a7a78e",
+    "name": "beige"
+   },
+   "type_key": "de_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "473_6-II_inf_b.png",
+    "fire": "473_6-II_inf_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-ii-473-gren-bn-7-ii-473-inf",
+   "index": 108,
+   "name": "7-II-473 inf",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "473 Gren bn",
+    "path": [
+     "253 Inf Div",
+     "II",
+     "473 Gren bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#a7a78e",
+    "name": "beige"
+   },
+   "type_key": "de_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "473_7-II_inf_b.png",
+    "fire": "473_7-II_inf_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-ii-473-gren-bn-8-ii-473-81mm",
+   "index": 109,
+   "name": "8-II-473 81mm",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "473 Gren bn",
+    "path": [
+     "253 Inf Div",
+     "II",
+     "473 Gren bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#a9a690",
+    "name": "beige"
+   },
+   "type_key": "de_81mm_d4",
+   "category": "weapon",
+   "images": {
+    "move": "473_8-II_81mm_b.png",
+    "fire": "473_8-II_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-ii-473-gren-bn-8-ii-473-mg",
+   "index": 110,
+   "name": "8-II-473 mg",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "473 Gren bn",
+    "path": [
+     "253 Inf Div",
+     "II",
+     "473 Gren bn"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#a7a78e",
+    "name": "beige"
+   },
+   "type_key": "de_mg_d4",
+   "category": "weapon",
+   "images": {
+    "move": "473_8-II_mg_b.png",
+    "fire": "473_8-II_mg_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-473-gren-reg-troops-13-iv-473-75mm",
+   "index": 111,
+   "name": "13-IV-473 75mm",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "473 Gren Reg troops",
+    "path": [
+     "253 Inf Div",
+     "473 Gren Reg troops"
+    ]
+   },
+   "battalion_numeral": "IV",
+   "id_band": {
+    "rgb": "#a8aea1",
+    "name": "beige"
+   },
+   "type_key": "de_75IG_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "473_13-IV_75IG_b.png",
+    "fire": "473_13-IV_75IG_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-473-gren-reg-troops-14-iv-473-50mm",
+   "index": 112,
+   "name": "14-IV-473 50mm",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "473 Gren Reg troops",
+    "path": [
+     "253 Inf Div",
+     "473 Gren Reg troops"
+    ]
+   },
+   "battalion_numeral": "IV",
+   "id_band": {
+    "rgb": "#a8aea1",
+    "name": "beige"
+   },
+   "type_key": "de_50AT_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "473_14-IV_50mm_b.png",
+    "fire": "473_14-IV_50mm_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-assorted-sa-253-50mm",
+   "index": 113,
+   "name": "SA-253 50mm",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "253 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a8aea1",
+    "name": "beige"
+   },
+   "type_key": "de_50AT_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "253_SA_50mm_b.png",
+    "fire": "253_SA_50mm_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-assorted-sa-253-75mm",
+   "index": 114,
+   "name": "SA-253 75mm",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "253 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a8aea1",
+    "name": "beige"
+   },
+   "type_key": "de_75ATf_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "253_SA_75mm_b.png",
+    "fire": "253_SA_75mm_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-assorted-det-ski-253",
+   "index": 115,
+   "name": "Det-Ski-253",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "253 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bdc0b9",
+    "name": "gray"
+   },
+   "type_key": "de_ski_10",
+   "category": "infantry",
+   "images": {
+    "move": "253_Det-Ski_ski_b.png",
+    "fire": "253_Det-Ski_ski_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-assorted-hq-253-alarm",
+   "index": 116,
+   "name": "HQ-253 Alarm",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "253 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bfc5b9",
+    "name": "gray"
+   },
+   "type_key": "de_alarm_d5_f2",
+   "category": "infantry",
+   "images": {
+    "move": "253_HQ_Alarm_b.png",
+    "fire": "253_HQ_Alarm_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-assorted-3-ii-253-105mm",
+   "index": 117,
+   "name": "3-II-253 105mm",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "253 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#bec2b9",
+    "name": "gray"
+   },
+   "type_key": "de_art105_3",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "253_3-II-Art_105mm_b.png",
+    "fire": "253_3-II-Art_105mm_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-assorted-3-ii-253-art-bty-good",
+   "index": 118,
+   "name": "3-II-253 Art Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "253 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_105",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "253_3-II_105BtyBad.png",
+    "good_or_rocket_side": "253_3-II_105_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-assorted-7-ii-253-art-105mm",
+   "index": 119,
+   "name": "7-II-253 Art 105mm",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "253 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#bcc0b8",
+    "name": "gray"
+   },
+   "type_key": "de_art105_3",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "253_7-II-Art_105mm_b.png",
+    "fire": "253_7-II-Art_105mm_f.png"
+   }
+  },
+  {
+   "id": "german-253-inf-div-assorted-7-ii-253-art-bty-good",
+   "index": 120,
+   "name": "7-II-253 Art Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "253 Inf Div",
+    "unit": "Assorted",
+    "path": [
+     "253 Inf Div",
+     "Assorted"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_105",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "253_7-II_105BtyBad.png",
+    "good_or_rocket_side": "253_7-II_105_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-2-pz-div-2-pz-div-krad-2-50mm",
+   "index": 121,
+   "name": "Krad-2 50mm",
+   "side": "german",
+   "formation": {
+    "top": "2 Pz Div",
+    "unit": "2 Pz Div",
+    "path": [
+     "2 Pz Div",
+     "2 Pz Div"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#eeb589",
+    "name": "pink"
+   },
+   "type_key": "de_50AT_tow12",
+   "category": "weapon",
+   "images": {
+    "move": "2-Krad_50mm_b.png",
+    "fire": "2-Krad_50mm_f.png"
+   }
+  },
+  {
+   "id": "german-2-pz-div-2-pz-div-krad-2-75mm",
+   "index": 122,
+   "name": "Krad-2 75mm",
+   "side": "german",
+   "formation": {
+    "top": "2 Pz Div",
+    "unit": "2 Pz Div",
+    "path": [
+     "2 Pz Div",
+     "2 Pz Div"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#eeb589",
+    "name": "pink"
+   },
+   "type_key": "de_75AT_tow12",
+   "category": "weapon",
+   "images": {
+    "move": "2-Krad_75mm_b.png",
+    "fire": "2-Krad_75mm_f.png"
+   }
+  },
+  {
+   "id": "german-2-pz-div-2-pz-div-krad-2-82mm",
+   "index": 123,
+   "name": "Krad-2 82mm",
+   "side": "german",
+   "formation": {
+    "top": "2 Pz Div",
+    "unit": "2 Pz Div",
+    "path": [
+     "2 Pz Div",
+     "2 Pz Div"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#eeb589",
+    "name": "pink"
+   },
+   "type_key": "de_81mm_krad",
+   "category": "weapon",
+   "images": {
+    "move": "2-Krad_81mm_b.png",
+    "fire": "2-Krad_81mm_f.png"
+   }
+  },
+  {
+   "id": "german-2-pz-div-2-pz-div-krad-2-inf",
+   "index": 124,
+   "name": "Krad-2 Inf",
+   "side": "german",
+   "formation": {
+    "top": "2 Pz Div",
+    "unit": "2 Pz Div",
+    "path": [
+     "2 Pz Div",
+     "2 Pz Div"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#eeb589",
+    "name": "pink"
+   },
+   "type_key": "de_inf_d3_f7_mc",
+   "category": "infantry",
+   "images": {
+    "move": "2-Krad_inf_b.png",
+    "fire": "2-Krad_inf_f.png"
+   }
+  },
+  {
+   "id": "german-2-pz-div-2-pz-div-krad-2-mg",
+   "index": 125,
+   "name": "Krad-2 MG",
+   "side": "german",
+   "formation": {
+    "top": "2 Pz Div",
+    "unit": "2 Pz Div",
+    "path": [
+     "2 Pz Div",
+     "2 Pz Div"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#eeb589",
+    "name": "pink"
+   },
+   "type_key": "de_mg_krad",
+   "category": "weapon",
+   "images": {
+    "move": "2-Krad_mg_b.png",
+    "fire": "2-Krad_mg_f.png"
+   }
+  },
+  {
+   "id": "german-2-pz-div-2-pz-div-2-i-74-pz-art-105mm",
+   "index": 126,
+   "name": "2-I-74 Pz Art 105mm",
+   "side": "german",
+   "formation": {
+    "top": "2 Pz Div",
+    "unit": "2 Pz Div",
+    "path": [
+     "2 Pz Div",
+     "2 Pz Div"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#b7bdb2",
+    "name": "gray"
+   },
+   "type_key": "de_art105_2",
+   "category": "artillery_onmap",
+   "images": {
+    "move": "74Pz-Art_2-I_105mm.png",
+    "fire": "74Pz_2-I-Art_105mm_f.png"
+   }
+  },
+  {
+   "id": "german-2-pz-div-2-pz-div-2-i-74-pz-art-105mm-bty-good",
+   "index": 127,
+   "name": "2-I-74 Pz Art 105mm Bty Good",
+   "side": "german",
+   "formation": {
+    "top": "2 Pz Div",
+    "unit": "2 Pz Div",
+    "path": [
+     "2 Pz Div",
+     "2 Pz Div"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#726e65",
+    "name": "dark-gray"
+   },
+   "type_key": "de_bty_105",
+   "category": "offmap_artillery_marker",
+   "images": {
+    "bad_or_radius_side": "74Pz_2-I_105BtyBad.png",
+    "good_or_rocket_side": "74Pz_2-I_105_BtyGood_f.png"
+   }
+  },
+  {
+   "id": "german-xxiii-korps-aok-9-xxiii-aok-9-hq-xxiii-alarm-inf",
+   "index": 128,
+   "name": "HQ XXIII Alarm inf",
+   "side": "german",
+   "formation": {
+    "top": "XXIII Korps & AOK.9",
+    "unit": "XXIII & AOK.9",
+    "path": [
+     "XXIII Korps & AOK.9",
+     "XXIII & AOK.9"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c9ccc5",
+    "name": "gray"
+   },
+   "type_key": "de_alarm_d6_f2",
+   "category": "infantry",
+   "images": {
+    "move": "XXIII_HQ_Alarm_b.png",
+    "fire": "XXIII_HQ_Alarm_f.png"
+   }
+  },
+  {
+   "id": "german-xxiii-korps-aok-9-xxiii-aok-9-sup-xxiii-alarm-inf",
+   "index": 129,
+   "name": "SUP XXIII Alarm inf",
+   "side": "german",
+   "formation": {
+    "top": "XXIII Korps & AOK.9",
+    "unit": "XXIII & AOK.9",
+    "path": [
+     "XXIII Korps & AOK.9",
+     "XXIII & AOK.9"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c9ccc5",
+    "name": "gray"
+   },
+   "type_key": "de_alarm_d6_f2",
+   "category": "infantry",
+   "images": {
+    "move": "XXIII_SUP_Alarm.png",
+    "fire": "XXIII_SUP_Alarm_f.png"
+   }
+  },
+  {
+   "id": "german-xxiii-korps-aok-9-xxiii-aok-9-alarm-aok-9-50mm",
+   "index": 130,
+   "name": "Alarm AOK 9 50mm",
+   "side": "german",
+   "formation": {
+    "top": "XXIII Korps & AOK.9",
+    "unit": "XXIII & AOK.9",
+    "path": [
+     "XXIII Korps & AOK.9",
+     "XXIII & AOK.9"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#aeb2a9",
+    "name": "gray"
+   },
+   "type_key": "de_50AT_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "9_Alarm_AOK_50mm_b.png",
+    "fire": "9-AOK_Alarm_50mm_f.png"
+   }
+  },
+  {
+   "id": "german-xxiii-korps-aok-9-xxiii-aok-9-fla-49-88mm",
+   "index": 131,
+   "name": "Fla-49 88mm",
+   "side": "german",
+   "formation": {
+    "top": "XXIII Korps & AOK.9",
+    "unit": "XXIII & AOK.9",
+    "path": [
+     "XXIII Korps & AOK.9",
+     "XXIII & AOK.9"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c9ccc5",
+    "name": "gray"
+   },
+   "type_key": "de_88AA_trk12",
+   "category": "weapon",
+   "images": {
+    "move": "49_Fla_88mm_b.png",
+    "fire": "49_Fla_88mm_f.png"
+   }
+  },
+  {
+   "id": "german-xxiii-korps-aok-9-xxiii-aok-9-10-ii-fla-4-20mm",
+   "index": 132,
+   "name": "10-II-Fla 4 20mm",
+   "side": "german",
+   "formation": {
+    "top": "XXIII Korps & AOK.9",
+    "unit": "XXIII & AOK.9",
+    "path": [
+     "XXIII Korps & AOK.9",
+     "XXIII & AOK.9"
+    ]
+   },
+   "battalion_numeral": "II",
+   "id_band": {
+    "rgb": "#c9ccc5",
+    "name": "gray"
+   },
+   "type_key": "de_20AA_integ_wh",
+   "category": "weapon",
+   "images": {
+    "move": "4_10-II-Fla_20mm_b.png",
+    "fire": "4-Fla_10-II_20mm.png"
+   }
+  },
+  {
+   "id": "german-xxiii-korps-aok-9-xxiii-aok-9-1-pio-632-eng",
+   "index": 133,
+   "name": "1-Pio-632 eng",
+   "side": "german",
+   "formation": {
+    "top": "XXIII Korps & AOK.9",
+    "unit": "XXIII & AOK.9",
+    "path": [
+     "XXIII Korps & AOK.9",
+     "XXIII & AOK.9"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#ea8e4f",
+    "name": "orange"
+   },
+   "type_key": "de_eng_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "632_1-Pio_eng_b.png",
+    "fire": "632_1-Pio_eng_f.png"
+   }
+  },
+  {
+   "id": "german-xxiii-korps-aok-9-xxiii-aok-9-2-pio-632-eng",
+   "index": 134,
+   "name": "2-Pio-632 eng",
+   "side": "german",
+   "formation": {
+    "top": "XXIII Korps & AOK.9",
+    "unit": "XXIII & AOK.9",
+    "path": [
+     "XXIII Korps & AOK.9",
+     "XXIII & AOK.9"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#ea8e4f",
+    "name": "orange"
+   },
+   "type_key": "de_eng_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "632_2-Pio_eng_b.png",
+    "fire": "632_2-Pio_eng_f.png"
+   }
+  },
+  {
+   "id": "german-xxiii-korps-aok-9-xxiii-aok-9-3-pio-632-eng",
+   "index": 135,
+   "name": "3-Pio-632 eng",
+   "side": "german",
+   "formation": {
+    "top": "XXIII Korps & AOK.9",
+    "unit": "XXIII & AOK.9",
+    "path": [
+     "XXIII Korps & AOK.9",
+     "XXIII & AOK.9"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e28e4e",
+    "name": "orange"
+   },
+   "type_key": "de_eng_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "632_3-Pio_eng_b.png",
+    "fire": "632_3-Pio_eng_f.png"
+   }
+  },
+  {
+   "id": "german-xxiii-korps-aok-9-xxiii-aok-9-at-pio-632-75mm",
+   "index": 136,
+   "name": "AT-Pio-632 75mm",
+   "side": "german",
+   "formation": {
+    "top": "XXIII Korps & AOK.9",
+    "unit": "XXIII & AOK.9",
+    "path": [
+     "XXIII Korps & AOK.9",
+     "XXIII & AOK.9"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e1914e",
+    "name": "orange"
+   },
+   "type_key": "de_75ATf_tow18",
+   "category": "weapon",
+   "images": {
+    "move": "632_AT-Pio_75mm_b.png",
+    "fire": "632_AT-Pio_75mm_f.png"
+   }
+  },
+  {
+   "id": "german-xxiii-korps-aok-9-xxiii-aok-9-bau-bn-22-pow",
+   "index": 137,
+   "name": "Bau Bn 22 pow",
+   "side": "german",
+   "formation": {
+    "top": "XXIII Korps & AOK.9",
+    "unit": "XXIII & AOK.9",
+    "path": [
+     "XXIII Korps & AOK.9",
+     "XXIII & AOK.9"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bdc2b9",
+    "name": "gray"
+   },
+   "type_key": "de_pow",
+   "category": "infantry",
+   "images": {
+    "move": "22_Bau-Bn_Pow_b.png",
+    "fire": "22_Bau-Bn_Pow.png"
+   }
+  },
+  {
+   "id": "german-air-air-ju-87",
+   "index": 138,
+   "name": "Ju-87",
+   "side": "german",
+   "formation": {
+    "top": "Air",
+    "unit": "Air",
+    "path": [
+     "Air",
+     "Air"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#919a8d",
+    "name": "beige"
+   },
+   "type_key": "de_ju87",
+   "category": "aircraft",
+   "images": {
+    "point_kill_side": "misc_Ju-87_b.png",
+    "area_fire_side": "misc_Ju-87_f.png"
+   }
+  },
+  {
+   "id": "german-air-air-ju-88",
+   "index": 139,
+   "name": "Ju-88",
+   "side": "german",
+   "formation": {
+    "top": "Air",
+    "unit": "Air",
+    "path": [
+     "Air",
+     "Air"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#919a8d",
+    "name": "beige"
+   },
+   "type_key": "de_ju88",
+   "category": "aircraft",
+   "images": {
+    "point_kill_side": "misc_Ju-88_b.png",
+    "area_fire_side": "misc_Ju-88_f.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-1-1-1319-inf",
+   "index": 140,
+   "name": "1-1-1319 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#cbc616",
+    "name": "olive-green"
+   },
+   "type_key": "su_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "1319_1-1_inf_b.png",
+    "fire": "1319_1-1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-2-1-1319-inf",
+   "index": 141,
+   "name": "2-1-1319 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#cbc616",
+    "name": "olive-green"
+   },
+   "type_key": "su_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "1319_2-1_inf_b.png",
+    "fire": "1319_2-1_inf_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-3-1-1319-inf",
+   "index": 142,
+   "name": "3-1-1319 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#cbc616",
+    "name": "olive-green"
+   },
+   "type_key": "su_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "1319_3-1_inf_b.png",
+    "fire": "1319_3-1_inf_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-1-2-1319-inf",
+   "index": 143,
+   "name": "1-2-1319 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a7bc1c",
+    "name": "olive-green"
+   },
+   "type_key": "su_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "1319_1-2_inf_b.png",
+    "fire": "1319_1-2_inf_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-2-2-1319-inf",
+   "index": 144,
+   "name": "2-2-1319 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a8b821",
+    "name": "olive-green"
+   },
+   "type_key": "su_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "1319_2-2_inf_b.png",
+    "fire": "1319_2-2_inf_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-3-2-1319-inf",
+   "index": 145,
+   "name": "3-2-1319 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a8b821",
+    "name": "olive-green"
+   },
+   "type_key": "su_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "1319_3-2_inf_b.png",
+    "fire": "1319_3-2_inf_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-1-3-1319-inf",
+   "index": 146,
+   "name": "1-3-1319 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8aae29",
+    "name": "green"
+   },
+   "type_key": "su_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "1319_1-3_inf_b.png",
+    "fire": "1319_1-3_inf_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-2-3-1319-inf",
+   "index": 147,
+   "name": "2-3-1319 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8ab420",
+    "name": "green"
+   },
+   "type_key": "su_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "1319_2-3_inf_b.png",
+    "fire": "1319_2-3_inf_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-3-3-1319-inf",
+   "index": 148,
+   "name": "3-3-1319 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8ab420",
+    "name": "green"
+   },
+   "type_key": "su_inf_d4_f3",
+   "category": "infantry",
+   "images": {
+    "move": "1319_3-3_inf_b.png",
+    "fire": "1319_3-3_inf_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-at-1319-45mm",
+   "index": 149,
+   "name": "AT-1319 45mm",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#cbba96",
+    "name": "tan"
+   },
+   "type_key": "su_45AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "1319_AT_45mm_b.png",
+    "fire": "1319_AT_45mm_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-can-1319-76-2mm-ig",
+   "index": 150,
+   "name": "Can-1319 76.2mm IG",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#cbb993",
+    "name": "tan"
+   },
+   "type_key": "su_762IG_tow12",
+   "category": "weapon",
+   "images": {
+    "move": "1319_Can_76IG_b.png",
+    "fire": "1319_Can_76mm_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-mg-1-1319-mg",
+   "index": 151,
+   "name": "MG-1-1319 mg",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#cbc616",
+    "name": "olive-green"
+   },
+   "type_key": "su_mg_d4",
+   "category": "weapon",
+   "images": {
+    "move": "1319_MG-1_mg_b.png",
+    "fire": "1319_MG-1_inf_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-mg-2-1319-mg",
+   "index": 152,
+   "name": "MG-2-1319 mg",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a8b821",
+    "name": "olive-green"
+   },
+   "type_key": "su_mg_d4",
+   "category": "weapon",
+   "images": {
+    "move": "1319_MG-2_mg_b.png",
+    "fire": "1319_MG-2_inf_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-mg-3-1319-mg",
+   "index": 153,
+   "name": "MG-3-1319 mg",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8ab420",
+    "name": "green"
+   },
+   "type_key": "su_mg_d4",
+   "category": "weapon",
+   "images": {
+    "move": "1319_MG-3_mg_b.png",
+    "fire": "1319_MG-3_mg_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-1319-r-reg-mtr-1319-120mm",
+   "index": 154,
+   "name": "Mtr-1319 120mm",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "1319 R Reg",
+    "path": [
+     "185 Rifle Div",
+     "1319 R Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#cbb993",
+    "name": "tan"
+   },
+   "type_key": "su_120mm",
+   "category": "weapon",
+   "images": {
+    "move": "1319_Mtr_120mm_b.png",
+    "fire": "1319_Mtr_120mm_.png"
+   }
+  },
+  {
+   "id": "soviet-185-rifle-div-695-art-reg-i-695-art-bn-good",
+   "index": 155,
+   "name": "I-695 Art Bn Good",
+   "side": "soviet",
+   "formation": {
+    "top": "185 Rifle Div",
+    "unit": "695 Art Reg",
+    "path": [
+     "185 Rifle Div",
+     "695 Art Reg"
+    ]
+   },
+   "battalion_numeral": "I",
+   "id_band": {
+    "rgb": "#66849c",
+    "name": "steel-blue"
+   },
+   "type_key": "su_bty_76",
+   "category": "offmap_artillery_battalion_marker",
+   "images": {
+    "bad_or_radius_side": "I-695_76mm_BnBad_b.png",
+    "good_or_rocket_side": "I-695_76_BnGood_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-1-1-114-inf",
+   "index": 156,
+   "name": "1-1-114 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#6eaa24",
+    "name": "green"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "114_1-1_inf_b.png",
+    "fire": "114_1-1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-1-2-114-inf",
+   "index": 157,
+   "name": "1-2-114 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#4d9637",
+    "name": "dark-green"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "114_1-2_inf_b.png",
+    "fire": "114_1-2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-1-3-114-inf",
+   "index": 158,
+   "name": "1-3-114 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#297b37",
+    "name": "dark-green"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "114_1-3_inf_b.png",
+    "fire": "114_1-3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-2-1-114-inf",
+   "index": 159,
+   "name": "2-1-114 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#73a130",
+    "name": "green"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "114_2-1_inf_b.png",
+    "fire": "114_2-1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-2-2-114-inf",
+   "index": 160,
+   "name": "2-2-114 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#4f9837",
+    "name": "green"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "114_2-2_inf_b.png",
+    "fire": "114_2-2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-2-3-114-inf",
+   "index": 161,
+   "name": "2-3-114 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#297b37",
+    "name": "dark-green"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "114_2-3_inf_b.png",
+    "fire": "114_2-3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-3-1-114-inf",
+   "index": 162,
+   "name": "3-1-114 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#73a230",
+    "name": "green"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "114_3-1_inf_b.png",
+    "fire": "114_3-1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-3-2-114-inf",
+   "index": 163,
+   "name": "3-2-114 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#4e9838",
+    "name": "dark-green"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "114_3-2_inf_b.png",
+    "fire": "114_3-2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-3-3-114-inf",
+   "index": 164,
+   "name": "3-3-114 inf",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#4b813f",
+    "name": "dark-green"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "114_3-3_inf_b.png",
+    "fire": "114_3-3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-at-114-45mm",
+   "index": 165,
+   "name": "AT-114 45mm",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bca179",
+    "name": "tan"
+   },
+   "type_key": "su_45AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "114_AT_45mm_b.png",
+    "fire": "114_AT_45mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-mg-114-mg",
+   "index": 166,
+   "name": "MG-114 mg",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bca179",
+    "name": "tan"
+   },
+   "type_key": "su_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "114_MG_mg_b.png",
+    "fire": "114_MG_mg_f.png"
+   }
+  },
+  {
+   "id": "soviet-114-rifle-bde-114-r-bde-mtr-114-82mm",
+   "index": 167,
+   "name": "Mtr-114 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "114 Rifle Bde",
+    "unit": "114 R Bde",
+    "path": [
+     "114 Rifle Bde",
+     "114 R Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#b9a379",
+    "name": "beige"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "114_Mtr_82mm_b.png",
+    "fire": "114_Mtr_82mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-39-tank-reg-39-tk-reg-1-39-tk-kv-1s",
+   "index": 168,
+   "name": "1-39 Tk KV-1S",
+   "side": "soviet",
+   "formation": {
+    "top": "39 Tank Reg",
+    "unit": "39 Tk Reg",
+    "path": [
+     "39 Tank Reg",
+     "39 Tk Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bc4536",
+    "name": "red"
+   },
+   "type_key": "su_kv1s_5",
+   "category": "vehicle",
+   "images": {
+    "move": "39-Tk_1_KV-1_b.png",
+    "fire": "39Tk_1_KV1_f.png"
+   }
+  },
+  {
+   "id": "soviet-39-tank-reg-39-tk-reg-2-39-tk-kv-1s",
+   "index": 169,
+   "name": "2-39 Tk KV-1S",
+   "side": "soviet",
+   "formation": {
+    "top": "39 Tank Reg",
+    "unit": "39 Tk Reg",
+    "path": [
+     "39 Tank Reg",
+     "39 Tk Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bc4536",
+    "name": "red"
+   },
+   "type_key": "su_kv1s_5",
+   "category": "vehicle",
+   "images": {
+    "move": "39-Tk_2_KV-1_b.png",
+    "fire": "39Tk_2_KV1_f.png"
+   },
+   "quirks": [
+    "fire image 39Tk_2_KV1_f.png: el frente del módulo imprime «1-39» por error (errata GD'42 ítem 1, MMP); se sustituye el «1» del encabezado por el «2» del dorso, que es correcto"
+   ]
+  },
+  {
+   "id": "soviet-39-tank-reg-39-tk-reg-3-39-tk-t-70",
+   "index": 170,
+   "name": "3-39 Tk T-70",
+   "side": "soviet",
+   "formation": {
+    "top": "39 Tank Reg",
+    "unit": "39 Tk Reg",
+    "path": [
+     "39 Tank Reg",
+     "39 Tk Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#ba4536",
+    "name": "red"
+   },
+   "type_key": "su_t70_5",
+   "category": "vehicle",
+   "images": {
+    "move": "39-Tk_3_T-70_b.png",
+    "fire": "39Tk_3_T70_f.png"
+   }
+  },
+  {
+   "id": "soviet-376-how-reg-376-how-reg-1-376-how-bn-good",
+   "index": 171,
+   "name": "1-376 How Bn Good",
+   "side": "soviet",
+   "formation": {
+    "top": "376 How Reg",
+    "unit": "376 How Reg",
+    "path": [
+     "376 How Reg",
+     "376 How Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#66849c",
+    "name": "steel-blue"
+   },
+   "type_key": "su_bn_122",
+   "category": "offmap_artillery_battalion_marker",
+   "images": {
+    "bad_or_radius_side": "1-376_122mm_BnBad_b.png",
+    "good_or_rocket_side": "1-376_122_BnGood_f.png"
+   }
+  },
+  {
+   "id": "soviet-376-how-reg-376-how-reg-2-376-how-bn-good",
+   "index": 172,
+   "name": "2-376 How Bn Good",
+   "side": "soviet",
+   "formation": {
+    "top": "376 How Reg",
+    "unit": "376 How Reg",
+    "path": [
+     "376 How Reg",
+     "376 How Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#66849c",
+    "name": "steel-blue"
+   },
+   "type_key": "su_bn_122",
+   "category": "offmap_artillery_battalion_marker",
+   "images": {
+    "bad_or_radius_side": "2-376_122mm_BnBad_b.png",
+    "good_or_rocket_side": "2-376_122_BnGood_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-1-253-tk-t-34-4",
+   "index": 173,
+   "name": "1-253 Tk T-34 (4)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e05637",
+    "name": "red"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "253Tk_1_T-34_4_b.png",
+    "fire": "253Tk_1_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-1-253-tk-t-34-3",
+   "index": 174,
+   "name": "1-253 Tk T-34 (3)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#be6b43",
+    "name": "brown"
+   },
+   "type_key": "su_t34_3",
+   "category": "vehicle",
+   "images": {
+    "move": "253Tk_1_T-34_3_b.png",
+    "fire": "253Tk_1_T-34_3_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-2-253-tk-t-34-4",
+   "index": 175,
+   "name": "2-253 Tk T-34 (4)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#df5737",
+    "name": "red"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "253Tk_2_T-34_4_b.png",
+    "fire": "253Tk_2_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-2-253-tk-t-34-3",
+   "index": 176,
+   "name": "2-253 Tk T-34 (3)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#df5737",
+    "name": "red"
+   },
+   "type_key": "su_t34_3",
+   "category": "vehicle",
+   "images": {
+    "move": "253Tk_2_T-34_3_b.png",
+    "fire": "253Tk_2_T-34_3_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-3-253-tk-t-34-4",
+   "index": 177,
+   "name": "3-253 Tk T-34 (4)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#df5737",
+    "name": "red"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "253Tk_3_T-34_4_b.png",
+    "fire": "253Tk_3_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-3-253-tk-t-34-3",
+   "index": 178,
+   "name": "3-253 Tk T-34 (3)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#df5737",
+    "name": "red"
+   },
+   "type_key": "su_t34_3",
+   "category": "vehicle",
+   "images": {
+    "move": "253Tk_3_T-34_3_b.png",
+    "fire": "253Tk_3_T-34_3_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-rec-253-tk-t-60",
+   "index": 179,
+   "name": "Rec-253 Tk T-60",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#df5737",
+    "name": "red"
+   },
+   "type_key": "su_t60_3",
+   "category": "vehicle",
+   "images": {
+    "move": "253Tk_Rec_T-60_3_b.png",
+    "fire": "253Tk_Rec_T-60_3_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-1-9-gd-mot",
+   "index": 180,
+   "name": "1-9 Gd Mot",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#df5737",
+    "name": "red"
+   },
+   "type_key": "su_inf_d3_f4",
+   "category": "infantry",
+   "images": {
+    "move": "9Gd-Mot_1_inf_b.png",
+    "fire": "9Gd-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-2-9-gd-mot",
+   "index": 181,
+   "name": "2-9 Gd Mot",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#df5737",
+    "name": "red"
+   },
+   "type_key": "su_inf_d3_f4",
+   "category": "infantry",
+   "images": {
+    "move": "9Gd-Mot_2_inf_b.png",
+    "fire": "9Gd-Mot_2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-at-9-gd-mot-76-2mm",
+   "index": 182,
+   "name": "AT-9 Gd Mot 76.2mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#de5234",
+    "name": "red"
+   },
+   "type_key": "su_762AT_tow12",
+   "category": "weapon",
+   "images": {
+    "move": "9Gd-Mot_AT_76mm_b.png",
+    "fire": "9Gd-Mot_AT_76mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-m-9-gd-mot-82mm",
+   "index": 183,
+   "name": "M-9 Gd Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e55434",
+    "name": "red"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "9Gd-Mot_M_82mm_b.png",
+    "fire": "9Gd-Mot_M_82mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-gd-tank-bde-s-9-gd-mot",
+   "index": 184,
+   "name": "S-9 Gd Mot",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Gd Tank Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Gd Tank Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e65233",
+    "name": "red"
+   },
+   "type_key": "su_smg",
+   "category": "infantry",
+   "images": {
+    "move": "9Gd-Mot_S_inf_b.png",
+    "fire": "9Gd-Mot_S_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-1-49-tk-t-34-4",
+   "index": 185,
+   "name": "1-49 Tk T-34 (4)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c1dde7",
+    "name": "light-blue"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "49Tk_1_T-34_4_b.png",
+    "fire": "49Tk_1_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-1-49-tk-t-34-3",
+   "index": 186,
+   "name": "1-49 Tk T-34 (3)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c1dde7",
+    "name": "light-blue"
+   },
+   "type_key": "su_t34_3",
+   "category": "vehicle",
+   "images": {
+    "move": "49Tk_1_T-34_3_b.png",
+    "fire": "49Tk_1_T-34_3_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-2-49-tk-t-34-4",
+   "index": 187,
+   "name": "2-49 Tk T-34 (4)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c1dde7",
+    "name": "light-blue"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "49Tk_2_T-34_4_b.png",
+    "fire": "49Tk_2_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-2-49-tk-t-34-3",
+   "index": 188,
+   "name": "2-49 Tk T-34 (3)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c1dde7",
+    "name": "light-blue"
+   },
+   "type_key": "su_t34_3",
+   "category": "vehicle",
+   "images": {
+    "move": "49Tk_2_T-34_3_b.png",
+    "fire": "49Tk_2_T-34_3_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-3-49-tk-t-34-4",
+   "index": 189,
+   "name": "3-49 Tk T-34 (4)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c4e9f9",
+    "name": "light-blue"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "49Tk_3_T-34_4_b.png",
+    "fire": "49Tk_3_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-3-49-tk-t-34-3",
+   "index": 190,
+   "name": "3-49 Tk T-34 (3)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c4e9f9",
+    "name": "light-blue"
+   },
+   "type_key": "su_t34_3",
+   "category": "vehicle",
+   "images": {
+    "move": "49Tk_3_T-34_3_b.png",
+    "fire": "49Tk_3_T-34_3_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-rec-49-tk-t-60",
+   "index": 191,
+   "name": "Rec-49 Tk T-60",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c4e9f9",
+    "name": "light-blue"
+   },
+   "type_key": "su_t60_3",
+   "category": "vehicle",
+   "images": {
+    "move": "49Tk_Rec_T-60_3_b.png",
+    "fire": "49Tk_Rec_T-60_3_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-1-49-mot",
+   "index": 192,
+   "name": "1-49 Mot",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#00a5e5",
+    "name": "dark-blue"
+   },
+   "type_key": "su_inf_d3_f4",
+   "category": "infantry",
+   "images": {
+    "move": "49-Mot_1_inf_b.png",
+    "fire": "49-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-at-49-mot-76-2mm",
+   "index": 193,
+   "name": "AT-49 Mot 76.2mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#00a5e5",
+    "name": "dark-blue"
+   },
+   "type_key": "su_762AT_tow12",
+   "category": "weapon",
+   "images": {
+    "move": "49-Mot_AT_76mm_b.png",
+    "fire": "49-Mot_AT_76mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-mtr-49-mot-82mm",
+   "index": 194,
+   "name": "Mtr-49 Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#02a4d9",
+    "name": "dark-blue"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "49-Mot_Mtr_82mm_b.png",
+    "fire": "49-Mot_Mtr_82mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-49-tk-bde-smg-49-mot",
+   "index": 195,
+   "name": "SMG-49 Mot",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "49 Tk Bde",
+    "path": [
+     "3 Mech Corps",
+     "49 Tk Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#069bb9",
+    "name": "steel-blue"
+   },
+   "type_key": "su_smg",
+   "category": "infantry",
+   "images": {
+    "move": "49-Mot_SMG_inf_b.png",
+    "fire": "49-Mot_SMG_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-1-14-tk-t-34-5",
+   "index": 196,
+   "name": "1-14 Tk T-34 (5)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#fffddc",
+    "name": "cream"
+   },
+   "type_key": "su_t34_5",
+   "category": "vehicle",
+   "images": {
+    "move": "14Tk_1_T-34_5_b.png",
+    "fire": "14Tk_1_T-34_5_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-1-14-tk-t-34-4",
+   "index": 197,
+   "name": "1-14 Tk T-34 (4)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#fffddc",
+    "name": "cream"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "14Tk_1_T-34_4_b.png",
+    "fire": "14Tk_1_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-2-14-tk-t-34-5",
+   "index": 198,
+   "name": "2-14 Tk T-34 (5)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c9c4b7",
+    "name": "gray"
+   },
+   "type_key": "su_t34_5",
+   "category": "vehicle",
+   "images": {
+    "move": "14Tk_2_T-34_5_b.png",
+    "fire": "14Tk_2_T-34_5_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-2-14-tk-t-34-4",
+   "index": 199,
+   "name": "2-14 Tk T-34 (4)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c9c4b7",
+    "name": "gray"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "14Tk_2_T-34_4_b.png",
+    "fire": "14Tk_2_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-3-14-tk-t-70-5",
+   "index": 200,
+   "name": "3-14 Tk T-70 (5)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#fff782",
+    "name": "yellow"
+   },
+   "type_key": "su_t70_5",
+   "category": "vehicle",
+   "images": {
+    "move": "14Tk_3_T-70_5_b.png",
+    "fire": "14Tk_3_T-70_5_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-3-14-tk-t-70-4",
+   "index": 201,
+   "name": "3-14 Tk T-70 (4)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#fff782",
+    "name": "yellow"
+   },
+   "type_key": "su_t70_4",
+   "category": "vehicle",
+   "images": {
+    "move": "14Tk_3_T-70_4_b.png",
+    "fire": "14Tk_3_T-70_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-1-445-mot-inf",
+   "index": 202,
+   "name": "1-445 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#ffe562",
+    "name": "yellow"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "445-Mot_1_inf_b.png",
+    "fire": "445-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-2-445-mot-inf",
+   "index": 203,
+   "name": "2-445 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#eed662",
+    "name": "yellow"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "445-Mot_2_inf_b.png",
+    "fire": "445-Mot_2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-3-445-mot-inf",
+   "index": 204,
+   "name": "3-445 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#eed661",
+    "name": "yellow"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "445-Mot_3_inf_b.png",
+    "fire": "445-Mot_3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-m-445-mot-82mm",
+   "index": 205,
+   "name": "M-445 Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#eed561",
+    "name": "yellow"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "445-Mot_M_82mm_b.png",
+    "fire": "445-Mot_M_82mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-mg-445-mot-mg",
+   "index": 206,
+   "name": "MG-445 Mot mg",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c8b559",
+    "name": "amber"
+   },
+   "type_key": "su_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "445-Mot_MG_mg_b.png",
+    "fire": "445-Mot_MG_mg_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-1-446-mot-inf",
+   "index": 207,
+   "name": "1-446 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#edb74c",
+    "name": "amber"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "446-Mot_1_inf_b.png",
+    "fire": "446-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-2-446-mot-inf",
+   "index": 208,
+   "name": "2-446 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#edb84c",
+    "name": "amber"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "446-Mot_2_inf_b.png",
+    "fire": "446-Mot_2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-3-446-mot-inf",
+   "index": 209,
+   "name": "3-446 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#edb74c",
+    "name": "amber"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "446-Mot_3_inf_b.png",
+    "fire": "446-Mot_3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-m-446-mot-82mm",
+   "index": 210,
+   "name": "M-446 Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#f7bf4c",
+    "name": "amber"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "446-Mot_M_82mm_b.png",
+    "fire": "446-Mot_MG_82mm_f.png"
+   },
+   "quirks": [
+    "fire image filename 446-Mot_MG_82mm_f.png (typo in file name only)"
+   ]
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-mg-446-mot-mg",
+   "index": 211,
+   "name": "MG-446 Mot mg",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c69e48",
+    "name": "orange"
+   },
+   "type_key": "su_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "446-Mot_MG_mg_b.png",
+    "fire": "446-Mot_MG_mg_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-1-447-mot-inf",
+   "index": 212,
+   "name": "1-447 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#da9d07",
+    "name": "gold"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "447-Mot_1_inf_b.png",
+    "fire": "447-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-2-447-mot-inf",
+   "index": 213,
+   "name": "2-447 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#da9d07",
+    "name": "gold"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "447-Mot_2_inf_b.png",
+    "fire": "447-Mot_2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-3-447-mot-inf",
+   "index": 214,
+   "name": "3-447 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#d89f08",
+    "name": "gold"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "447-Mot_3_inf_b.png",
+    "fire": "447-Mot_3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-m-447-mot-82mm",
+   "index": 215,
+   "name": "M-447 Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#d89f08",
+    "name": "gold"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "447-Mot_M_82mm_b.png",
+    "fire": "447-Mot_M_82mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-mg-447-mot-mg",
+   "index": 216,
+   "name": "MG-447 Mot mg",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#b9930a",
+    "name": "gold"
+   },
+   "type_key": "su_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "447-Mot_MG_mg_b.png",
+    "fire": "447-Mot_MG_mg_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-1-mech-bde-461-art-bn-good",
+   "index": 217,
+   "name": "461 Art Bn Good",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "1 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "1 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#66849c",
+    "name": "steel-blue"
+   },
+   "type_key": "su_bty_76",
+   "category": "offmap_artillery_battalion_marker",
+   "images": {
+    "bad_or_radius_side": "461_76mm_BnBad_b.png",
+    "good_or_rocket_side": "461_76_BnGood_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-1-16-tk-t-34",
+   "index": 218,
+   "name": "1-16 Tk T-34",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c5c6d8",
+    "name": "gray"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "16Tk_1_T-34_4_b.png",
+    "fire": "16Tk_1_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-2-16-tk-t-34",
+   "index": 219,
+   "name": "2-16 Tk T-34",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#9fa3cc",
+    "name": "dark-blue"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "16Tk_2_T-34_4_b.png",
+    "fire": "16Tk_2_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-3-16-tk-t-70-5",
+   "index": 220,
+   "name": "3-16 Tk T-70 (5)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8287b8",
+    "name": "blue"
+   },
+   "type_key": "su_t70_5",
+   "category": "vehicle",
+   "images": {
+    "move": "16Tk_3_T-70_5_b.png",
+    "fire": "16Tk_3_T-70_5_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-3-16-tk-t-70-4",
+   "index": 221,
+   "name": "3-16 Tk T-70 (4)",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8287b8",
+    "name": "blue"
+   },
+   "type_key": "su_t70_4",
+   "category": "vehicle",
+   "images": {
+    "move": "16Tk_3_T-70_4_b.png",
+    "fire": "16Tk_3_T-70_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-1-451-mot-inf",
+   "index": 222,
+   "name": "1-451 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#6871a7",
+    "name": "blue"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "451-Mot_1_inf_b.png",
+    "fire": "451-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-2-451-mot-inf",
+   "index": 223,
+   "name": "2-451 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#6871a7",
+    "name": "blue"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "451-Mot_2_inf_b.png",
+    "fire": "451-Mot_2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-3-451-mot-inf",
+   "index": 224,
+   "name": "3-451 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#6972a7",
+    "name": "blue"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "451-Mot_3_inf_b.png",
+    "fire": "451-Mot_3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-m-451-mot-82mm",
+   "index": 225,
+   "name": "M-451 Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#6972a7",
+    "name": "blue"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "451-Mot_M_82mm_b.png",
+    "fire": "451-Mot_M_82mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-mg-451-mot-mg",
+   "index": 226,
+   "name": "MG-451 Mot mg",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#6c72a7",
+    "name": "blue"
+   },
+   "type_key": "su_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "451-Mot_MG_mg_b.png",
+    "fire": "451-Mot_MG_mg_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-1-452-mot-inf",
+   "index": 227,
+   "name": "1-452 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8b679b",
+    "name": "purple"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "452-Mot_1_inf_b.png",
+    "fire": "452-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-2-452-mot-inf",
+   "index": 228,
+   "name": "2-452 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8a6b91",
+    "name": "purple"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "452-Mot_2_inf_b.png",
+    "fire": "452-Mot_2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-3-452-mot-inf",
+   "index": 229,
+   "name": "3-452 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8a6b91",
+    "name": "purple"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "452-Mot_3_inf_b.png",
+    "fire": "452-Mot_3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-m-452-mot-82mm",
+   "index": 230,
+   "name": "M-452 Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8c6b90",
+    "name": "purple"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "452-Mot_M_82mm_b.png",
+    "fire": "452-Mot_M_82mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-mg-452-mot-mg",
+   "index": 231,
+   "name": "MG-452 Mot mg",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#9b7b91",
+    "name": "purple"
+   },
+   "type_key": "su_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "452-Mot_MG_mg_b.png",
+    "fire": "452-Mot_MG_mg_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-1-453-mot-inf",
+   "index": 232,
+   "name": "1-453 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8e557e",
+    "name": "purple"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "453-Mot_1_inf_b.png",
+    "fire": "453-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-2-453-mot-inf",
+   "index": 233,
+   "name": "2-453 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8f557e",
+    "name": "purple"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "453-Mot_2_inf_b.png",
+    "fire": "453-Mot_2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-3-453-mot-inf",
+   "index": 234,
+   "name": "3-453 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#8e557e",
+    "name": "purple"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "453-Mot_3_inf_b.png",
+    "fire": "453-Mot_3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-m-453-mot-82mm",
+   "index": 235,
+   "name": "M-453 Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#986071",
+    "name": "plum"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "453-Mot_M_82mm_b.png",
+    "fire": "453-Mot_M_82mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-mg-453-mot-mg",
+   "index": 236,
+   "name": "MG-453 Mot mg",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#a06f71",
+    "name": "plum"
+   },
+   "type_key": "su_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "453-Mot_MG_mg_b.png",
+    "fire": "453-Mot_MG_mg_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-3-mech-bde-463-art-bn-good",
+   "index": 237,
+   "name": "463 Art Bn Good",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "3 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "3 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#66849c",
+    "name": "steel-blue"
+   },
+   "type_key": "su_bty_76",
+   "category": "offmap_artillery_battalion_marker",
+   "images": {
+    "bad_or_radius_side": "463_76mm_BnBad_b.png",
+    "good_or_rocket_side": "463_76_BnGood_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-1-17-tk-t-34",
+   "index": 238,
+   "name": "1-17 Tk T-34",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c2b0a1",
+    "name": "tan"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "17Tk_1_T-34_4_b.png",
+    "fire": "17Tk_1_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-2-17-tk-t-34",
+   "index": 239,
+   "name": "2-17 Tk T-34",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c0aa92",
+    "name": "tan"
+   },
+   "type_key": "su_t34_4",
+   "category": "vehicle",
+   "images": {
+    "move": "17Tk_2_T-34_4_b.png",
+    "fire": "17Tk_2_T-34_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-3-17-tk-t-70",
+   "index": 240,
+   "name": "3-17 Tk T-70",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bea587",
+    "name": "tan"
+   },
+   "type_key": "su_t70_4",
+   "category": "vehicle",
+   "images": {
+    "move": "17Tk_3_T-70_4_b.png",
+    "fire": "17Tk_3_T-70_4_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-1-454-mot-inf",
+   "index": 241,
+   "name": "1-454 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bfa580",
+    "name": "tan"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "454-Mot_1_inf_b.png",
+    "fire": "454-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-2-454-mot-inf",
+   "index": 242,
+   "name": "2-454 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bfa580",
+    "name": "tan"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "454-Mot_2_inf_b.png",
+    "fire": "454-Mot_2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-3-454-mot-inf",
+   "index": 243,
+   "name": "3-454 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#bfa580",
+    "name": "tan"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "454-Mot_3_inf_b.png",
+    "fire": "454-Mot_3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-m-454-mot-82mm",
+   "index": 244,
+   "name": "M-454 Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#ecba9e",
+    "name": "pink"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "454-Mot_M_82mm_b.png",
+    "fire": "454-Mot_M_82mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-mg-454-mot-mg",
+   "index": 245,
+   "name": "MG-454 Mot mg",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#be9b82",
+    "name": "tan"
+   },
+   "type_key": "su_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "454-Mot_MG_mg_b.png",
+    "fire": "454-Mot_MG_mg_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-1-455-mot-inf",
+   "index": 246,
+   "name": "1-455 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e9ab86",
+    "name": "pink"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "455-Mot_1_inf_b.png",
+    "fire": "455-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-2-455-mot-inf",
+   "index": 247,
+   "name": "2-455 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e3a983",
+    "name": "tan"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "455-Mot_2_inf_b.png",
+    "fire": "455-Mot_2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-3-455-mot-inf",
+   "index": 248,
+   "name": "3-455 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e3a983",
+    "name": "tan"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "455-Mot_3_inf_b.png",
+    "fire": "455-Mot_3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-m-455-mot-82mm",
+   "index": 249,
+   "name": "M-455 Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#ecba9e",
+    "name": "pink"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "454-Mot_M_82mm_b.png",
+    "fire": "455-Mot_M_82mm_f.png"
+   },
+   "quirks": [
+    "move image is 454-Mot_M_82mm_b.png (prints ID 454 on band) though piece is M-455"
+   ]
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-mg-455-mot-mg",
+   "index": 250,
+   "name": "MG-455 Mot mg",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#be9b82",
+    "name": "tan"
+   },
+   "type_key": "su_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "454-Mot_MG_mg_b.png",
+    "fire": "455-Mot_MG_mg_f.png"
+   },
+   "quirks": [
+    "move image is 454-Mot_MG_mg_b.png (prints ID 454 on band) though piece is MG-455"
+   ]
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-1-456-mot-inf",
+   "index": 251,
+   "name": "1-456 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#dc8c59",
+    "name": "orange"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "456-Mot_1_inf_b.png",
+    "fire": "456-Mot_1_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-2-456-mot-inf",
+   "index": 252,
+   "name": "2-456 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e68c5a",
+    "name": "orange"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "456-Mot_2_inf_b.png",
+    "fire": "456-Mot_2_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-3-456-mot-inf",
+   "index": 253,
+   "name": "3-456 Mot inf",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e68c5a",
+    "name": "orange"
+   },
+   "type_key": "su_inf_d3_f3",
+   "category": "infantry",
+   "images": {
+    "move": "456-Mot_3_inf_b.png",
+    "fire": "456-Mot_3_inf_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-m-456-mot-82mm",
+   "index": 254,
+   "name": "M-456 Mot 82mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#e48c5a",
+    "name": "orange"
+   },
+   "type_key": "su_82mm",
+   "category": "weapon",
+   "images": {
+    "move": "456-Mot_M_82mm_b.png",
+    "fire": "456-Mot_M_82mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-mg-456-mot-mg",
+   "index": 255,
+   "name": "MG-456 Mot mg",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#d38a56",
+    "name": "orange"
+   },
+   "type_key": "su_mg_d3",
+   "category": "weapon",
+   "images": {
+    "move": "456-Mot_MG_mg_b.png",
+    "fire": "456-Mot_MG_mg_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-10-mech-bde-464-art-bn-good",
+   "index": 256,
+   "name": "464 Art Bn Good",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "10 Mech Bde",
+    "path": [
+     "3 Mech Corps",
+     "10 Mech Bde"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#66849c",
+    "name": "steel-blue"
+   },
+   "type_key": "su_bty_76",
+   "category": "offmap_artillery_battalion_marker",
+   "images": {
+    "bad_or_radius_side": "464_76mm_BnBad_b.png",
+    "good_or_rocket_side": "464_76_BnGood_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-35-at-reg-1-1-35-at-45mm",
+   "index": 257,
+   "name": "1-1-35 AT 45mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "35 AT Reg",
+    "path": [
+     "3 Mech Corps",
+     "35 AT Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#cdba99",
+    "name": "tan"
+   },
+   "type_key": "su_45AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "35AT_1-1_45mm_b.png",
+    "fire": "35-AT_1-1_45mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-35-at-reg-2-1-35-at-45mm",
+   "index": 258,
+   "name": "2-1-35 AT 45mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "35 AT Reg",
+    "path": [
+     "3 Mech Corps",
+     "35 AT Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#cdba99",
+    "name": "tan"
+   },
+   "type_key": "su_45AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "35AT_2-1_45mm_b.png",
+    "fire": "35-AT_2-1_45mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-35-at-reg-3-1-35-at-45mm",
+   "index": 259,
+   "name": "3-1-35 AT 45mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "35 AT Reg",
+    "path": [
+     "3 Mech Corps",
+     "35 AT Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c7b090",
+    "name": "tan"
+   },
+   "type_key": "su_45AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "35AT_3-1_45mm_b.png",
+    "fire": "35-AT_3-1_45mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-35-at-reg-1-2-35-at-45mm",
+   "index": 260,
+   "name": "1-2-35 AT 45mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "35 AT Reg",
+    "path": [
+     "3 Mech Corps",
+     "35 AT Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c7b090",
+    "name": "tan"
+   },
+   "type_key": "su_45AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "35AT_1-2_45mm_b.png",
+    "fire": "35-AT_1-2_45mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-35-at-reg-2-2-35-at-45mm",
+   "index": 261,
+   "name": "2-2-35 AT 45mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "35 AT Reg",
+    "path": [
+     "3 Mech Corps",
+     "35 AT Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c7b090",
+    "name": "tan"
+   },
+   "type_key": "su_45AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "35AT_2-2_45mm_b.png",
+    "fire": "35-AT_2-2_45mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-35-at-reg-3-2-35-at-45mm",
+   "index": 262,
+   "name": "3-2-35 AT 45mm",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "35 AT Reg",
+    "path": [
+     "3 Mech Corps",
+     "35 AT Reg"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#c6b08f",
+    "name": "tan"
+   },
+   "type_key": "su_45AT_integ",
+   "category": "weapon",
+   "images": {
+    "move": "35AT_3-2_45mm_b.png",
+    "fire": "35-AT_3-2_45mm_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-405-gd-mortar-bn-1-405-gd-mot-rocket",
+   "index": 263,
+   "name": "1-405 Gd Mot Rocket",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "405 Gd Mortar Bn",
+    "path": [
+     "3 Mech Corps",
+     "405 Gd Mortar Bn"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#66849c",
+    "name": "steel-blue"
+   },
+   "type_key": "su_bm13",
+   "category": "offmap_rocket_marker",
+   "images": {
+    "bad_or_radius_side": "405Gd-Mot_1_BM13_radi_b.png",
+    "good_or_rocket_side": "1-405Gd-Mot_BM-13_f.png"
+   }
+  },
+  {
+   "id": "soviet-3-mech-corps-405-gd-mortar-bn-2-405-gd-mot-rocket",
+   "index": 264,
+   "name": "2-405 Gd Mot Rocket",
+   "side": "soviet",
+   "formation": {
+    "top": "3 Mech Corps",
+    "unit": "405 Gd Mortar Bn",
+    "path": [
+     "3 Mech Corps",
+     "405 Gd Mortar Bn"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#66849c",
+    "name": "steel-blue"
+   },
+   "type_key": "su_bm13",
+   "category": "offmap_rocket_marker",
+   "images": {
+    "bad_or_radius_side": "405Gd-Mot_2_BM13_radi_b.png",
+    "good_or_rocket_side": "2-405Gd-Mot_BM-13_f.png"
+   }
+  },
+  {
+   "id": "soviet-air-air-il-2",
+   "index": 265,
+   "name": "IL.2",
+   "side": "soviet",
+   "formation": {
+    "top": "Air",
+    "unit": "Air",
+    "path": [
+     "Air",
+     "Air"
+    ]
+   },
+   "battalion_numeral": null,
+   "id_band": {
+    "rgb": "#aa8c60",
+    "name": "brown"
+   },
+   "type_key": "su_il2",
+   "category": "aircraft",
+   "images": {
+    "point_kill_side": "misc_IL-2_b.png",
+    "area_fire_side": "misc_IL-2_f.png"
+   }
+  }
+ ]
+}

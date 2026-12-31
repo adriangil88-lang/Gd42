@@ -1,0 +1,26 @@
+// ORÁCULO de Orders of Arrival contra la imagen «GD42 OOA - Update.jpg» del módulo DriverG (OoA ya con las erratas, leída a mano de la imagen).
+// Transcripción independiente [fecha, hora, texto, área]; se compara con gd42_data.json (germanOrderOfArrival / sovietOrderOfArrival) + errata 19 (1340: sin 4xAA).
+const D = require('../../web/assets/gd42_data.json');
+const G = [
+['29 Nov','Start','Ammo: 105mm (70 HE, 10 Smk, 2 Illum); 150mm (20 HE)',''],['29 Nov','1300','Pio.632/Bau.22 (10xInf, 2xAT)','SE'],['29 Nov','1500','1 Co, Pio.110 (1xInf)','N'],
+['30 Nov','0300','Ammo: 105mm (100 HE, 20 Smk, 2 Illum); 150mm (40 HE)',''],['30 Nov','1200','1D6 x Ju-87, 1D6 x Ju-88','Air'],['30 Nov','1340','4 Co, 5 Co. Fla.GD (8xSdkfz.6/2)','SE'],['30 Nov','1500','II-GD Arty (3xBty)','NE'],['30 Nov','1600','49.Fla (2x88mm)','NE'],['30 Nov','2200','S.A.253 (6xAT)','SE'],['30 Nov','2300','MP.GD (3xAlarm)','SE'],
+['1 Dec','0100','49.Fla (2x88mm)','NE'],['1 Dec','0200','I Bn, Gr.R.252 (9xInf, 5xMG, 2xMtr)','SE'],['1 Dec','0300','Ammo: 105mm (250 HE, 40 Smk, 20 Illum); 150mm (100 HE, 20 Smk)',''],['1 Dec','0500','7-II-253 Art','SE'],['1 Dec','1200','1D6 x Ju-87','Air'],['1 Dec','1320','14 Co, Gr.R.252 (2x50mm)','SE'],['1 Dec','1420','AOK.9 (5xAT)','NE'],['1 Dec','1600','Supply.XXIII (1xInf)','NE'],['1 Dec','1700','14 Co, Gr.R.252 (2x75mm)','SE'],['1 Dec','1700','3-II-253 Art','SE'],['1 Dec','1700','Ski.253 (1xInf)','NE'],['1 Dec','1800','2 Co, StuG.GD (4xStuG III)','SE'],['1 Dec','1800','HQ.XXIII (1xAlarm)','NE'],['1 Dec','1900','HQ.GD (1xAlarm)','NE'],['1 Dec','1900','Supply.GD (3xAlarm)','NE'],['1 Dec','1900','PzJag.GD (1xAlarm)','NE'],['1 Dec','2000','II Bn, Gr.R.473 (7 Co and 1xMG of 8 Co)','NE'],['1 Dec','2000','13 Co, Gr.R.473 (2xIG)','NE'],['1 Dec','2000','14 Co, Gr.R.473 (2xAT)','NE'],['1 Dec','2200','13 Co, Gr.R.252 (2xIG)','SE'],['1 Dec','2200','14 Co, Gr.R.252 (2x37mm AT)','SE'],
+['2 Dec','0200','HQ.253 (3xAlarm)','NE'],['2 Dec','0300','Ammo: 105mm (170 HE, 30 Smk, 10 Illum); 150mm (80 HE, 20 Smk)',''],['2 Dec','0400','II Bn, Gr.R.473 (5, 6, rest of 8 Co: 6xInf, 4xMG, 2xMtr)','NE'],['2 Dec','1100','II/Fla.4 (10xAA)','NE'],['2 Dec','1600','Pz.GD (4xPzIV)','NE'],['2 Dec','1800','3 Co, StuG.GD (5xStuG III)','SE'],['2 Dec','2100','III Bn, Gr.R.184 (9xInf, 5xMG, 3xMtr)','SE'],['2 Dec','2300','Gr.R.278 (9xInf, 6xMG, 3xMtr, 4xAT)','NE'],
+['3 Dec','0300','Ski.GD (1xInf)','NE'],['3 Dec','0300','Ammo: 105mm (40 HE, 5 Smk, 2 Illum); 150mm (20 HE)',''],['3 Dec','1200','1D6 x Ju-87, 1D6 x Ju-88','Air'],['3 Dec','1300','2-I-74 Pz Art (1xBtty)','SE'],['3 Dec','1300','Krad.2 (2xInf, 2xMG, 1xMtr, 4xAT)','SE'],
+['4 Dec','0300','Ammo: 105mm (40 HE, 5 Smk, 2 Illum); 150mm (20 HE)',''],['4 Dec','0800','1D6 x Ju-87, 1D6 x Ju-88','Air'],['4 Dec','1100','1D6 x Ju-87, 1D6 x Ju-88','Air'],['4 Dec','1400','1D6 x Ju-87, 1D6 x Ju-88','Air']];
+const S = [
+['29 Nov','Start','Ammo: 76mm (30 HE, 10 Smk, 2 Illum); 122mm (6 HE); Rocket (6 HE)',''],['29 Nov','0700','3 MB (2 Co, 16 TR + 452 Mot)','NW'],['29 Nov','0700','3 MB (3 Co, 16 TR + 453 Mot)','SW*'],['29 Nov','1500','1 MB (1 Co, 14 TR + 445 Mot)','NW'],['29 Nov','1500','1 Bn 35 AT','NW'],['29 Nov','1500','2 Bn 35 AT','SW*'],['29 Nov','1600','185th Rifle','NW'],
+['30 Nov','0300','Ammo: 76mm (40 HE, 10 Smk, 2 Illum); 122mm (10 HE); Rocket (8 HE)',''],['30 Nov','1200','1D6 x IL-2','Air'],['30 Nov','1900','10 MB (1 Co, 17 TR + 454 Mot)','SW*'],['30 Nov','1900','39 Tk Regt','NW'],
+['1 Dec','0100','1 MB (2 Co, 14 TR + 446 Mot)','NW'],['1 Dec','0300','Ammo: 76mm (40 HE, 10 Smk, 2 Illum); 122mm (10 HE); Rocket (8 HE)',''],['1 Dec','1000','1 MB (3 Co, 14 TR + 447 Mot)','NW'],['1 Dec','1200','10 MB (2 Co, 17 TR + 455 Mot)','SW*'],['1 Dec','1200','1D6 x IL-2','Air'],
+['2 Dec','0300','Ammo: 76mm (40 HE, 10 Smk, 2 Illum); 122mm (10 HE); Rocket (8 HE)',''],['2 Dec','0600','10 MB (3 Co, 17 TR + 456 Mot)','SW*'],['2 Dec','1200','114 Rifle','NW'],
+['3 Dec','0300','Ammo: 76mm (40 HE, 10 Smk, 2 Illum); 122mm (10 HE); Rocket (8 HE)',''],['3 Dec','1200','1D6 x IL-2','Air'],
+['4 Dec','0300','Ammo: 76mm (40 HE, 10 Smk, 2 Illum); 122mm (10 HE); Rocket (8 HE)',''],['4 Dec','0800','1D6 x IL-2','Air'],['4 Dec','1200','1D6 x IL-2','Air']];
+const N = s => String(s || '').toLowerCase().replace(/[^a-z0-9*]/g, '');
+let n = 0, bad = 0; const viol = (r, m) => { bad++; console.log('VIOL', r, m); };
+for (const [name, img, dat] of [['alemán', G, D.germanOrderOfArrival], ['soviético', S, D.sovietOrderOfArrival]]) {
+  // la imagen es la fuente: el motor pone los datos con la errata 19 aplicada aparte; se compara con el dato ya sin «4xAA» en 1340 (el dato conserva el texto del libro)
+  const d = dat.map(e => [e.date, e.time, name === 'alemán' && e.time === '1340' ? e.unit.replace('4xAA, ', '') : e.unit, e.area || '']);
+  n++; if (d.length !== img.length) viol('OoA-' + name + '-nº', `imagen ${img.length} entradas, datos ${d.length}`);
+  const A = img.map(r => N(r.join('|'))).sort(), B = d.map(r => N(r.join('|'))).sort(); // el orden dentro de una misma hora no es material
+  A.forEach((x, i) => { n++; if (x !== B[i]) viol('OoA-' + name, `imagen ${x} / datos ${B[i]}`); }); }
+console.log(`ooa_image_oracle: ${n} comprobaciones, ${bad} violaciones`); process.exit(bad ? 1 : 0);

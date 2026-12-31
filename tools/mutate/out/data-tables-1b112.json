@@ -1,0 +1,594 @@
+[
+ {
+  "file": "tables.json",
+  "path": "area_target_stacking.rows.5.mod",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Inf.0",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Inf.2",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Inf.4",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Inf.6",
+  "from": -3,
+  "to": -2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Low.0",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Low.2",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Low.4",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Low.6",
+  "from": -2,
+  "to": -1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.High.0",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.High.2",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.High.4",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.High.6",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Mortar.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Mortar.2",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Mortar.4",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Mortar.6",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Billiard Table.Move.0",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Billiard Table.Fire.0",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Billiard Table.Dug In.0",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Open.Move.0",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Open.Fire.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Open.Dug In.0",
+  "from": -2,
+  "to": -1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Partly Protective.Move.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Partly Protective.Fire.0",
+  "from": -2,
+  "to": -1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Partly Protective.Dug In.0",
+  "from": -4,
+  "to": -3,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Protective.Move.0",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Protective.Fire.0",
+  "from": -3,
+  "to": -2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "target_terrain_posture.rows.Protective.Dug In.0",
+  "from": -5,
+  "to": -4,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "point_fire_range.rows.Close",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "point_fire_range.rows.Long",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "other_modifiers.target.0.fn",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "other_modifiers.target.1.fn",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "other_modifiers.target.2.fn",
+  "from": 2,
+  "to": 3,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "other_modifiers.target.3.fn",
+  "from": 3,
+  "to": 4,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "other_modifiers.target.4.fn",
+  "from": 4,
+  "to": 5,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "other_modifiers.firer.1.mod",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "other_modifiers.both.0.fn",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "other_modifiers.both.1.fn",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "point_fire_differential.rows.1.modifier",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "point_fire_differential.rows.3.modifier",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "point_fire_differential.rows.5.modifier",
+  "from": -4,
+  "to": -3,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "point_fire_differential.rows.7.modifier",
+  "from": -12,
+  "to": -11,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale_modifiers.list.1.mod",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale_modifiers.list.3.mod",
+  "from": -2,
+  "to": -1,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale_modifiers.list.5.mod",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "morale_modifiers.list.7.mod",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battery Barrage.Good Shoot.0",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battery Barrage.Good Shoot.2",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battery Barrage.Good Shoot.4",
+  "from": 30,
+  "to": 31,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battery Barrage.Bad Shoot.0",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battery Barrage.Bad Shoot.2",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battery Barrage.Bad Shoot.4",
+  "from": 14,
+  "to": 15,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battalion Barrage.Good Shoot.0",
+  "from": 11,
+  "to": 12,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battalion Barrage.Good Shoot.2",
+  "from": 20,
+  "to": 21,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battalion Barrage.Good Shoot.4",
+  "from": 43,
+  "to": 44,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battalion Barrage.Bad Shoot.0",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battalion Barrage.Bad Shoot.2",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "artillery_barrage_fire_values.Battalion Barrage.Bad Shoot.4",
+  "from": 19,
+  "to": 20,
+  "killed": true,
+  "by": "arty_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "turn_track.visibility.Night",
+  "from": 2,
+  "to": 3,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "turn_track.visibility.Dawn/Dusk",
+  "from": 10,
+  "to": 11,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "turn_track.evening_GR_markers.17:00.G",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "turn_track.evening_GR_markers.18:00.G",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "turn_track.evening_GR_markers.19:00.G",
+  "from": 2,
+  "to": 3,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "turn_track.evening_GR_markers.20:00.G",
+  "from": 2,
+  "to": 3,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "turn_track.evening_GR_markers.21:00.G",
+  "from": 4,
+  "to": 5,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "turn_track.evening_GR_markers.22:00.G",
+  "from": 6,
+  "to": 7,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "soviet_artillery.preplot_sheet.blocks",
+  "from": 9,
+  "to": 10,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "soviet_artillery.ammunition.rows.4.1, 4.2.1",
+  "from": 5,
+  "to": 6,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "soviet_artillery.ammunition.rows.4.1, 4.2.3",
+  "from": 3,
+  "to": 4,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "soviet_artillery.ammunition.rows.4.3, 4.4, 4.7.0",
+  "from": 30,
+  "to": 31,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "soviet_artillery.ammunition.rows.4.3, 4.4, 4.7.2",
+  "from": 2,
+  "to": 3,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "soviet_artillery.ammunition.rows.4.3, 4.4, 4.7.4",
+  "from": 6,
+  "to": 7,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "soviet_artillery.ammunition.rows.4.5.1",
+  "from": 5,
+  "to": 6,
+  "killed": false,
+  "by": null
+ }
+]

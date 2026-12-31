@@ -1,0 +1,121 @@
+{
+ "fuente": "OMH_Rules 2.1 Example of Landing Process (Easy Red, 0740, 20 pill boxes → modificador +1 en LCA/LCT; Dukw con carga clase I)",
+ "pill_boxes": 20,
+ "pb_mod": 1,
+ "survival": [
+  {
+   "boat": "A",
+   "raw": 3,
+   "mod": 1,
+   "total": 4,
+   "survives": true
+  },
+  {
+   "boat": "B",
+   "raw": 6,
+   "mod": 1,
+   "total": 7,
+   "survives": true
+  },
+  {
+   "boat": "C",
+   "raw": 3,
+   "mod": 1,
+   "total": 4,
+   "survives": true
+  },
+  {
+   "boat": "D",
+   "raw": 12,
+   "mod": 1,
+   "total": 13,
+   "survives": false
+  },
+  {
+   "boat": "E",
+   "raw": 5,
+   "mod": 1,
+   "total": 6,
+   "survives": true
+  },
+  {
+   "boat": "F",
+   "raw": 6,
+   "mod": 1,
+   "total": 7,
+   "survives": true
+  },
+  {
+   "boat": "G",
+   "raw": 9,
+   "mod": 0,
+   "total": 9,
+   "survives": false
+  },
+  {
+   "boat": "H",
+   "raw": 8,
+   "mod": 1,
+   "total": 9,
+   "survives": true
+  },
+  {
+   "boat": "I",
+   "raw": 9,
+   "mod": 1,
+   "total": 10,
+   "survives": true
+  },
+  {
+   "boat": "J",
+   "raw": 9,
+   "mod": 0,
+   "total": 9,
+   "survives": false
+  },
+  {
+   "boat": "K",
+   "raw": 4,
+   "mod": 0,
+   "total": 4,
+   "survives": true
+  },
+  {
+   "boat": "L",
+   "raw": 9,
+   "mod": 0,
+   "total": 9,
+   "survives": false
+  }
+ ],
+ "kinds": {
+  "A": "LCA",
+  "B": "LCA",
+  "C": "LCA",
+  "D": "LCA",
+  "E": "LCT",
+  "F": "LCT",
+  "G": "Dukw I",
+  "H": "LCA",
+  "I": "LCA",
+  "J": "Dukw I",
+  "K": "Dukw I",
+  "L": "Dukw I"
+ },
+ "sector_rolls": {
+  "A-B": 2,
+  "C": 6,
+  "E": 6,
+  "F": 2,
+  "H-I": 2,
+  "K": 6
+ },
+ "hex_rolls": {
+  "A": 4,
+  "B": 3,
+  "F": 4,
+  "H": 5,
+  "I": 2
+ },
+ "tide_line_used": "0700 para el aterrizaje de las 0740"
+}

@@ -1,0 +1,62 @@
+{
+ "games": [
+  {
+   "id": "gd42",
+   "short": "GD'42",
+   "name": "Großdeutschland '42 (TCS)",
+   "ready": true,
+   "rules": "TCS 4.02"
+  },
+  {
+   "id": "cc",
+   "short": "Canadian Crucible",
+   "name": "Canadian Crucible (TCS)",
+   "ready": false,
+   "rules": "TCS 4.01",
+   "title": "Canadian Crucible",
+   "subtitle": "Tactical Combat Series · Normandía, 8-10 junio 1944",
+   "sides": {
+    "german": [
+     "Alemanes",
+     "Alemán",
+     "Alem"
+    ],
+    "soviet": [
+     "Canadienses",
+     "Canadiense",
+     "Can"
+    ]
+   },
+   "noSnow": true
+  },
+  {
+   "id": "br",
+   "short": "Bloody Ridge",
+   "name": "Bloody Ridge (TCS #14)",
+   "ready": true,
+   "rules": "TCS 3.1 + cambios 4.0",
+   "title": "Bloody Ridge",
+   "subtitle": "Tactical Combat Series · Guadalcanal, 12-14 septiembre 1942",
+   "sides": {
+    "german": [
+     "Japoneses",
+     "Japonés",
+     "Jap"
+    ],
+    "soviet": [
+     "Marines",
+     "Marine",
+     "USMC"
+    ]
+   },
+   "noSnow": true
+  },
+  {
+   "id": "omaha",
+   "short": "Omaha",
+   "name": "Omaha (TCS)",
+   "ready": false,
+   "rules": "TCS 1.0"
+  }
+ ]
+}

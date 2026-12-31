@@ -1,0 +1,44 @@
+[
+ {
+  "line": 2508,
+  "title": "1. Armor Fight",
+  "start": "0800",
+  "end": "1000 (7 turns)",
+  "raw": "\n1. Armor Fight\nMap Area: C35.35 to C35.20 to C49.20\nto C49.35, inclusive.\nStart: 0800\nEnd: 1000 (7 turns)\nArtillery: None\nSet Up:\nUS: A/ 745 w/i 3 C35.26\nGerman: 1/1/ 352 PJ, 2/T 130/ Pz Lehr\neast of C37.xx, inclusive.\nReinforcements: None\nRules Illustrated: 8.9, 14.0 (if desired)\nVictory:\nUS: Exit 9 or more tanks via C49.26\nGerman: Avoid the above and lose no\nmore than 5 vehicles.\n\n2. Infantry Fight\nMap Area: C1.35 to C1.20 to C20.20 to\nC20.35, inclusive.\nStart: 0800\nEnd: 1100 (10 turns)\nArtillery: None\nSet Up:\nUS: 3/26 w/i 5 C16.34 or C20.20\nGerman: 5/2/916 w/i 3 C6.25\n\nReinforcements: None\nRules Illustrated: 9.0, 13.0 (if desired)\nVictory:\nUS: Occupy all red village hexes of\nFormigny.\nDraw: Neither side fills its conditions\nGerman: Occupy all red village hexes of\nFormigny.\nShift: Shift victory one level in favor of\nthe Germans if 3 or more US units\neliminated.\n\n3. Armor Overrun Assault\nMap Area: Same as #2\nStart: 0800\nEnd: 0900 (4 turns)"
+ },
+ {
+  "line": 2525,
+  "title": "2. Infantry Fight",
+  "start": "0800",
+  "end": "1100 (10 turns)",
+  "raw": "\n2. Infantry Fight\nMap Area: C1.35 to C1.20 to C20.20 to\nC20.35, inclusive.\nStart: 0800\nEnd: 1100 (10 turns)\nArtillery: None\nSet Up:\nUS: 3/26 w/i 5 C16.34 or C20.20\nGerman: 5/2/916 w/i 3 C6.25\n\nReinforcements: None\nRules Illustrated: 9.0, 13.0 (if desired)\nVictory:\nUS: Occupy all red village hexes of\nFormigny.\nDraw: Neither side fills its conditions\nGerman: Occupy all red village hexes of\nFormigny.\nShift: Shift victory one level in favor of\nthe Germans if 3 or more US units\neliminated.\n\n3. Armor Overrun Assault\nMap Area: Same as #2\nStart: 0800\nEnd: 0900 (4 turns)\nArtillery: None\nSet Up:\nUS: I &R/16 (one platoon) C15.30\n\nmake the German company morale exceed\n10.\nGerman: Avoid the above.\n\n5. Minefield Assault\nMap Area: A47.25 to A47.15 to A41.15\nto A47.25, inclusive.\nStart: 0700\nEnd: 1100 (13 turns)\nArtillery: None (as an option, give each\nside one battery (6x105mm) with 10—\nHE, 3—Smoke and no called fire delays.)\nSet Up:"
+ },
+ {
+  "line": 2546,
+  "title": "3. Armor Overrun Assault",
+  "start": "0800",
+  "end": "0900 (4 turns)",
+  "raw": "eliminated.\n\n3. Armor Overrun Assault\nMap Area: Same as #2\nStart: 0800\nEnd: 0900 (4 turns)\nArtillery: None\nSet Up:\nUS: I &R/16 (one platoon) C15.30\n\nmake the German company morale exceed\n10.\nGerman: Avoid the above.\n\n5. Minefield Assault\nMap Area: A47.25 to A47.15 to A41.15\nto A47.25, inclusive.\nStart: 0700\nEnd: 1100 (13 turns)\nArtillery: None (as an option, give each\nside one battery (6x105mm) with 10—\nHE, 3—Smoke and no called fire delays.)\nSet Up:\nUS: E/2/16, F/2/16, 1xM(81) from H/2/\n16: all north of the Shingle.\nGerman: 2 xPB(75), 2x PB Sqd, 3x\nRocket Pit, 1x M(120) from 4/1/726: PB’s\nin designated PB hexes, all others south of\nthe xx.19 hex line, inclusive.\n\nGerman: 2/T 130/ Pz Lehr w/i 4 of C6.25\n\nNote: All hexes of the obstacle line have\nbeen probed and have been found to be\nreal minefields.\n\nReinforcements: None\nRules Illustrated: 8.9, 8.10, 9.0, 14.0\n\nReinforcements: None\nRules Illustrated: 9.0, 13.0, 15.0\n\nVictory:\nUS: Avoid the German conditions and kill"
+ },
+ {
+  "line": 2559,
+  "title": "5. Minefield Assault",
+  "start": "0700",
+  "end": "1100 (13 turns)",
+  "raw": "\n5. Minefield Assault\nMap Area: A47.25 to A47.15 to A41.15\nto A47.25, inclusive.\nStart: 0700\nEnd: 1100 (13 turns)\nArtillery: None (as an option, give each\nside one battery (6x105mm) with 10—\nHE, 3—Smoke and no called fire delays.)\nSet Up:\nUS: E/2/16, F/2/16, 1xM(81) from H/2/\n16: all north of the Shingle.\nGerman: 2 xPB(75), 2x PB Sqd, 3x\nRocket Pit, 1x M(120) from 4/1/726: PB’s\nin designated PB hexes, all others south of\nthe xx.19 hex line, inclusive.\n\nGerman: 2/T 130/ Pz Lehr w/i 4 of C6.25\n\nNote: All hexes of the obstacle line have\nbeen probed and have been found to be\nreal minefields.\n\nReinforcements: None\nRules Illustrated: 8.9, 8.10, 9.0, 14.0\n\nReinforcements: None\nRules Illustrated: 9.0, 13.0, 15.0\n\nVictory:\nUS: Avoid the German conditions and kill\nat least one tank.\nDraw: Neither side fills its conditions.\nGerman: Destroy the US unit.\n\nVictory:\nUS: Create at least 2 minefield breaches.\nDraw: Neither side fulfills its conditions.\nGerman: Avoid the US conditions and\ndestroy at least 10 US steps.\n\n4. Forward Observer\n\n6. Jabos ! !"
+ },
+ {
+  "line": 2602,
+  "title": "6. Jabos ! !",
+  "start": "0800",
+  "end": "0900 (4 turns)",
+  "raw": "6. Jabos ! !\n\nMap Area: D31.35 to D31.25 to D51.25\nto D31.35, inclusive.\nStart: 0800\nEnd: 0900 (4 turns)\nArtillery:\nUS: 1/62 Arm FA Bn (8 x155mm)\nAmmo: 15—HE No called fire delay.\nGerman: None\n\nMap Area: All of Map C.\nStart: 0800\nEnd: 1000 (7 turns)\nArtillery: None\n\nSet Up:\nUS: An unseen spotter (not physically on\nthe map) is in hex D40.30\n\nGerman: 1/130/ Pz Lehr: in any clear or\nvillage hex on Map C.\n\nGerman: 1/1/915 w/i 1 D35.27\nReinforcements: None\nRules Illustrated: 9.0, 10.0, 11.0\nVictory:\nUS: Destroy 6 or more German steps or\n\nSet Up:\nUS: None. The US Player gets 3x A-20’s\nper turn armed as desired. See 2.10\n\nReinforcements: None\nRules Illustrated: 17.0 (also take note of\nair rules in 2.10.\nVictory:\nUS: Destroy 7 or more tanks\nGerman: Avoid the above.\n\nPage 15\n\n\fTactical Combat Series: Omaha\n"
+ },
+ {
+  "line": 2610,
+  "title": null,
+  "start": "0800",
+  "end": "1000 (7 turns)",
+  "raw": "Ammo: 15—HE No called fire delay.\nGerman: None\n\nMap Area: All of Map C.\nStart: 0800\nEnd: 1000 (7 turns)\nArtillery: None\n\nSet Up:\nUS: An unseen spotter (not physically on\nthe map) is in hex D40.30\n\nGerman: 1/130/ Pz Lehr: in any clear or\nvillage hex on Map C.\n\nGerman: 1/1/915 w/i 1 D35.27\nReinforcements: None\nRules Illustrated: 9.0, 10.0, 11.0\nVictory:\nUS: Destroy 6 or more German steps or\n\nSet Up:\nUS: None. The US Player gets 3x A-20’s\nper turn armed as desired. See 2.10\n\nReinforcements: None\nRules Illustrated: 17.0 (also take note of\nair rules in 2.10.\nVictory:\nUS: Destroy 7 or more tanks\nGerman: Avoid the above.\n\nPage 15\n\n\fTactical Combat Series: Omaha\n\n1. The Sixth of June\nBalance: +1\nOne of the most dramatic aspects of the\nNormandy invasion was the drama played\nout on the beaches themselves. The forces\ncoming ashore at Omaha met the fiercest\ninitial resistance of all five landings and\nsuffered from the most disorganized landing"
+ }
+]

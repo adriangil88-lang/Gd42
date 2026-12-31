@@ -1,0 +1,24 @@
+// Omaha: Shingle (guijarros) como lados de hex + sitios de brecha, recalculado desde la imagen.
+const cp = require('child_process'); const fs = require('fs');
+const SH = require('../../data_games/omaha/shingle.json'), T = require('../../data_games/omaha/terrain.json'), OB = require('../../data_games/omaha/beach_obstacles.json'), TC = require('../../data_games/omaha/tide_columns.json');
+let n = 0, bad = 0; const chk = (w, c) => { n++; if (!c) { bad++; console.log('VIOLACIÓN', w); } };
+const before = fs.readFileSync(__dirname + '/../../data_games/omaha/shingle_scores.json', 'utf8');
+cp.execSync('python3 -I ' + __dirname + '/../../tools/tcs_games/omh_shingle.py', { stdio: 'pipe' });
+const after = fs.readFileSync(__dirname + '/../../data_games/omaha/shingle_scores.json', 'utf8');
+chk('recálculo desde la imagen idéntico al guardado (determinista)', before === after);
+const S = JSON.parse(after).scores; const vals = Object.values(S);
+chk('separación perfecta: ningún lado con densidad entre 0.06 y 0.13 (negativos ≤0.059, positivos ≥0.137)', !vals.some(v => v > 0.06 && v < 0.13));
+const sel = Object.entries(S).filter(([e, v]) => v >= SH.umbral).map(([e]) => e).sort();
+chk('194 lados con guijarros = lista guardada', sel.length === 194 && JSON.stringify(sel) === JSON.stringify(SH.lados));
+const old = Object.entries(T.edges).filter(([k, v]) => v.shingle).map(([k]) => k.split('|').sort().join('|'));
+chk('los 66 lados de terrain.json (detección anterior) ⊂ los 194', old.length === 66 && old.every(e => SH.lados.includes(e)));
+chk('8 segmentos continuos y 7 huecos', SH.segmentos.length === 8 && SH.huecos_brecha.length === 7);
+chk('suma de lados de los segmentos = 194', SH.segmentos.reduce((s, x) => s + x.lados.length, 0) === 194);
+chk('los 4 corchetes grises «][» caen exactamente en 4 de los 7 huecos', SH.huecos_brecha.filter(g => g.corchete_gris).length === 4);
+chk('M2 exige ≥6 brechas abiertas y el mapa tiene 7 sitios (≥6 posibles)', SH.huecos_brecha.length >= 6);
+chk('el Shingle cruza toda la playa: de x≈108 (A01) a x≈8229 (B51)', SH.segmentos[0].x_min <= 110 && SH.segmentos[7].x_max >= 8200);
+const col = h => h.slice(0, 3), row = h => +h.split('.')[1];
+const byc = {}; for (const h of OB.hexes_obstaculo) byc[col(h)] = row(h);
+chk('el Shingle está entre la marea alta (línea 7) y la línea de obstáculos: cada lado tiene un hex con fila entre la de obstáculo y la de la línea 7 + 1', SH.lados.every(e => { const [p, q] = e.split('|'); const c = col(p); if (!(c in TC)) return true; const lo = byc[c] - 1, hi = row(TC[c].hex_por_linea[6]) + 1; return [p, q].some(h => col(h) === c && row(h) >= lo && row(h) <= hi) || [p, q].some(h => { const cc = col(h); return !(cc in TC) || (row(h) >= byc[cc] - 2 && row(h) <= row(TC[cc].hex_por_linea[6]) + 2); }); }));
+console.log('LEDGER SG: tres huecos (x≈4331, 5022, 6280) no tienen corchete gris; si son brechas potenciales o interrupciones del dibujo no se sabe (el libro habla de lados «marcados en el mapa»); los «Breach Security Hexes» (círculos amarillos) siguen sin hallar; el nombre histórico de cada brecha (D-1, D-3, E-1, E-3, F-1…) sin leer; densidad 0.10 es umbral empírico pero hay separación perfecta.');
+console.log('omaha_shingle_oracle:', n, 'comprobaciones,', bad, 'violaciones'); process.exit(bad ? 1 : 0);

@@ -1,0 +1,2597 @@
+{
+"TCS 1.0": {
+"text": "General Game Concepts General Game Concepts",
+"cited": 19,
+"parent_cited": 19
+},
+"TCS 2.0": {
+"text": "Sequence of Play Sequence of Play The sequence of play for one game turn follows below: it can also be found in the accompanying tables. To determine Initiative for the Aircraft & Artillery Phase and the Action Phase, each player rolls one die. The player with the higher roll has the Initiative and chooses to be first or second for the phase in question. Re-roll any ties. Sequence of Play Command Phase Both players do the following: 1) Review Implemented Op Sheets for completion [6.11]. 2) Accrue Weighted Turns [6.9d]. 3) Make any implementation checks [6.9f]. 4) Make any Reserve or Alternate ",
+"cited": 10,
+"parent_cited": 10
+},
+"TCS 3.0": {
+"text": "Units Units The game’s playing pieces—the counters—represent combat units, vehicles, and informational markers. The word “unit” denotes any counter that represents troops or vehicles—as distinct from informational markers. Each unit belongs to one of the following categories: Infantry, Weapons, Vehicle, or Carrier.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 4.0": {
+"text": "Modes Modes Units in the game can be in one of two Modes: Fire Mode or Move Mode. Mode determines a unit’s capabilities. The side of a counter facing up shows that unit’s Mode.",
+"cited": 7,
+"parent_cited": 7
+},
+"TCS 5.0": {
+"text": "Stacking Stacking Stacking is the placing of more than one unit in a single hex. Enforce stacking limits at the end of each Action Phase, at the end of each Vehicle Impulse, and during the execution of Assault and Overrun combats (where both sides count stacking independently of the other). The owning player destroys the excess steps in any overstacked hexes.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 6.0": {
+"text": "Command Command The command rules impose realistic limits on the players’ ability to rapidly change missions. Create Op Sheets to define your objectives. The units on an Op Sheet must execute the mission on that sheet until they accomplish the mission, they are reassigned, or the player cancels the Op Sheet.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 7.0": {
+"text": "Visibility and Spotting Visibility and Spotting Visibility is the maximum range to which a Line of Sight (LOS) can be traced. Visibility is given as a number for each turn on the Turn Record Track; the Visibility number for a turn is the maximum range in hexes that a unit can trace a LOS during that turn; any LOS longer than the Visibility number of the current turn is automatically blocked. If no Visibility number is given, Visibility for that turn is unlimited.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 8.0": {
+"text": "Line of Sight Line of Sight Line of Sight (LOS) determines the ability of units to see each other.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 9.0": {
+"text": "Fire Combat Fire Combat Fire combat occurs in two forms: Area and Point. A-firers can only conduct Area Fires. P-firers may conduct either Point Fires or Area Fires. All fire combat is resolved using the Fire Table, but each type of fire uses a somewhat different procedure. Fire combats can occur during the Action Phases as Suppressive Fire Actions (SFAs), Point Fire Actions (PFAs), Overwatch Fires, Assault, and Overrun combats.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 10.0": {
+"text": "Losses Losses Losses for all units are taken in steps. Different unit types have different numbers of steps available. Mark step losses by placing a Step Loss marker under the unit.",
+"cited": 17,
+"parent_cited": 17
+},
+"TCS 11.0": {
+"text": "Area Fires Area Fires Resolve fires against Area targets using the Area Fire modifiers given for the Fire Table. Handle the attack as one strike against the hex, with all A-targets and vulnerable B-targets being attacked together. Procedure: Identify the target hex and the firers. Total the applied Fire strength and find the column heading containing that amount. Add any applicable Area Fire column shifts together and apply the net result (positive shifts to the right, negative shifts to the left), then roll two dice (11…66) on the Fire Table and apply the result. Make a Morale Check if any re",
+"cited": 5,
+"parent_cited": 5
+},
+"TCS 12.0": {
+"text": "Point Fires Point Fires Point Fires represent the fire of precision weapons against relatively large individual targets such as Vehicles or AT Guns where a kill results from a direct hit. Resolve Point Fires on the Fire Table using the Point Fire modifiers. Procedure: a) Select eligible firing unit(s). b) Select targets. The firing player determines which Point targets or B-targets he is engaging in the target hex subject to Page 16",
+"cited": 3,
+"parent_cited": 3
+},
+"TCS 13.0": {
+"text": "Suppressive Fire Actions Suppressive Fire Actions The Suppressive Fire Action (SFA) allows units from one or more hexes to attack a target hex with a single Area Fire. Conducting an SFA is the only way for units in multiple hexes to engage in a common Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc. Area Fire attack in one fire combat. To conduct an SFA, fulfill the various requirements below and announce the firers and the target hex. Mark any units firing an SFA with Fired markers. Design Note: SFAs repre",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 14.0": {
+"text": "Point Fire Actions Point Fire Actions Point firers do not spend an entire turn trying to keep a hex suppressed. Rather, they try to kill their target (which they can see perfectly well) as quickly as possible.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 15.0": {
+"text": "Overwatch Overwatch Overwatch (OW) is the TCS version of what is commonly called “Opportunity Fire” in other games. Overwatch Fire is a provoked action taken by units with an unblocked LOS to an Overwatch Trigger. An Overwatch Trigger is an event that draws enemy fire—such as movement into a hex or firing. A unit can fire any number of Overwatch Fires in a phase as long as it meets the conditions for firing. Overwatch Fires are voluntary and need not be planned in any way. Important: Only one stack can respond to an Overwatch Trigger. Once a Trigger is spotted, conduct the Overwatch Fire exact",
+"cited": 4,
+"parent_cited": 4
+},
+"TCS 16.0": {
+"text": "AT Rolls AT Rolls AT Rolls represent assaults by small infantry groups against P-targets and Btargets. Naturally, this combat method depends on the cover and concealment afforded by terrain. Units can only use AT Roll attacks to destroy Point targets and B-targets at a range of one hex or less. Important: Each step of the firing unit(s) can make one AT Roll against one Vehicle, Carrier, or B-target step. No target step, however, may be attacked more than once in any given AT Roll attack. Therefore, the maximum number of AT Rolls permitted in any AT Roll attack will always be the lesser of (a) ",
+"cited": 8,
+"parent_cited": 8
+},
+"TCS 17.0": {
+"text": "Morale Morale Morale effects represent the troops’ covert or overt actions to refuse to continue dangerous operations.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 18.0": {
+"text": "Artillery Artillery Artillery Missions are fired during the Aircraft & Artillery Phase. During the appropriate sub phase, players place all their Artillery Missions and then roll for each Mission on the Artillery Adjustment Table. After all Artillery Missions have been adjusted, the players execute all attacks, resolving each hex completely before moving to the next hex. Each hex is attacked by one combined Area Fire strength and each Barrage marker attacks each Point target on the Artillery Point Fire Table. Artillery Missions never need to be plotted in advance, unless required by a specific",
+"cited": 4,
+"parent_cited": 4
+},
+"TCS 19.0": {
+"text": "Smoke Smoke Smoke blocks LOS and gives a modifier on some tables.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 20.0": {
+"text": "Movement Movement Players can move all, some, or none of their units during the friendly Action Phase. If a moving unit triggers Overwatch Fire [15.0], the players immediately follow the Overwatch Cycle [15.1a] for that Trigger; the unit can continue moving only after the cycle ends.",
+"cited": 8,
+"parent_cited": 8
+},
+"TCS 22.0": {
+"text": "Assault Combat Assault Combat Assault combats can occur at any time during a player’s Action Phase. Resolve each of these combats in its entirety before moving on. These combats affect only the units within the target hex. Every Assault combat must end with one side or the other alone in the target hex. Assault combats do not require any additional MPs other than the normal cost of entering the target hex. Only one stack may conduct an Assault at a time. Procedure: 1) The attacker announces the intended Assault and the target hex. The assaulting stack must be in Move Mode and adjacent to the t",
+"cited": 45,
+"parent_cited": 45
+},
+"TCS 23.0": {
+"text": "Overrun Combat Overrun Combat Overrun combat is a special vehicular version of Assault combat. Effectively, the vehicles drive through the hex with guns blazing and exit the hex immediately. These combats end after one round—instead of the multiple rounds involved in an Assault combat. Conduct Overrun combats as Assault combat [22.0] with the restrictions and changes listed below. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc.",
+"cited": 23,
+"parent_cited": 23
+},
+"TCS 24.0": {
+"text": "Special Units Special Units",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 25.0": {
+"text": "Aircraft Aircraft When aircraft are available, they are given as Sorties. A Sortie is the attack of one aircraft against one target unit or hex. In earlier TCS games using “runs” treat each run for an aircraft as a separate Sortie.",
+"cited": 4,
+"parent_cited": 4
+},
+"TCS 26.0": {
+"text": "Night Night The difficulty of military operations at night is impossible to describe adequately. Dawn, Dusk, and Twilight are the turns just before Night begins and just after Night ends. Dawn, Dusk, and Twilight turns do not qualify as either Night or Daytime; during these turns the following rules modifications are in effect: 1) Maximum Visibility is limited as shown on the Turn Record Track 2) Night rules and modifiers do not apply 3) Sorties cannot be used 4) Illum cannot be used",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 27.0": {
+"text": "Scenario Set Up Developer's Notes Tactics 101 Line of Sight Grid Introduction The Tactical Combat Series (TCS) contains realistic, playable games of specific tactical actions during and after World War II. The system’s emphasis is on command and combined arms effects. Version 4.02 introduces a number of minor changes from Version 4.0 in order to clean up a few little details to smooth out the 4.0 experience. Nothing of substance has been modified. The TCS Version 4.02 rules presented here are backwards compatible and can be used with all previous TCS games. Check the Multi-Man Publishing web s",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 1.1": {
+"text": "The Map The map included in this game depicts the area in which the battle was fought.",
+"cited": 5,
+"parent_cited": 5
+},
+"TCS 1.1a": {
+"text": "Hex Numbering System. Every hex on the game map is identified by a hex number (e.g. 29.17). The digits before the decimal point (29.xx) indicate the vertical hex column, reading along the map from left to right. The digits after the decimal point (xx.17) identify the exact hex in the column, reading from bottom to top. To reduce map clutter, hex numbers are printed only on every fifth row of hexes (xx.05, xx.10, xx.15). To find hex 29.17, for example, follow the xx.15 row until you find the 29.xx column, then count up two hexes to 29.17. If the game uses more than one map, any reference to a h",
+"cited": 0,
+"parent_cited": 5
+},
+"TCS 1.1b": {
+"text": "Map Edge Hexes. Only hexes with at least one-half showing are playable.",
+"cited": 0,
+"parent_cited": 5
+},
+"TCS 1.1c": {
+"text": "Off-Map Movement and Fires. Unless specifically allowed in a given game, units cannot conduct any sort of off–map Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. movement. Destroy units forced off the map. Artillery Barrage or Smoke markers which scatter off the game map have no effect.",
+"cited": 0,
+"parent_cited": 5
+},
+"TCS 1.2": {
+"text": "The Rules Every TCS game contains separate series and game rulebooks. The series rulebook contains the rules generally applicable to all the games in the series. The game rulebook gives the details needed for a specific game, including any special rules, scenarios, and set up information.",
+"cited": 19,
+"parent_cited": 19
+},
+"TCS 1.2a": {
+"text": "Organization. Section and case numbers outline the rules. Each major grouping of the rules is a section; a paragraph within a rules section is a case. The number 4.2 would, for example, refer to section 4, case 2. A specific case can contain a number of related statements. Statements within a case are numbered as in 4.2a, 4.2b, etc.",
+"cited": 2,
+"parent_cited": 19
+},
+"TCS 1.2b": {
+"text": "Repetition. Once stated, a rule is repeated only if needed for clarification.",
+"cited": 0,
+"parent_cited": 19
+},
+"TCS 1.3": {
+"text": "Scale Each turn is 20 minutes (one hour at night) and each hex 125 yards with a 20 meter contour interval unless otherwise given in the game rulebook. Some games have a 10 meter contour interval; others use a 125m/ hex scale. The personnel units are generally platoons. Weapons units (AT Guns, Infantry Guns) usually represent one gun. Mortar and MG units generally represent 2–3 weapons in a section. Artillery counters can represent either one gun or a battery of 2–6 guns, and vehicle units (tanks and other armored vehicles) can represent either single vehicles or sections/platoons of 2–6 vehicl",
+"cited": 9,
+"parent_cited": 9
+},
+"TCS 1.4": {
+"text": "Standard Rounding Rule Round .00 to .49 down; round .50 to .99 up. When rounding must occur, do so only after making all modifications (before final application). In no case should you round a number before another manipulation.",
+"cited": 33,
+"parent_cited": 33
+},
+"TCS 1.5": {
+"text": "Fog of War To increase realism, a player should not be aware of the enemy’s Op Sheets, Battalion Morale values, Task Organizations, artillery availability or ammunition, Rally Points, nor any future plans that might be converted into Op Sheets. Examining enemy stacks is allowed.",
+"cited": 36,
+"parent_cited": 36
+},
+"TCS 1.6": {
+"text": "Dice Rolls Most dice rolls in the TCS are sequential (in the 11..66 format). Roll two dice, one red and one white. Read the red die as the tens digit and the white die as the ones. For instance, a roll of “3” on the red die and “4” on the white one would be “34”.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 3.1a": {
+"text": "Infantry Units. The Infantry unit category includes not only Infantry platoons, but also engineers, military police, and other troop units. Infantry units are Area targets and Low-Trajectory Area Firers (A-firers). They add their steps to their Fire strength at range zero (in the same hex) and one-half their steps at range one. They have Morale and make Morale Checks. Only Infantry units can breach minefields or make AT Rolls. All infantry units are 5-step platoons unless otherwise indicated in the game rules.",
+"cited": 0,
+"parent_cited": 16
+},
+"TCS 3.1b": {
+"text": "Weapons Units. These units represent heavier weapons systems that require a crew of three or more. Mortar and MG units have two steps; AT Guns, AA Guns, and Infantry Guns generally have one step. On-map Artillery may have 1-6 steps. Weapons units have Morale and make Morale Checks. Weapons units cannot conduct minefield breaches or make AT Rolls.",
+"cited": 1,
+"parent_cited": 16
+},
+"TCS 3.1c": {
+"text": "Vehicle Units. A Vehicle unit or step represents an individual combat vehicle, such as a tank, assault gun, tank destroyer, armored car, or self-propelled artillery, not specifically designed to carry passengers. Vehicle units are generally Point targets armed with Point Fire weapons and are affected by Vehicle Morale. Vehicle units are capable of Overrun combat and can use Vehicle Impulses. They can carry other units using special rules.",
+"cited": 0,
+"parent_cited": 16
+},
+"TCS 3.1d": {
+"text": "Carrier Units. Carrier units represent trucks, half-tracks, and other vehicles whose purpose is the transportation of men and equipment. They function like Vehicles, except that they use the Carrier rules to transport other units and tow weapons. They cannot use Vehicle Impulses. Like Vehicle units, Carrier units are capable of Overrun combat. Carrier units have two steps, have no Morale rating on their counter and are not subject to Vehicle Morale or Battalion Morale, although Carrier units lost in combat do count towards Battalion Morale.",
+"cited": 3,
+"parent_cited": 16
+},
+"TCS 3.1e": {
+"text": "Coding. Counters are coded for firing class and type. See the TCS Unit Explanation table. For pre-4.0TCS games, a box around the range number indicates an A-firer; a circle around the range number indicates an A-firer capable of indirect fire Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc. (Mortar); a white range number blocked in red or black indicates a P-firer’s nominal range. You may, of course, also consult the rulebook that came with the game.",
+"cited": 8,
+"parent_cited": 16
+},
+"TCS 3.2": {
+"text": "Target and Firer Types There are two classifications for each unit’s firer and target characteristics.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 3.2a": {
+"text": "The two firer types are Area-firer (A-firer) and Point-firer (P-firer). The target types are Area targets, Point targets, and a combination of the two called Both-type targets (B-targets).",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 3.2b": {
+"text": "Area Fire weapons spray an area with directed, but not necessarily aimed, fire. A-firers can attack Area targets or Btargets but cannot attack Point targets. In addition, Infantry units cannot attack B-1 targets (i.e. B-targets with a strength of one representing lightly armored vehicles) with Area Fires. A-firers are divided into two categories: Low-Trajectory and HighTrajectory [11.2].",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 3.2c": {
+"text": "Point Fire weapons fire penetrating rounds at a specific target (such as a vehicle or large weapon) and require a direct hit to damage the target. P-firers can also conduct Area Fires using their printed Fire strength (AT Guns use 1/2 their Point Fire strength). P-firers can attack B-targets either with Area Fire or Point Fire as desired by the owning player (that is, they can spray it with MG and/or HE fire or fire armor piercing rounds). Note that in this case the firing player must select the fire resolution method (Area or Point) before resolving the fire.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 3.2d": {
+"text": "Area targets are formations of men spread throughout the hex. They are more difficult to spot than Vehicles and can suffer negative combat modifiers for being packed too densely.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 3.2e": {
+"text": "Point targets are armored vehicles whose defense strength corresponds to their armor rating (the higher the better).",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 3.2g": {
+"text": "For pre-4.0 TCS games, the abbreviations on the unit’s back are: “A” for Area, “P” for Point, and “B” for Both. A “–” in the firer type’s place indicates a unit without a weapon or with a special classification.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 3.3": {
+"text": "Multiple-Step Counters Some TCS games use single counters to represent multiple guns or vehicles. Indicate the loss of individual vehicles or guns with Step Loss markers.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 3.4": {
+"text": "Counters Fire Strength: White = Area-firer, yellow = Point-firer. Range: Black = Low-trajectory firer, white = High-trajectory firer. Defense Strength: White = Area target (morale value), yellow = Point target, black = B-target. Movement: White = Foot, black = Wheeled, yellow = Track. ID Band: color shows battalion, gray = not attached to particular battalion [17.1c].",
+"cited": 8,
+"parent_cited": 8
+},
+"TCS 4.1": {
+"text": "Mode Change A player can change unit Modes during his Action Phase. A unit may also be allowed or required to change Mode, at no Movement Point (MP) cost, when it conducts a Save Yourself Retreat (SYR), suffers a Suppressed or Paralyzed Morale result, or during Assault combat. Design Note: A P-1 target is a fairly light tank which cannot be penetrated by heavy MG fire. A P-6 target is a late WWII heavy tank such as the Tiger II.",
+"cited": 17,
+"parent_cited": 17
+},
+"TCS 3.2f": {
+"text": "B-targets can be attacked by both Area Fire and Point Fire. B-1 targets cannot be affected by Area Fire from Infantry units. Design Note: B-0 targets are unarmored vehicles (jeeps, trucks, etc.) or guns (Infantry Guns, On-Map Arty, AT). B-1 targets are lightly armored vehicles such as half-tracks and armored cars that can be penetrated by heavy MGs, mortars, and other support weapons, but are safe from small-arms fire. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Page 3 TCS Series Rules v4.02",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 4.1a": {
+"text": "Infantry and Weapons units (including units with Integrated Carriers [24.2]) using Foot Movement can change from Move Mode to Fire Mode at no Movement Point (MP) cost. They must spend onehalf of their Movement Allowance [round normally immediately, see 1.4] to change from Fire Mode to Move Mode. Tow-only units have an assumed MA of two MPs for this purpose. Units with Integrated Carriers using Vehicle Movement [24.2] must spend one-half of their MA to change Mode (both Fire and Move).",
+"cited": 3,
+"parent_cited": 17
+},
+"TCS 4.1b": {
+"text": "Vehicle and Carrier units must spend one-third of their MA [or one Movement Impulse for Vehicles, see 20.2] to change from Move Mode to Fire Mode. Changing from Fire Mode to Move Mode does not cost any MPs.",
+"cited": 0,
+"parent_cited": 17
+},
+"TCS 4.1c": {
+"text": "Suppressed, Paralyzed, and Firedmarked units can only change Mode to conduct a Save Yourself Retreat (SYR) [17.4].",
+"cited": 3,
+"parent_cited": 17
+},
+"TCS 4.2": {
+"text": "Mode Effects Units in Fire Mode can fire Suppressive Fire Actions (SFAs), Point Fire Actions (PFAs), or Overwatch (OW) and breach Minefields. Units in Move Mode can move, initiate Assault and Overrun combats, mount or dismount Carriers, and breach Minefields. In Assault and Overrun combat, Mode has no effect on a unit’s ability to fire. EXCEPTION: Weapons units in Move Mode may not fire in Assault or Overrun combat. A unit must be in Fire Mode to observe for Artillery Missions. A unit can observe for Mortar fires in either Move Mode or Fire Mode.",
+"cited": 7,
+"parent_cited": 7
+},
+"TCS 5.1": {
+"text": "Stacking Limits The stacking limit for each hex is 30 Infantry/Weapons steps plus six Vehicle/ Carrier steps. Units mounted inside a Carrier or being towed do not count towards the stacking limit.",
+"cited": 8,
+"parent_cited": 8
+},
+"TCS 5.2a": {
+"text": "Stacking and unstacking cost no Movement Points. Stacks are declared when Page 4 units start moving together.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 5.2b": {
+"text": "Friendly and enemy units can occupy a hex together only during Assault combat and Overrun combat. Units can never end a phase stacked with an enemy unit. Destroy units forced to enter an enemyoccupied hex for reasons other than Assault or Overrun combat.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 5.2c": {
+"text": "Both sides can examine the contents of any enemy stack at any time.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.1": {
+"text": "Playing Without Command You can easily play without the formal command system. Skip all the rules in section 6. Players can choose between realism and simplicity to suit their tastes. The game design works with or without the Command Rules, although the Command Rules are one of the main driving elements of TCS games.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.2": {
+"text": "Unit Actions Unaffected by Command `6.3a Unassigned units are never Dug In (unless allowed by game rules), cannot initiate Assault or Overrun combat, and cannot fire as part of SFAs or PFAs. They may fire Overwatch Fires normally. Unassigned On-Map Artillery may fire SFAs and Artillery Missions normally.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.3b": {
+"text": "Infantry and Weapons units suffer a +2 Morale modifier when Unassigned. Vehicle formations suffer no additional morale penalties when Unassigned.",
+"cited": 1,
+"parent_cited": 8
+},
+"TCS 6.3c": {
+"text": "Unassigned units that begin their Action Phase more than five hexes from their Rally Point may not voluntarily end any movement or Voluntary SYR closer to enemy units that they can spot at any point during their move or retreat, nor may they end movement further from their Rally Point. Unassigned units that begin their Action Phase within five hexes of their Rally Point can move/SYR closer to a spotted enemy unit and/or end movement further from their Rally Point as long as they remain within the five-hex envelope. [Exception: Units executing Preliminary Instructions [6.14a], units executing i",
+"cited": 3,
+"parent_cited": 8
+},
+"TCS 6.4": {
+"text": "Higher Commander's Intent Op Sheets show the functions of higher level formations, such as battalions, brigades, and regiments. Much of what unit counters do while part of a higher plan need not be controlled by Op Sheets. These actions include, but are not limited to, fire combats, exact unit movements, Assault and Overrun combats, Minefield operations, and artillery fires. Play proceeds along Op Sheet frameworks, but Op Sheets do not control precise unit actions, unlike games featuring plotted movement.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.3": {
+"text": "Unassigned Units Units not listed on an implemented Op Sheet’s Task Organization have no orders and are Unassigned. Only when a new Op Sheet which contains them implements do such units become Assigned. Units executing Preliminary Instructions [6.14a] are Unassigned and subject to 6.3a and 6.3b, but are exempt from some of the restrictions in 6.3c. Units executing implemented Move Op Sheets [6.6d] and units moving on implemented Defensive Op Sheets [6.6e] are Assigned but are treated as Unassigned units executing Preliminary Instructions. The higher commander’s intent is a battlefield vision t",
+"cited": 8,
+"parent_cited": 8
+},
+"TCS 6.5": {
+"text": "Op Sheets Each Op Sheet contains all the instructions for its Task Organization. An Op Sheet can be implemented or non-implemented. An implemented Op Sheet has passed its Command Prep [6.9] and its units must now follow its instructions. Non-implemented Op Sheets are still in their Command Prep and cannot control their units.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.5a": {
+"text": "The Graphic. The graphic is a reduced version of the game map on which players draw up their operations. Other than the use of alternates, reserves, and the addition of new units to the Task Organization, make no changes to the graphic after creating it. We recommend the use of standard US Army (NATO) symbols. A list of useful symbols is on page 4 of the TCS Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc. Op Sheet Time: 1020 OBJ TUNA Type: Attack s as B xis Size: 1 A (one infantry Bn plus parts of one Tank",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.5b": {
+"text": "Written Notes. The written notes give the information needed to cement together the graphic’s logic and order. Written notes should be as short as possible. They should explain the execution details for the graphic so that another person can fully understand the Op Sheet.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.5c": {
+"text": "Failure Instructions. Every Op Sheet must give instructions about what to do if it fails. The determination of failure is up to the owning player (or as a result of failing Vehicle Morale, see 17.8). These instructions must include Rally Points [6.12] to which the units must withdraw to await further orders. Failure Instructions can only entail a rapid movement to the Rally Point, avoiding enemy contact. Any part of a Task Organization that executes Failure Instructions becomes Unassigned. Failure Instructions become valid once the Op Sheet implements or units on the Op Sheet begin executing P",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.6": {
+"text": "Op Sheet Types Each Op Sheet can entail a number of actions such as movements and attacks. While a sheet can contain any number of sub-mission types, a given set of units on an Op Sheet can only have one particular mission. In other words, a single Op Sheet could never order a company to attack a hill and then defend it. That would take two separate Op Sheets. For example, a player has an implemented Attack Op Sheet and simultaneously draws up a Prepared Defense Op Sheet. The defense accrues time while the attack is underway, but the player does not roll to implement it until the objective is ",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 6.6a": {
+"text": "Prepared Defense. Defense of an area that allows the troops to dig in and may include the laying of minefields.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 6.6b": {
+"text": "Attack. Offensive operations towards an objective not currently held—even to occupy terrain not garrisoned by the enemy.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 6.6c": {
+"text": "Hasty Defense. Quick defense without enough time to dig in or lay mines.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 6.6d": {
+"text": "Move. When drawn up, Move Op Sheets may not specify movement through areas containing enemy units. Units on implemented Move Op Sheets are treated as Unassigned units executing Preliminary Instructions [see 6.3]. Page 5 TCS Series Rules v4.02 Op Sheet Time: 1020 OBJ Oak Axis ELM Type: Attack Size: 1 (one infantry Bn plus part of one Tank Bn less staff modifier) Smallville Task Organization: Maple 1-123 Infantry A-58 Tank Bn LD LD Written Notes: Advance along Axis Elm to seize OBJ Oak. Use alternate route to Maple to provide support with B-1-123 if needed. Failure Instructions: Return to LD and",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 6.6e": {
+"text": "Defensive Op Sheets when drawn may only specify locations that are either (1) currently held or ‘behind friendly lines’, or (2) within the designated objectives of an Attack Op Sheet. Players will need to use common sense here. Movement from assembly areas to these locations is allowed. Units moving on implemented Defensive Op Sheets are treated as Unassigned units executing Preliminary Instructions [see 6.3]. Design Note: The concept of attacking an objective while a defense order accrues time in your pocket might raise eyebrows. The point here is that only a limited amount of the time spent ",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 6.7a": {
+"text": "List all units that are to conduct an Op Sheet’s operation on that sheet’s Task Organization. Players can divide their units as they see fit. If a Task Organization contains the “304 PG Rgt”, then that Op Sheet contains all the 304th Panzergrenadier Regiment’s elements—including those off map. Never leave any doubt about which units are in a Task Organization.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 6.7b": {
+"text": "Off-Map Artillery is not assigned to Op Sheets unless specified in the gamespecific rules.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 6.7c": {
+"text": "Limitation on Op Sheet Assignments. Never list a unit on more than two Op Sheets—one implemented and one unimplemented or two unimplemented. A",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 6.9": {
+"text": "Command Prep List the units making up an Op Sheet in its Task Organization. The Task Organization must provide a complete unit listing for that Op Sheet. Units not so listed cannot operate as part of that Op Sheet. The player can assign his units, even those off map, to any Op Sheet he devises. Players can create Op Sheets both before the game and during any Command Phase. When drawn, Op Sheets are unimplemented [except for those drawn before the game, see 27.1f]. When the player successfully rolls on the Command Prep Table, the Op Sheet is implemented. A player can draw up any number of Op Sh",
+"cited": 6,
+"parent_cited": 6
+},
+"TCS 6.9a": {
+"text": "The game rules give each side a Command Prep Rating. This rating reflects Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc. Op Sheet Time: 1020 Type: Hasty Size: Defense 1 2 2-123 1-123 0 (one infantry Bn less staff modifier) Smallville 4 6 Task Organization: 3 5 1-123 Infantry 1-123 3-123 Written Notes: Defend in first Battle position... on order fall back to second BP. A Co: BP 1...BP 6 C Co: BP 3...BP 5 B Co: BP 2...BP 4 Failure Instructions: Withdraw off map as shown. Rally Point: 11.05 Delay in BP until",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 6.9b": {
+"text": "Op Sheet Size. Op Sheet Size modifies the player’s Command Prep Rating for use on the Command Prep Table. The size equals the number of Elements in the Task Organization. An Element is any number of units of any type from a single formation that is subject to either Battalion or Vehicle Morale. Units not part of a formation subject to Battalion or Vehicle Morale, such as regimental AT guns, Weapons companies, Weapons battalions, and scout platoons, do not count. Three companies, each from a different formation, would have a size of three, while three companies from the same battalion would hav",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 6.9c": {
+"text": "Staff Modifier. Any Op Sheet including at least one whole battalion (all parts not eliminated) subtracts one from the Op Sheet size. For example, a full infantry battalion would normally get a size of 1, but since it has a staff attached the size is zero.",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 6.9d": {
+"text": "Weighted Turns. Each turn, an un- implemented Op Sheet accrues weighted turns representing the value of the time spent preparing. Before checking any Op Sheets for implementation in each Command Phase, add a number of marks to each sheet’s tally. The number of marks made each turn depends on the condition of the units in each Op Sheet’s Task Organization. Use the worst condition applicable: •All units are Unassigned: 3 •Any unit Assigned or executing Preliminary Instructions or a Night turn [26.0]: 2 •Any unit fired or fired upon in any way during the previous turn: 1 Firing involves any Area ",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 6.9e": {
+"text": "Vehicle Op Sheets. An Attack, Hasty Defense or Move Op Sheet consisting only of Vehicles (not Carriers!) accrues weighted turns at triple the normal rate. For example, an Op Sheet with a battalion of tanks that is Unassigned and out of combat accrues nine weighted turns per turn. Design Note: Vehicle Op Sheets implement much more quickly because of the higher operational tempo of armor units. Communication via radio or other signals was much faster, and armor units were accustomed to operating at a much faster pace than infantry. Players will find Multi-Man Publishing, Inc. 403 Headquarters Dr",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 6.9f": {
+"text": "Command Prep Table. During each Command Phase, the player can attempt to implement any of his unimplemented Op Sheets. The player is never forced to try to implement an Op Sheet. Use the Command Prep Table to implement Op Sheets. Add the total weighted turns accrued so far and follow the row for the Op Sheet’s type across to the furthest right column that does not exceed that number. Add your Command Prep Rating to the Op Sheet’s Size [6.9b & 6.9c]. Find the row containing the modified Command Prep Rating and cross index it with the column found earlier to locate the table’s value. Roll two di",
+"cited": 2,
+"parent_cited": 6
+},
+"TCS 6.10": {
+"text": "Implementation Upon a successful roll on the Command Prep Table, the Op Sheet implements. The player must follow each implemented Op Sheet until he removes that sheet by whatever means: mission completion, failure, or unit reassignment.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 6.10a": {
+"text": "Units listed on a newly implemented Op Sheet are immediately removed from any previously implemented Op Sheet that they may already be on.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 6.10b": {
+"text": "Players are free to use their units as they see fit in following Op Sheet instructions, but they must follow those instructions. They are free to vary their operational tempo for any reason, provided they do not violate Op Sheet instructions.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 6.11": {
+"text": "Mission Completion At some point the player may find that an Op Sheet has served its purpose: Either it has succeeded or failed.",
+"cited": 4,
+"parent_cited": 4
+},
+"TCS 6.11a": {
+"text": "Mission Success. During the Command Phase, a player can declare an Op Sheet to have succeeded. Once a mission succeeds, indicate this on the Op Sheet in question. All units on the Op Sheet become Unassigned [6.3]. However, they still retain their Failure Instructions and Rally Point until they are listed on a new implemented Op Sheet or begin executing Preliminary Instructions. Scratch such units from the successful Op Sheet and discard that Op Sheet when the units that were previously listed on it are now executing Preliminary Instructions or are listed on another implemented Op Sheet. Page 8",
+"cited": 2,
+"parent_cited": 4
+},
+"TCS 6.11b": {
+"text": "Mission Failure. Every Op Sheet requires instructions about what to do if it fails. The decision to call off a mission rests solely with the player, with the exception of Vehicle Morale failure [17.8]. The player can declare Mission Failure in any friendly Action Phase. Units on a failed Op Sheet are now Unassigned and must execute their Failure Instructions and move towards their Rally Point [6.12].",
+"cited": 1,
+"parent_cited": 4
+},
+"TCS 6.11c": {
+"text": "Units executing Failure Instructions must move towards their Rally Point and avoid enemy contact [6.3]. It is possible they might not be able to move at all due to the presence of enemy units, but be pinned in the middle of enemy territory as Unassigned units—and that’s bad.",
+"cited": 1,
+"parent_cited": 4
+},
+"TCS 6.11d": {
+"text": "It is possible for only a portion of a Task Organization to fail. An example would be a battalion defense where one company gets hammered, while the others are OK. Cross out the failed units from the Op Sheet and allow them to follow the Failure Instructions independently.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 6.12": {
+"text": "Rally Points Rally Points are locations where Unassigned units gather to reorganize. There are no markers for Rally Points—their location and composition are noted on Op Sheets.",
+"cited": 4,
+"parent_cited": 4
+},
+"TCS 6.12a": {
+"text": "When drawing up Op Sheets, all units on the Op Sheet must be assigned a Rally Point as part of the Failure Instructions. This Rally Point becomes valid once Preliminary Instructions are initiated or the Op Sheet implements. There may be multiple Rally Points on one Op Sheet, but only one Rally Point per battalion.",
+"cited": 3,
+"parent_cited": 4
+},
+"TCS 6.12b": {
+"text": "Units on an Op Sheet that has succeeded [6.11a] retain their Rally Point until they have been assigned a new Rally Point through a newly implemented Op Sheet or they begin executing Preliminary Instructions on a new Op Sheet not yet implemented.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 6.12c": {
+"text": "Rally Points are designed to be safe locations away from enemy units. Rally Points should not be assigned so as to cause units to advance toward the enemy while unassigned. Remember that failure instructions should be very simple, so don’t try to get too cute with complicated Rally Point assignments.",
+"cited": 1,
+"parent_cited": 4
+},
+"TCS 6.13a": {
+"text": "If a new Op Sheet implements or begins executing Preliminary Instructions and this new Op Sheet lists units that are currently listed on another implemented Op Sheet, delete the reassigned units from the older Op Sheet. In addition, a player may voluntarily declare a unit or units on an implemented Op Sheet to have succeeded or failed. Such units become Unassigned and, if they failed, they must execute their Failure Instructions.",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 6.13b": {
+"text": "A player can scratch units off an unimplemented Op Sheet during any Command Phase. Do not adjust the Op Sheet’s Size modifier.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 6.13c": {
+"text": "To add units to an existing implemented Op Sheet, draw their part on the graphic and add the written notes. Add them to the Task Organization. Those units (only) must go through the implementation process using the staff modifier and mission type from the gaining sheet, if any, and the size of the adding force only. Roll against the column with the most difficult mission type if multiple missions exist on the same Op Sheet. These units cannot function with the Op Sheet they are being added to until they make their implementation roll or begin implementing Preliminary Instructions. Note: Only V",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 6.13d": {
+"text": "Adding units to an unimplemented Op Sheet causes a reduction in accumulated weighted turns in proportion to the size of the units being added. Add these new units to the Op Sheet, drawing in their part on the graphic and adding written notes. Calculate the new Op Sheet Size and multiply the currently accumulated weighted turns by the ratio of the old size divided by the new size without the staff modifier (rounding normally). For instance, an unimplemented Op Sheet has a size of one (two battalions minus the staff modifier) and 27 weighted turns accumulated. The owning player decides to add an",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 6.13e": {
+"text": "Reinforcements. Handle these according to 6.13c, 6.13d, or write up a new Op Sheet for them. It is also perfectly acceptable to write up Op Sheets for reinforcements ahead of their arrival. Op Sheets for reinforcements written before the game begins are automatically implemented. Reinforcements may not enter the map until they are on an implemented Op Sheet or executing Preliminary Instructions.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 6.14": {
+"text": "Special Instructions The following are different in some respects from the foregoing and supersede the earlier rules where conflict exists. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc. Op Sheet PLD Eagle Time: 1800 OBJ Hawk Type: Attack Size: Direction of Attack 1 (two infantry Bns less staff modifier) Buzzard Support Position Task Organization: Robin OBJ Blue Jay PLD Ostrich Smallville Support Pos Crow 1-123 Infantry RP Sparrow 2-130 Infantry RP Chicken 3x 75mm AT PD 2 PD 1 DA Turkey 2-130 with 1x75mm ",
+"cited": 19,
+"parent_cited": 19
+},
+"TCS 6.14a": {
+"text": "Preliminary Instructions. Players may use Preliminary Instructions to get units to an assembly area before their Op Sheet actually implements. When drawing up a new Op Sheet, the player can list any Preliminary Instructions he wants. Units executing Preliminary Instructions are Unassigned, but use the Failure Instructions of the new Op Sheet and may move away from their Rally Point. When a player rolls for implementation of the Op Sheet on the Command Prep Table, he declares whether A) he is attempting to implement the whole Op Sheet or B) only the Preliminary Instructions. Units on the Op She",
+"cited": 6,
+"parent_cited": 19
+},
+"TCS 6.14b": {
+"text": "Reserves. Reserves give Op Sheets some flexibility. Reserves are designated when drawing up the Op Sheet. Up to one half of all units on an Op Sheet may be designated as reserves when the Op Sheet is written. Consider an Op Sheet’s reserves to have Attack orders for implementation purposes. Uncommitted reserves are considered to be executing Preliminary Instructions. To commit a reserve, the player must first identify the units being committed as a group and draw their intended use on the Op Sheet’s graphic. This cannot be changed later. Any number of units desired can be used, even a single p",
+"cited": 5,
+"parent_cited": 19
+},
+"TCS 6.14c": {
+"text": "Alternates. A player can list alternate routes and/or objectives on an Op Sheet. The player can switch to these in the same way that he commits reserves. Draw alternates on the graphic when creating the Op Sheet. Once units on an Op Sheet switch to their alternates, they cannot switch back. Each unit can have one alternate route or objective. Page 9 TCS Series Rules v4.02",
+"cited": 1,
+"parent_cited": 19
+},
+"TCS 6.14d": {
+"text": "Die Roll Checks. To commit a reserve or switch to alternates, make a Die Roll Check during each Command Phase until successful. Roll one die: if the roll is greater than or equal to the Command Prep Rating of the checking side, the Die Roll Check succeeds. Otherwise, it has no effect and a new roll must be made in the next Command Phase. A player with a Command Prep Rating of 7 or more cannot pass a Die Roll Check and is therefore unable to use alternates or reserves.",
+"cited": 4,
+"parent_cited": 19
+},
+"TCS 6.15": {
+"text": "Line Entry Command (optional) Line Entry Command is a shorthand version of the command system. It does require a fair degree of honesty to use, since there is no graphic to follow.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.15a": {
+"text": "For each Op Sheet in this system, allocate one line on a piece of paper. Enter the units involved on the left followed by the Op Sheet size and type. Jot down the mission of the units (e.g. “Attack to capture village A”).",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.15b": {
+"text": "Each Command Phase, jot down the weighted turns and make any implementation rolls normally. Place a check mark to the right of any line that implements.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.15c": {
+"text": "You must come up with an idea of how you want to execute the mission when it is first written down and follow that plan when it implements—regardless of changing circumstances.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 6.16": {
+"text": "Digging In Units listed on a newly implemented Prepared Defense mission become Dug In. No other units are ever Dug In unless allowed by the game rules.",
+"cited": 4,
+"parent_cited": 4
+},
+"TCS 6.16a": {
+"text": "Units must be in Fire Mode at the moment their Prepared Defense Op Sheet implements to become Dug In. Units that are in Move Mode when their current Prepared Defense Op Sheet implements lose the opportunity to become Dug In.",
+"cited": 1,
+"parent_cited": 4
+},
+"TCS 6.16b": {
+"text": "Players must keep track of which units are Dug In using Dug In markers to indicate each unit’s status.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 6.16c": {
+"text": "A unit loses its Dug In status if it enters Move Mode at any time.",
+"cited": 1,
+"parent_cited": 4
+},
+"TCS 6.16d": {
+"text": "Any unit that becomes Unassigned, Assigned to a mission other than Prepared Defense, or begins implementing Preliminary Instructions automatically loses its Dug In status.",
+"cited": 1,
+"parent_cited": 4
+},
+"TCS 6.16e": {
+"text": "It is not necessary to use Dug In markers to mark every Dug In unit on the map—they are intended to help in areas where players might get confused. Page 10",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 7.0a": {
+"text": "Weather can further reduce Visibility in accordance with the game rules. When used, determine the Weather during the Command Phase of every full hour turn by rolling on the Weather Table. The Weather result affects the entire hour after the roll.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 7.0b": {
+"text": "Night, Twilight, Dawn, and Dusk turns also reduce Visibility [26.0].",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 7.1": {
+"text": "Spotting Ranges The ranges at which certain types of fire can occur are limited by Spotting Ranges. Regardless of the appropriate Spotting Range, firing range might be still further limited by LOS [8.0], Visibility, and weapon ranges.",
+"cited": 13,
+"parent_cited": 13
+},
+"TCS 7.1a": {
+"text": "The Spotting Range Table gives the Spotting Ranges based on the target type, target posture, firer posture, and the terrain of the target hex. Ranges that shift left off the table are 0; those shifting right off the table are unlimited.",
+"cited": 0,
+"parent_cited": 13
+},
+"TCS 7.1b": {
+"text": "PFAs [12.0] and Overwatch Fires [15.0] are not allowed at targets beyond the Spotting Range. SFAs may be performed against unspotted targets.",
+"cited": 4,
+"parent_cited": 13
+},
+"TCS 7.1c": {
+"text": "For the Spotting Table, Mortars use the range from the observer, not the range from the Mortar unit itself.",
+"cited": 2,
+"parent_cited": 13
+},
+"TCS 7.1d": {
+"text": "An SFA [11.0] is unspotted if the target hex does not contain at least one spotted unit. Unspotted SFAs that include any Low-Trajectory firers use the bold Target Terrain/Posture modifiers, and, if applicable, the Stacking modifiers with an asterisk.",
+"cited": 1,
+"parent_cited": 13
+},
+"TCS 7.1e": {
+"text": "To find the Spotting Range, find the column for target type. Shift columns as indicated on the Spotting Range Table (positive shifts to the right, negative shifts to the left), according to the terrain in the target’s hex (Protective, etc.), the target’s posture (Move Mode, Dug In, etc.), firer preparation (Dug In), and other factors (Smoke, etc). For determining Spotting Range, use the unit in the target hex that produces the LONGEST Spotting Range even if that unit is not the intended target or the Overwatch Trigger. Example: Company A, consisting of three platoons, is looking to cross Open ",
+"cited": 2,
+"parent_cited": 13
+},
+"TCS 8.1a": {
+"text": "LOS is traced from the center dot of one hex to the center dot of another hex. A LOS can either be unblocked or blocked. A LOS can be blocked by terrain features, such as woods and buildings, or higher ground as determined by elevation. Units do not block LOS. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc.",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 8.1b": {
+"text": "LOS can freely pass into or out of Smoke hexes, but never through them. Barrage markers do not block LOS. [Exception: Continuous Fire Attack Zones; 18.6b].",
+"cited": 2,
+"parent_cited": 6
+},
+"TCS 8.1c": {
+"text": "Units can always fire into or out of—but not through—hexes which contain blocking terrain features.",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 8.1d": {
+"text": "A LOS is never blocked into an adjacent hex, including Overwatch Fire.",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 8.1e": {
+"text": "The map has been printed with contour lines and a color coding of contour bands to assist in determining the elevation of any hex. The elevation of a particular contour line is given along the line in meters. The contour interval is 20 meters unless indicated otherwise in the game rules. Note that a contour line is NOT a blocking terrain feature in the same sense that a woods or building symbol is, so crossing a higher elevation contour line does not, in itself, block LOS, although contour lines, by their effect on the elevation of hexes [through the procedure in 8.2], indirectly affect LOS.",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 8.1f": {
+"text": "A coastline (the line where the land touches the sea) is a contour line with an elevation of zero meters. Sea hexes are at an elevation of zero meters.",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 8.1g": {
+"text": "Any hex along a LOS (excluding the firing/spotting/observing hex and the target hex) that may block the LOS is called a Point of Contention (PoC); the base elevation of a PoC hex (including its hexsides) is determined using the procedure in 8.2 below.",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 8.1h": {
+"text": "Terrain features may add to the base elevation of a PoC. You can find the height of terrain features in the Terrain Effects Chart (TEC) for each game. For natural features (such as woods) and individual buildings, the printed map symbols block LOS only if the actual LOS crosses or touches the symbol. For village/town/city hexes, the whole hex (including hexsides) blocks LOS even if there are gaps in the actual printed building symbols in the hex. If not stated otherwise in the game rules, trees (in forest, woods, hedgerow, orchard, and other symbols) and buildings (alone or in towns and villag",
+"cited": 3,
+"parent_cited": 6
+},
+"TCS 8.1i": {
+"text": "Ignore “Spot Elevations” and “Benchmarks” when evaluating elevations; they are for location reference only.",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 8.2": {
+"text": "Standard Elevation Determination The judgment of the elevation of a point falls into one of three categories.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 8.2a": {
+"text": "Hilltops. A Hilltop is an area encircled by one last high contour line (possibly with the help of the map edge) and does not contain any contour lines higher than that top line. Elevations on a Hilltop are equal to the contour line encircling the feature. Hilltops are, in effect, flat.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 8.2b": {
+"text": "Points Located Between or on Contour lines. Draw a line that passes through the center dot of the hex being evaluated, beginning at the next lower contour line and ending at the next higher contour line. The length of this line must be the shortest distance between the two contour lines. Divide the line into four equal quarters, starting from the lower contour line. Determine which of the quarter marks (0/4, 1/4, 2/4, 3/4, 4/4) the center dot is closest to. Add this proportion of the contour interval (20m) to the lower of the two contour lines used (for 20m contours you will add 0, 5, 10, 15, ",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 8.2c": {
+"text": "Bottoms. A Bottom is the inverse of a Hilltop. It is an area encircled by one last low contour line (possibly with the help of the map edge) and does not contain any contour lines lower than that final line. Elevations in a Bottom are equal to the contour line encircling the feature. Bottoms are, in effect, flat.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 8.3": {
+"text": "LOS Determination Use the procedure below to see whether a LOS is blocked by terrain.",
+"cited": 4,
+"parent_cited": 4
+},
+"TCS 8.3a": {
+"text": "Whenever a player declares an attack, check any PoCs along the LOS that may block the LOS.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 8.3b": {
+"text": "To check LOS, follow the following procedure: Step 1: Trace the LOS as a straight line between the center dot of the firing (spotting/observing) hex and the center dot of the target hex. Step 2: Determine the elevation of the firing (spotting/observing) hex and the target hex, using only the base elevation at the hex center dot, as determined by the procedure above [8.2]. Step 3: Determine the elevation of each PoC. The elevation of a PoC is equal to the base elevation of the hex plus the height of the highest terrain feature that the LOS crosses within the PoC. Step 4: Check the LOS on the LO",
+"cited": 3,
+"parent_cited": 4
+},
+"TCS 8.4": {
+"text": "Optional Simplified Elevation Determination The standard elevation LOS rules are a relatively realistic way of determining elevation and LOS. However, if players prefer using a simpler “pancake” topography, then replace 8.2 with the following.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 8.4a": {
+"text": "If a contour line touches a hex center dot, the hex is at the same elevation as the contour line. If no contour line touches the center dot, the hex is at the elevation of the next lower contour line from the center dot.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 8.4b": {
+"text": "Bottoms. A Bottom is the area encircled by one last low contour line (possibly with the help of the map edge) and does not contain any contour lines lower than that final line. Elevations in a Bottom are defined as one contour interval lower than the contour line encircling the feature.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 8.5": {
+"text": "Optional \"Contour-Heads\" LOS Determination Players who are comfortable reading contour maps may enhance their TCS gaming experience by using the following modifications to the LOS rules. 8.5a may be used by itself or in conjunction with 8.5b and 8.5c as desired.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 8.5a": {
+"text": "Points Located Between or on Contour lines [modifies 8.2b]. Rather than using the center point to determine the elevation of a PoC, choose one specific point in the hex along the LOS as the actual PoC and draw a line through this point rather than the hex center dot to determine, by interpolation, the elevation of the PoC. The elevation of the PoC will be determined by the elevation of the highest point along the LOS in the PoC hex, plus terrain features, instead of Page 11 TCS Series Rules v4.02 the elevation of the center dot.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 8.5b": {
+"text": "Hilltops [modifies 8.2a]. Hilltops are no longer considered to be flat. Unless depicted by a map symbol, the actual location of the “Hilltop” is defined, by map reading convention, as the center of the area enclosed within the last surrounding contour line. To determine the elevation of a Hilltop, use any Benchmark or Spot Elevation on the Hilltop; if there is no Benchmark or Spot Elevation, add 10m to the last contour line (one-half of the contour interval, usually 10m, is the technique taught in the US Army for estimating hilltop elevations). To determine the elevation of any point between t",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 8.5c": {
+"text": "Bottoms [modifies 8.2c]. Assign the lowest point in a Bottom an elevation of one-half the contour interval below the surrounding contour. Modify this as appropriate with your keen contour-map reading skills (i.e. perhaps only 1/4 a contour if it does not seem very low), using features such as streams to define the “lowest point”. Design Note: Determining LOS is always a tricky element in tactical combat games, and there is a trade off between ease of play and “accuracy”. There are as many methods of checking LOS as there are games! It should of course be remembered that no contour map can adeq",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 9.1a": {
+"text": "A unit can fire an unlimited number of times in response to Overwatch Triggers. In addition, a unit may perform up to three PFAs or one SFA per turn, if otherwise eligible. Exception: Mortar units can only fire once per Action Phase.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 9.1b": {
+"text": "All direct fires require an unblocked LOS from the firer to the target. Mortars require an unblocked LOS from an observer to the target.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 9.1c": {
+"text": "Only units in Fire Mode can conduct SFAs, PFAs, or Overwatch Fires. Page 13 TCS Series Rules v4.02",
+"cited": 1,
+"parent_cited": 3
+},
+"TCS 9.1d": {
+"text": "Paralyzed units may fire only in Assault combat.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 9.1e": {
+"text": "Mounted Infantry units may fire only in Assault or Overrun combat. Mounted or towed Weapons units may never fire.",
+"cited": 1,
+"parent_cited": 3
+},
+"TCS 9.1f": {
+"text": "AT guns conduct Area Fires at 1/2 Fire strength.",
+"cited": 1,
+"parent_cited": 3
+},
+"TCS 9.1g": {
+"text": "No unit can split its fire across multiple target hexes. have 1–6 steps per counter. All other units have 1 step unless otherwise indicated.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 10.0b": {
+"text": "Step losses do not affect the printed Fire strength of Infantry or MG units, but do reduce the Fire strength of Infantry at close range [11.3d] and also affect Morale Checks [17.2]. Mortar and Carrier units have their Fire strength halved if they have lost one step.",
+"cited": 2,
+"parent_cited": 17
+},
+"TCS 9.2": {
+"text": "Target Type Restrictions Design Note: The lack of effect due to hits on, say, an infantry platoon, can seem odd at first. The reason? Let’s take the infantry platoon as an example. Small arms represent only one point of its firepower; the rest of its Fire strength comes from MGs. As it takes losses, unless one of the MGs is destroyed (unlikely), the platoon will scramble to ensure that the MGs remain manned and firing right up to the end. So, while that one point of firepower keeps dropping due to losses, the bulk of the platoon's firepower remains the same until the last step (the last six gu",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 9.2a": {
+"text": "A-firers engage Area targets and B-targets using the Area Fire modifiers on the Fire Table. Infantry units cannot affect B-1 targets with A-fires.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 9.2b": {
+"text": "P-firers engage Area targets using the Area Fire modifiers and Point targets using the Point Fire modifiers. They may choose either type of fire against Btargets.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 9.3": {
+"text": "Terrain Effects on Fire Combat The Target Terrain/Posture Table gives terrain effects for four types of terrain: Billiard Table, Open, Partly Protective, and Protective. Each game’s Terrain Effects Chart classifies its terrain.",
+"cited": 3,
+"parent_cited": 3
+},
+"TCS 9.3a": {
+"text": "The applicable terrain effects are those of the target’s hex and the hexsides of the target hex that the fire passes through. Use the most protective terrain of the target hex or hexside fired through when resolving a fire combat—therefore, a hex with some Open terrain and a small amount of forest (Partly Protective) is considered Partly Protective.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 9.3b": {
+"text": "Terrain has no effect on attacks by Minefields [21.0].",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 9.3c": {
+"text": "For resolution of SFAs against unspotted targets [7.1d], use the bold column of the Target Terrain/Posture modifiers if any firer is Low Trajectory.",
+"cited": 1,
+"parent_cited": 3
+},
+"TCS 10.0a": {
+"text": "Infantry platoons usually have 5 steps. Mortar units, Infantry sections, MG sections, and Carrier units have 2 steps. Vehicle units and On-Map artillery units Page 14",
+"cited": 0,
+"parent_cited": 17
+},
+"TCS 10.0c": {
+"text": "Whenever a Fire Table result calls for one or more step losses, adjust the markers under the target units and remove any units that have reached their step loss limit. Place destroyed units in their Battalion Morale boxes and track Vehicle Morale, if applicable.",
+"cited": 2,
+"parent_cited": 17
+},
+"TCS 10.0d": {
+"text": "Step losses belong to the unit that incurred them. Never transfer, absorb, or consolidate them with other units unless allowed by the game rules.",
+"cited": 1,
+"parent_cited": 17
+},
+"TCS 10.0e": {
+"text": "Ignore losses in excess of the number of steps in a stack.",
+"cited": 0,
+"parent_cited": 17
+},
+"TCS 10.0f": {
+"text": "In Area Fires, step losses can come from any unit in the hex that is not mounted in a Carrier—but the first loss must come from the largest (in steps) non-mounted unit in the hex. The defender chooses if there are two or more “largest” units. When assaulting, the largest unit in the assaulting stack must be selected. Losses after the first step can come from any unit in the hex. The defending player selects which units take half the losses (round up), then the attacker assigns the remaining losses.",
+"cited": 7,
+"parent_cited": 17
+},
+"TCS 10.0g": {
+"text": "When a unit (Carrier or Vehicle) carrying another unit or units loses one or more steps, eliminate the same proportion of the carried steps, using 10.0f to assign losses. Thus, if a 2-step truck which is car- rying a 5-step Infantry platoon loses one step, the Infantry platoon loses three steps (50% rounded up). Example: Player A makes a large Area Fire attack against a stack of Player B’s units. The Fire Table result turns out to be eight steps. After Player B gets done screaming at Player A and kicking furniture around the room, they must inflict the eight steps. There are two full-strength ",
+"cited": 2,
+"parent_cited": 17
+},
+"TCS 10.0h": {
+"text": "To assign losses for Point Fires, players, beginning with the firer, alternate selecting a step to eliminate from among the eligible target steps.",
+"cited": 2,
+"parent_cited": 17
+},
+"TCS 11.1a": {
+"text": "Area Fires may not be made at targets beyond the firer's maximum range. Area Fires do not affect Point targets.",
+"cited": 0,
+"parent_cited": 5
+},
+"TCS 11.1c": {
+"text": "Combat results on the Fire Table appear as step losses. If units are completely destroyed as a result of the Area Fire, be sure to assign them for Battalion Morale purposes [17.1].",
+"cited": 0,
+"parent_cited": 5
+},
+"TCS 11.1d": {
+"text": "A-firers and P-firers can combine to make Area Fires.",
+"cited": 0,
+"parent_cited": 5
+},
+"TCS 11.1e": {
+"text": "P-firers can conduct Area Fires at a range of up to twice their nominal range.",
+"cited": 1,
+"parent_cited": 5
+},
+"TCS 11.1f": {
+"text": "Multi-step Vehicle, gun, and On-Map Artillery units have an Area Fire strength equal to the number of steps in the unit multiplied by its Fire rating. Thus, a 5-step Tiger unit (P-5 firer) has an Area Fire strength of 25. Example: Player A announces an SFA on a hex containing a 5-step Infantry platoon in Move Mode, a full-strength half-track unit (B-1) with a mounted Infantry platoon, and another half-track unit with only one step remaining that is towing an AT Gun. The hex is Open terrain. The attacking Fire strength is 11. The attacking units include two Infantry platoons at range 4 and a Mo",
+"cited": 2,
+"parent_cited": 5
+},
+"TCS 11.2": {
+"text": "Low-Trajectory vs. High-Trajectory Fires Some Area Fire modifiers are based on whether the incoming fire is Low-Trajectory or High-Trajectory. Area targets can hide from low grazing-type fire but are more vulnerable to high trajectory HE-type fires.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 11.2a": {
+"text": "High-Trajectory firers are all Mortars, Infantry Guns, On-Map Artillery, and Vehicle units with an Area Fire rating that are indicated in the game rules as being High-Trajectory firers (also Artillery and Sorties). High-Trajectory firers cannot help to create a Cross Fire.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 11.2b": {
+"text": "Low-Trajectory firers are all other firers, including Infantry, MG, AA Guns, and P-firers. Low-Trajectory firers can create Cross Fires [11.4]. Design Note: While one can quibble about whether Shermans carrying 105mm guns are Low-Trajectory firers or High-Trajectory firers, the distinction demonstrates that Area targets hugging the ground (i.e. in Fire Mode) are difficult to kill with LowTrajectory ballistic weapons. Some Infantry Guns fire at fairly low trajectories, but their large HE effect makes up for this.",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 11.3": {
+"text": "Area Fire Modifiers The modifiers used to resolve Area Fires are found with the Fire Table.",
+"cited": 8,
+"parent_cited": 8
+},
+"TCS 11.3a": {
+"text": "Terrain. Find the row with the terrain in the defender’s hex and cross-index it with the posture of the defending units. If a hex or applicable hexside contains more than one terrain type, apply the one that most favors the defender. [Exception: for some Movement-based Overwatch Triggers, the terrain of the hexside crossed may be used; see 15.2c]. If an SFA is unspotted [7.1d] and any firing unit is Low Trajectory, use the numbers in bold font in the right-hand columns of the Target Terrain/Posture modifiers.",
+"cited": 1,
+"parent_cited": 8
+},
+"TCS 11.3b": {
+"text": "Target Posture. If units in more than one target posture occupy the hex, apply the one that least favors the defender. Ignore all Point targets, mounted units, as well as all B-1 targets if the Area Fire cannot affect them [11.1b]. Billiard Table modifiers apply differently to Vehicles/Carriers.",
+"cited": 2,
+"parent_cited": 8
+},
+"TCS 11.3c": {
+"text": "Range. Find the range modifier for each firing unit on the Area Fire Range Modifier Table and apply the one that most favors the defender. The row for Low-Trajectory covers all Low-Trajectory firers except Infantry. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Design Note: Using the worst range modifier inhibits giant consolidated and coordinated shots (quite rare in real life, but all too common in wargames). TCS highlights and rewards the kind of close-in, sporadic fighting that did occur—not the typical wargame “everyone withi",
+"cited": 1,
+"parent_cited": 8
+},
+"TCS 11.3d": {
+"text": "Infantry. Infantry units receive a bonus to their Fire strength (not column shifts!) if they are close to their target. This represents small arms and grenades. At range zero (in the same hex), add the number of Infantry steps remaining to the total Fire strength. At range one, add one-half of all Infantry steps, rounding normally.",
+"cited": 1,
+"parent_cited": 8
+},
+"TCS 11.3e": {
+"text": "Stacking. To find the stacking modifier, count the steps in the hex, excluding all Point targets, units being carried inside a Carrier, and any B-1 targets that cannot be affected by the attack. Include towed units, units being carried by Vehicles, and eligible B-1 targets when counting steps.",
+"cited": 1,
+"parent_cited": 8
+},
+"TCS 11.3f": {
+"text": "Other Modifiers. Apply additional modifiers from this table as appropriate. Night, Twilight, Smoke, Illum, and Artillery Attack Zones do not affect Artillery resolution on the Fire Table. Suppressed and Paralyzed targets do not receive a favorable shift at range zero. A target hex containing a Vehicle step with a P-defense rating of 2 or higher receives a –2 shift if any firer is a Low-Trajectory Firer. The +2 road moving modifier is used in Movementbased Overwatch if the triggering stack is utilizing road movement. It also applies to stacks moving into a hex in or adjacent to an Artillery Att",
+"cited": 1,
+"parent_cited": 8
+},
+"TCS 11.4": {
+"text": "The Cross Fire Modifier Low-Trajectory firers (Point or Area) can create a Cross Fire if they can direct fire into a single hex from widely separated angles. Cross Fires gain positive modifiers both on the Fire Table and the Morale Table. Procedure: Twelve lines (30° apart) radiate from the center dot of the hex occupied by the target unit: one through the center of each hexside (directly down each hex row) and one through each hex corner (alternately along a hexside and diagonally across a hex). Pick any two Low-Trajectory firing units. Count the number of 30 degree lines on and between those",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 12.1": {
+"text": "Point Fire Modifiers o 3 30o 30 o 2 5 30o 30o 1 4 o 30 normal rules of PFAs (14.0) and Overwatch Fires (15.0). c) Count the number of steps firing (not their Fire strength) and find the appropriate column on the Fire Table. d) Apply column shifts from the Fire Table for Point Fires. e) Roll on the Fire Table and apply the result. 4",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 12.1a": {
+"text": "Terrain/Target Posture Chart. Find the row with the terrain type in the defender’s hex and cross-index it with the posture of the defending units. If a hex or applicable hexside contains more than one terrain type, apply the type that favors the defender most [exception: 15.2]. If units in more than one target posture occupy the hex, apply the posture that favors the defender least. Only units actually being fired upon are used to determine this modifier. or more (that is, forming an angle of 120 degrees or more), apply the Cross Fire modifier. Example: A hex contains Dug In AT Guns and tanks ",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 12.1b": {
+"text": "Range. Find the Range Modifier for each firing unit on the Point Fire Range Modifier Table and apply the one that favors the defender most. The range printed on the front of a P-firer counter is its “Nominal” range. The Point Fire weapon range categories are “Close” (less than or equal to one-half the printed range, rounded up), “Nominal” (beyond Close, up to the printed range), and “Long” (beyond Nominal, up to twice the printed range). So, for a unit with a printed range of 7, Close is 0–4, Nominal 5–7, and Long 8–14.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 12.1c": {
+"text": "Differential. Find the attacking unit with the lowest Point Fire strength and then subtract the best P-defense strength of the defending units.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 12.1d": {
+"text": "Other Modifiers. Apply modifiers from the Other Modifiers Table as appropriate to Point Fires. This includes the Crossfire Modifier. Design Note: The Cross Fire rule reflects the difficulty of finding defensive terrain that works facing in many directions. It is also designed to highlight the importance of flanking the enemy.",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 12.2a": {
+"text": "Unlike Area Fires, specific units in a target hex may be selected. This is important because only the actual targets affect target posture and defense strength. Thus a firing player could decide to fire at three armored cars while ignoring a Panther tank in the same hex.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 12.2b": {
+"text": "A given target can be engaged by as many or as few firers as the player wants, given the PFA and Overwatch rules.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 12.2c": {
+"text": "The firing player can selectively target Point Fires against towed units; such fires never affect the towing unit regardless of the result.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 12.2d": {
+"text": "B-targets with a Morale Value on their counter have a Defense value of 0.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 12.2e": {
+"text": "When rolling on the Fire Table, any number result indicates the number of targets destroyed. Apply losses as per 10.0h.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 12.2f": {
+"text": "Point Fires never cause Morale Checks.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 12.2g": {
+"text": "Point Fire Column shifts use all columns on the Fire Table, not just those columns that have a value for the number of P-firers. Example: A Panther (P–5) fires on two Shermans (P–3 defense) in Fire Mode in Open terrain (+0) at range 8. This is Long range (+0) for the Panther (whose Nominal range is 7). The following modifiers apply: Terrain: +0 Range: +0 Differential: +2 The fire begins at the 4 column (1 P-firer) and is shifted to the right 2 columns for the differential (5–3), landing on the 6 column. The German player rolls a 65, yielding a 1-step loss. Had he rolled a 66, both Shermans wou",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 13.1a": {
+"text": "Units can conduct SFAs only in the friendly Action Phase.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 13.1b": {
+"text": "To fire an SFA, units must have been continually in Fire Mode since the beginning of the current phase and cannot be marked with a Fired marker or have fired a PFA or made an AT Roll attack [16.0].",
+"cited": 2,
+"parent_cited": 4
+},
+"TCS 13.1c": {
+"text": "Unassigned units may not fire SFAs [6.3e].",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 13.1d": {
+"text": "Each SFA provides one Overwatch Trigger which the non-phasing player can use to fire at any one hex containing units which participated in the SFA.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 13.1e": {
+"text": "Units in different stacks may combine their fires to do an SFA.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 13.1f": {
+"text": "Paralyzed units may not participate in SFAs [17.5].",
+"cited": 1,
+"parent_cited": 4
+},
+"TCS 13.1g": {
+"text": "SFAs do not require a Trigger.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 13.1h": {
+"text": "A hex can be the target of only one SFA per Action Phase. SFAs consisting only of AT Rolls are not so limited.",
+"cited": 1,
+"parent_cited": 4
+},
+"TCS 13.1i": {
+"text": "After each SFA is executed, including any SYRs caused by the SFA, mark all the units that fired with Fired markers. Example: Player A wishes to conduct an SFA against a hex occupied by an Infantry platoon (5 steps), a MG section (2 steps), and an AT Gun, all in Fire Mode in Partly Protective terrain and marked with a Fired marker. The firer can bring to bear two Infantry platoons with an Area Fire strength of 4 each (one at range 3, the other at range 4); two MG sections with a Fire strength of 2 each, at range 4; two AT Guns with a Fire strength of 2 each, at range 3; and a Mortar with a Fire",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 14.1a": {
+"text": "Point Fire Actions can only be made against spotted B-targets or Point targets.",
+"cited": 2,
+"parent_cited": 7
+},
+"TCS 14.1b": {
+"text": "A Point Fire Action involves a unit or units from one or more hexes conducting one Point Fire against at least one B-target or Point target in a single hex.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 14.1c": {
+"text": "A unit may participate in up to three PFAs in a single Action Phase. Units which conduct one or more PFAs in an Action Phase may not move [Exception: see 20.2 Vehicle Impulses] or fire an SFA; they may conduct Overwatch Fires [15.0].",
+"cited": 2,
+"parent_cited": 7
+},
+"TCS 14.1d": {
+"text": "Unlike SFAs, units which conduct a PFA are not marked with a Fired marker.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 14.1e": {
+"text": "Once a PFA has been completed, the non-phasing player has a Fire-based Overwatch Trigger on one of the firing hexes.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 14.1f": {
+"text": "Vehicle units may fire one PFA during each of their three Vehicle Impulses [20.2].",
+"cited": 2,
+"parent_cited": 7
+},
+"TCS 14.1g": {
+"text": "P-firers must begin the Action Phase (or Impulse) in Fire Mode in order to conduct a PFA. Thus units cannot change to Fire Mode (which is movement) and fire a PFA in the same Action Phase or Impulse. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved.",
+"cited": 1,
+"parent_cited": 7
+},
+"TCS 14.1h": {
+"text": "There is no limit to the number of PFAs that can be fired at a hex.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 14.1i": {
+"text": "Units that are Unassigned [6.3a], Paralyzed [17.5], or marked as Fired may not conduct PFAs.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 15.1": {
+"text": "Overwatch Cycles There are four primary Overwatch Cycles. In the examples below, it is Player A’s Action Phase.",
+"cited": 3,
+"parent_cited": 3
+},
+"TCS 15.1a": {
+"text": "Movement-based Overwatch Cycle. This cycle occurs in an Action Phase the instant a unit moves into a hex (note: this cycle can also occur in the Aircraft & Artillery Phase or in either Action Phase in response to an SYR [17.4f & 18.10]). •Movement-based Overwatch Trigger (Player A). •Overwatch Fire (Player B). •Overwatch Return Fire (Player A).",
+"cited": 1,
+"parent_cited": 3
+},
+"TCS 15.1b": {
+"text": "Fire-based Overwatch Cycle. This cycle occurs in an Action Phase when a player has executed a PFA or SFA (note: this cycle can also occur in the Aircraft & Artillery Phase in response to AA fire or an On-Map Artillery Mission [18.10]). •SFA/PFA/AA/On-Map Artillery Mission is executed (Player A). •Overwatch Fire (Player B) against one firing hex.",
+"cited": 1,
+"parent_cited": 3
+},
+"TCS 15.1c": {
+"text": "Recovery Overwatch Cycle. This cycle occurs when a player has declared a unit in a stack to be recovering from Suppression or Paralysis. •Recovery conducted (Player A). •Overwatch Fire (Player B). Page 17 TCS Series Rules v4.02",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 15.1d": {
+"text": "Final Overwatch Cycle. This cycle occurs when an Assault or Overrun is declared. •Attack announced (Player A). •Overwatch Fire (Player B, target hex only may respond to this Trigger).",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 15.2": {
+"text": "Overwatch Triggers Overwatch Fires occur in response to Overwatch Triggers. If there is no Trigger or the Trigger cannot be spotted, there can be no Overwatch Fires.",
+"cited": 12,
+"parent_cited": 12
+},
+"TCS 15.2a": {
+"text": "Events Generating Overwatch Triggers. Four events can trigger Overwatch Fires: (1) Movement (including SYRs), (2) Fires, (3) Recovery from Suppression or Paralysis; and (4) Assaults or Overruns. Overwatch Triggers occur when an enemy unit or stack A) enters a hex; B) executes an SFA, PFA, AA fire, On-Map Artillery Mission, or Movement-based Overwatch; C) declares a Recovery; or D) declares an Overrun or Assault. AT Rolls do not generate Overwatch Triggers.",
+"cited": 0,
+"parent_cited": 12
+},
+"TCS 15.2b": {
+"text": "LOS and Triggers. The Overwatching unit or observer (in the case of Mortars) must have an unblocked LOS to the Trigger and must be within Spotting Range. A Movement-based Trigger is located at the center of the hex which the unit just entered. All other Triggers are located at the center of the hex the triggering unit or stack occupies.",
+"cited": 3,
+"parent_cited": 12
+},
+"TCS 15.2c": {
+"text": "Movement-based Triggers. A Movement-based Trigger occurs the instant an enemy unit enters a hex, whether due to movement or because of an SYR. Attack such units with Artillery Barrages or Minefields only after any Overwatch Fires. Units may not change to Fire Mode until after any Overwatch Fire has been conducted (and any Artillery Barrages or Minefield attacks executed). Once all attacks have been resolved, the moving units can switch to Fire Mode or continue to move. A moving unit which triggers Overwatch Fires can never use those fires as a Trigger for its own Overwatch Fires. A stack can r",
+"cited": 2,
+"parent_cited": 12
+},
+"TCS 15.2d": {
+"text": "Fire-based Triggers. A Fire-based Trigger occurs whenever an SFA or PFA is conducted, an On-Map Artillery Mission or AA fire is executed during the Aircraft & Artillery Phase, or a stack conducts Overwatch Fire against a Movement-based Overwatch Trigger. Fires that occur within Assault and Overrun combats do not generate Overwatch Triggers.",
+"cited": 0,
+"parent_cited": 12
+},
+"TCS 15.2e": {
+"text": "Recovery Triggers. A Recoverybased Trigger occurs immediately after a unit or stack recovers from being Suppressed or Paralyzed. Non-mortar units marked as Fired may fire at these Triggers normally.",
+"cited": 2,
+"parent_cited": 12
+},
+"TCS 15.2f": {
+"text": "Final Overwatch Triggers. These Triggers occur immediately when the phasing player announces an Assault or Overrun. Only eligible units in the hex targeted by the Assault or Overrun can fire OW in response to this Trigger. The Trigger location is the center of the hex occupied by the assaulting or overrunning units, although the non-phasing player may, at his discretion, use the terrain of the hexside being crossed by the assaulting or overrunning units rather than the terrain of the trigger hex to determine terrain modifiers for the Fire Table as well as any Morale Checks. The range of Final ",
+"cited": 2,
+"parent_cited": 12
+},
+"TCS 15.2g": {
+"text": "Targets and Overwatch Triggers. Each unit in the hex responding to an Overwatch Trigger uses either Area Fire or Point Fire. All A-firers combine in one Area Fire and all P-firers combine into one Point Fire. Point Fires may be made at any spotted units in the hex, even if these units did not provide the Trigger themselves.",
+"cited": 1,
+"parent_cited": 12
+},
+"TCS 15.2h": {
+"text": "Vehicle SYR. Vehicle units which respond to an Overwatch Trigger provided by a Point Fire action may conduct an SYR rather than fire at the Trigger. Units mounted on retreating Vehicles stay with the unit (holding on for dear life). Vehicle units that retreat do not affect the ability of other units in the same hex to use Overwatch Fire. Vehicles in Move Mode may conduct Vehicle SYRs even though normally only units in Fire Mode may respond to Overwatch Triggers.",
+"cited": 1,
+"parent_cited": 12
+},
+"TCS 15.3a": {
+"text": "No unit marked as Suppressed or Paralyzed may fire any type of Overwatch, including Final Overwatch.",
+"cited": 2,
+"parent_cited": 14
+},
+"TCS 15.3b": {
+"text": "Units marked as Fired are prohibited from firing in response to Movementbased or Fire-based triggers at any range greater than one. They are not prevented from firing at Recovery and Final Overwatch Triggers by being marked Fired.",
+"cited": 4,
+"parent_cited": 14
+},
+"TCS 15.3c": {
+"text": "MG units are not restricted by 15.3b and may respond to any Overwatch Trigger if otherwise able, even when marked with a Fired marker. Design Note: This ability of MG units to fire Overwatch even after conducting an SFA represents the MG units’ better supply and capabilities vs. light MGs incorporated into the fire strength of Infantry platoons.",
+"cited": 1,
+"parent_cited": 14
+},
+"TCS 15.3d": {
+"text": "Units in Move Mode can observe for Overwatch Fire from Mortars.",
+"cited": 0,
+"parent_cited": 14
+},
+"TCS 15.3e": {
+"text": "Overwatch Area Fires affect ALL eligible units in the target hex, not just the ones who offered the Trigger. Remember that Point Fires can only affect spotted Ptargets or B-targets that the firing player has designated as targets.",
+"cited": 0,
+"parent_cited": 14
+},
+"TCS 15.3f": {
+"text": "Units can make AT Rolls in response to Overwatch Triggers, in addition to any other fires.",
+"cited": 0,
+"parent_cited": 14
+},
+"TCS 15.3g": {
+"text": "A player cannot fire an Artillery Mission in response to an Overwatch Trigger.",
+"cited": 0,
+"parent_cited": 14
+},
+"TCS 15.3h": {
+"text": "A unit can fire Overwatch even if the fire cannot affect the triggering unit. Thus, if Vehicle units move through a hex containing friendly A-targets, the opposing player may fire Area Fire Overwatch in response to that Trigger hoping to affect the A-targets in the hex even though the Vehicles that triggered the fire will be unaffected.",
+"cited": 0,
+"parent_cited": 14
+},
+"TCS 15.3i": {
+"text": "Vehicle Impulse Triggers. Vehicles conducting a Vehicle Impulse [20.2] trigger Overwatch Fire normally. However, any given stack belonging to the non-phasing player may fire at a moving Vehicle stack only once per Impulse. Different stacks can respond to each Trigger during an Impulse move, but units in any given enemy stack can only fire at it once for that Impulse.",
+"cited": 4,
+"parent_cited": 14
+},
+"TCS 15.3j": {
+"text": "SYRs. Units conducting an SYR offer Movement-based Triggers as if they had moved normally. An SYR is treated as a single Impulse for Vehicle units conducting an SYR.",
+"cited": 1,
+"parent_cited": 14
+},
+"TCS 15.3k": {
+"text": "Unlike with SFAs, units which conduct Overwatch Fire are NOT marked with a Fired marker. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc.",
+"cited": 2,
+"parent_cited": 14
+},
+"TCS 16.1a": {
+"text": "Only Infantry units in Fire Mode can make AT Rolls [Exceptions: See 22.0 Assault combat and 23.0 Overrun combat]. Suppressed units can make AT Rolls. Mounted units cannot make AT Rolls. Paralyzed units may only make AT rolls in Assault combat. No unit is ever required to make an AT Roll attack.",
+"cited": 1,
+"parent_cited": 9
+},
+"TCS 16.1b": {
+"text": "An AT Roll attack can be part of an SFA, Overwatch Fire, Assault, or Overrun. Regardless, the unit conducting the AT Roll can also fire normally at the same time.",
+"cited": 1,
+"parent_cited": 9
+},
+"TCS 16.1c": {
+"text": "When a unit makes an AT Roll attack against a hex, roll separately for each Point target or B-target step attacked. A given Infantry unit can only attack one hex with AT Rolls per fire, regardless of the number of steps involved.",
+"cited": 0,
+"parent_cited": 9
+},
+"TCS 16.1d": {
+"text": "AT Roll attacks have a maximum range of one.",
+"cited": 0,
+"parent_cited": 9
+},
+"TCS 16.1e": {
+"text": "An original (i.e., non-modified) dice roll of 3 or less in an AT Roll attack destroys the step making the attack. These losses to the attacking unit do not cause Morale Checks. Only the one step of the unit actually making the attack is affected by this rule.",
+"cited": 2,
+"parent_cited": 9
+},
+"TCS 16.1f": {
+"text": "AT Rolls may be resolved before or after Area Fires and Point Fires as desired by the firing player. Thus, in an Assault combat the firing player could execute Area Fire first, hoping to eliminate defending infantry and then execute his AT Rolls afterwards.",
+"cited": 1,
+"parent_cited": 9
+},
+"TCS 16.1g": {
+"text": "If an SFA consists only of AT Rolls, the firing units are not marked with a Fired marker but they are still treated in all other ways as if they had conducted an SFA (i.e., they may not move or conduct any more SFAs for the rest of that Action Phase, although they may conduct Overwatch Fires normally).",
+"cited": 3,
+"parent_cited": 9
+},
+"TCS 16.1h": {
+"text": "AT Rolls by themselves do not generate Overwatch Triggers. Example: Player A decides to conduct an SFA composed only of AT Rolls with a platoon of two steps against an adjacent stack of five tanks. The target is covered with Smoke from an earlier Mortar fire. The terrain of the attack is that of the target hex (Protective). The base roll for One Hex Range attack in Protective terrain is 8. Of the AT Roll Table modifiers, only the +1 for a target in Smoke applies, so the attack will be successful if the player rolls a 7 or more. He rolls once for each of the two tanks that the unit can attack (",
+"cited": 0,
+"parent_cited": 9
+},
+"TCS 17.0a": {
+"text": "All Infantry and Weapons units are subject to Morale Checks and their results. Vehicles and Carriers never make Morale Checks of their own, although they may be affected by the Morale Checks of the Infantry and Weapons units with which they are stacked, and Vehicle formations may be required to make Vehicle Morale Checks [17.8]. When a Morale Check is required, the entire stack checks Morale as a whole and the result affects the entire stack. Vehicles and Carriers ignore Suppressed or Paralyzed results, but must follow any SYR or Surrender results. Multi-Man Publishing, Inc. 403 Headquarters D",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 17.0b": {
+"text": "Infantry and Weapons units check Morale whenever their hex is subject to an Area Fire attack that results in a Morale Check or Step Loss.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 17.0c": {
+"text": "Mark unit Morale conditions with Suppressed or Paralyzed markers. All units under a Morale marker have the same Morale condition. Units stacked in the same hex may have a variety of morale conditions.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 17.1": {
+"text": "Battalion Morale Battalion Morale measures the cumulative punishment that a battalion has received. Unless specified otherwise, all Battalion Morale values begin at zero; Battalion Morale can increase without limit but it can never drop below zero.",
+"cited": 10,
+"parent_cited": 10
+},
+"TCS 17.1a": {
+"text": "Place destroyed units in their battalion’s box on the Battalion Morale Display. Each Infantry platoon and every three other units (MGs, Mortars, AT guns, Carriers, etc.) in a box add one to that battalion’s Morale. Non-infantry units only have an effect each time the third one is killed. Ignore non-combat losses (for example, paradrops, amphibious landings, etc.) for purposes of Battalion Morale.",
+"cited": 1,
+"parent_cited": 10
+},
+"TCS 17.1b": {
+"text": "Battalion Morale affects all units of the battalion when they make Morale Checks, but the Battalion Morale value of a battalion only affects the units in that battalion.",
+"cited": 0,
+"parent_cited": 10
+},
+"TCS 17.1c": {
+"text": "Some formations, especially Weapons Battalions, have no Battalion Morale Box and thus are not subject to Battalion Morale. However, whenever an Infantry, Weapon or Carrier unit that is not associated with a formation subject to Battalion Morale is eliminated, place the unit in the Battalion Morale Box belonging to the unit closest to it that is subject to Battalion Morale. If more than one battalion has units equidistant, the opposing player decides which battalion the eliminated unit is applied to. This means that every non-Vehicle unit eliminated will count towards the Battalion Morale of so",
+"cited": 2,
+"parent_cited": 10
+},
+"TCS 17.1d": {
+"text": "Battalion Morale Reduction. During the Command Phase of every full hour turn (i.e., 0800, 1100, 2200, etc.), both players simultaneously recover Battalion Morale. Roll one die separately for each battalion with a Battalion Morale value of one or greater. If the die roll is equal to or less than the battalion’s current Battalion Morale, reduce that Battalion Morale value by 1 (simply remove one eliminated platoon or three other units from the Battalion Morale Display). On any other result, there is no effect. See 26.1d for Night effects.",
+"cited": 4,
+"parent_cited": 10
+},
+"TCS 17.1e": {
+"text": "If any unit of a battalion or similar formation is on an implemented Attack Op Sheet with an attack mission (i.e., not in Page 19 TCS Series Rules v4.02 reserve or defending as part of the Attack Op Sheet), that battalion or formation may not roll to reduce Battalion Morale.",
+"cited": 1,
+"parent_cited": 10
+},
+"TCS 17.1f": {
+"text": "Old Battalion and Company Morale. For pre-v4.0 TCS games, ignore all starting Company and Battalion Morale values given in scenarios.",
+"cited": 0,
+"parent_cited": 10
+},
+"TCS 17.2": {
+"text": "Conducting Morale Checks A unit’s Morale value equals: Printed Morale + Step losses + Battalion Morale + Morale Table Modifiers. Find the column on top of the Morale Table that contains the resulting number. Roll two dice (11..66). Read down the column to the row containing the dice roll. Read to the table’s right to determine the result. Apply the result. Example: After taking a step loss due to an Area Fire, a player has to make a Morale Check for his stack. The unit which took the step loss is an Infantry platoon with a Morale of 4 and it has now lost a total of three steps. It has a Battal",
+"cited": 8,
+"parent_cited": 8
+},
+"TCS 17.2a": {
+"text": "Determining Which Unit Checks Morale for the Stack. The selection of which unit performs a stack’s Morale Check is important. The chosen unit must have the “worst morale” in the hex. To determine the “worst morale unit,” select the one that has the greatest total of printed unit Morale, step losses, and Battalion Morale. Eliminated units are eligible, in which case their step losses are equal to the full-strength stacking value of their counter. 17.3 Suppression Suppression is the most common fire combat effect on a unit. Suppression hampers a unit’s ability to fire and move.",
+"cited": 2,
+"parent_cited": 8
+},
+"TCS 17.3a": {
+"text": "Suppressed units may not: •change Mode voluntarily •breach Minefields •voluntarily mount or dismount •fire Overwatch of any kind •conduct a Voluntary SYR •observe for Mortars, Artillery, or Sorties Page 20",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 17.3b": {
+"text": "Suppressed units may: •fire SFAs and PFAs •fire during Assault or Overrun •conduct AT Rolls",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 17.3c": {
+"text": "Units in Move Mode that become Suppressed automatically change to Fire Mode unless mounted in a Carrier. Units mounted on Vehicles dismount, switch to Fire Mode and are Suppressed.",
+"cited": 1,
+"parent_cited": 3
+},
+"TCS 17.3d": {
+"text": "Additional Suppressed results have no further effect [Exception: See 22.0c Assault combat].",
+"cited": 1,
+"parent_cited": 3
+},
+"TCS 17.4": {
+"text": "Save Yourself Retreats A Save Yourself Retreat (SYR) is the result of troops deciding that it is better to be elsewhere. An SYR can be Voluntary or Obligatory; all rules governing SYRs apply to both Voluntary SYRs and Obligatory SYRs unless specified otherwise. A Voluntary SYR can begin in one of three ways: (1) in lieu of performing normal movement during the owning player’s Action Phase (all eligible units); (2) in lieu of Final Overwatch Fire prior to Assault combat (all eligible units [22.0]); or (3) Vehicle SYR as a response to a Point-Firebased Overwatch Trigger (selected Vehicles only [",
+"cited": 26,
+"parent_cited": 26
+},
+"TCS 17.4a": {
+"text": "All units in a hex that conduct an SYR must move together as one stack.",
+"cited": 0,
+"parent_cited": 26
+},
+"TCS 17.4b": {
+"text": "The owning player retreats the stack to the hex opposite the enemy action (if any) that caused it. If that first hex is blocked by terrain or enemy units, you can substitute another one as close to it as possible. If a unit is unable to retreat as required, destroy it.",
+"cited": 2,
+"parent_cited": 26
+},
+"TCS 17.4c": {
+"text": "Units performing SYRs conduct movement in terms of hexes, not movement points. A stack consisting only of Vehicles and/or Carriers (including carried/towed units) executing an SYR must retreat six hexes. All other stacks must retreat three hexes. SYRs may only move through hexes that are traversable in regular movement and not occupied by enemy units. If a unit is unable to retreat as required, destroy it.",
+"cited": 1,
+"parent_cited": 26
+},
+"TCS 17.4d": {
+"text": "Units must make all SYRs locally to the rear and towards Protective or Partly Protective terrain. No “doubling back” is allowed, and the retreat must be in a reasonably straight line. If the retreat carries units into a Protective or Partly Protective hex, even if it is the first hex entered, the owning player may at his discretion end the retreat at that point.",
+"cited": 2,
+"parent_cited": 26
+},
+"TCS 17.4e": {
+"text": "Retreating units must end their retreat no closer to any spotted enemy units than it began. Thus if the closest spotted enemy unit was two hexes away at the start of the retreat, the retreating unit(s) cannot end their retreat adjacent to any spotted enemy unit.",
+"cited": 3,
+"parent_cited": 26
+},
+"TCS 17.4f": {
+"text": "Units conducting an SYR generate Movement-based Overwatch Triggers.",
+"cited": 2,
+"parent_cited": 26
+},
+"TCS 17.4g": {
+"text": "Artillery Barrage markers attack units conducting SYRs that enter or move adjacent to their Attack Zones. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc.",
+"cited": 3,
+"parent_cited": 26
+},
+"TCS 17.4h": {
+"text": "Units crossing a Minefield hex during an SYR are always attacked, even if there is a breach.",
+"cited": 1,
+"parent_cited": 26
+},
+"TCS 17.4i": {
+"text": "Units conducting an SYR ignore any further Morale results obtained during an SYR except Surrender. Other units they may happen to be stacked with during an SYR ARE affected by all Morale results.",
+"cited": 2,
+"parent_cited": 26
+},
+"TCS 17.4j": {
+"text": "Multiple SYRs. Regular Overwatch Fires may generate Return Overwatch Fires that create additional SYRs against other stacks. In such cases, interrupt the current SYR and execute the new one. Players may want to mark the previous SYR with a Step Loss marker to remember how many hexes are left in the retreat. Theoretically there is no limit to the \"chain reaction\" of nested SYR results.",
+"cited": 1,
+"parent_cited": 26
+},
+"TCS 17.4k": {
+"text": "Units eliminated because of step losses incurred as a result of being Paralyzed and conducting an SYR (step 1 above) count toward Battalion Morale.",
+"cited": 1,
+"parent_cited": 26
+},
+"TCS 17.4l": {
+"text": "If, during the Aircraft & Artillery Phase, a stack receives an SYR morale result as a consequence of an Artillery Mission fire attack, the owning player may, at his option, convert the SYR into a Paralyzed result.",
+"cited": 1,
+"parent_cited": 26
+},
+"TCS 17.5": {
+"text": "Paralysis Paralysis is a more severe Morale effect than Suppression.",
+"cited": 6,
+"parent_cited": 6
+},
+"TCS 17.5a": {
+"text": "Paralyzed units suffer all the restrictions of Suppressed units [17.3a] and in addition may not: •fire as part of an SFA or PFA •fire and make AT Rolls in Overrun combat",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 17.5b": {
+"text": "Paralyzed units may: •fire and make AT Rolls in Assault Combat",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 17.5c": {
+"text": "Units in Move Mode that become Paralyzed automatically change to Fire Mode unless mounted in a Carrier. Units mounted on Vehicles dismount and are Paralyzed",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 17.5d": {
+"text": "Except in Assault combat, additional Suppressed or Paralyzed results on a stack that is already Paralyzed have no effect. Paralyzed units which receive an SYR result from a Morale Check while not mounted on a Carrier lose their Paralyzed marker and conduct the SYR. For Morale effects in Assault combat, see 22.0c.",
+"cited": 2,
+"parent_cited": 6
+},
+"TCS 17.5e": {
+"text": "Paralyzed units may conduct Recovery to become Suppressed instead of Paralyzed [17.7].",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 17.5f": {
+"text": "As noted above, Paralyzed units cannot conduct Voluntary SYRs or choose to SYR prior to Assault combat. They may only conduct an Obligatory SYR as a result of a Morale Check or when mounted on Carriers that conduct an SYR.",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 17.6": {
+"text": "Surrender The Surrender result on the Morale Table represents the complete collapse of resistance. Remove from play any stack that surrenders. Remove all units in such a hex, even if not normally subject to Morale results. In other words, tanks in a hex that surrenders are also destroyed! Units lost by surrendering count towards Battalion Morale and Vehicle Morale.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 17.7": {
+"text": "Recovery At the end of each friendly Action Phase, a player may, at his option, have Suppressed and Paralyzed units recover. Paralyzed units become Suppressed, and Suppressed units lose their Suppressed marker. This offers the opponent an Overwatch Trigger [15.1c].",
+"cited": 9,
+"parent_cited": 9
+},
+"TCS 17.7a": {
+"text": "Apply the following procedure on a stack-by-stack basis: •Phasing player removes Suppressed markers and changes Paralyzed markers to Suppressed. Use this new status in any ensuing combats. •The Non-phasing player may now fire at each Recovery Overwatch Trigger. The recovering units must be spotted [7.1]. Remember that units marked with a Fired marker ARE allowed to fire at Recovery Triggers (exception: Mortars). This may result in the recovering units becoming Paralyzed or Suppressed again. Such is life.",
+"cited": 3,
+"parent_cited": 9
+},
+"TCS 17.7b": {
+"text": "Units in an Artillery Attack Zone may not recover from being Suppressed or Paralyzed.",
+"cited": 1,
+"parent_cited": 9
+},
+"TCS 17.7c": {
+"text": "No unit is forced to recover from being Suppressed or Paralyzed. It may remain in its current Morale state indefinitely, if desired.",
+"cited": 0,
+"parent_cited": 9
+},
+"TCS 17.7d": {
+"text": "A stack may only recover once per Action Phase. Design Note: The Recovery rule represents units being pinned down under fire (hence units marked as Fired may respond to these Triggers). Players will need to think twice about having their troops recover when close to enemy positions.",
+"cited": 0,
+"parent_cited": 9
+},
+"TCS 17.8": {
+"text": "Vehicle Morale Vehicle units do not have unit Morale values, but Vehicle formations (such as tank battalions) have Vehicle Morale values and may suffer adverse Morale results when their tanks start brewing up. The Vehicle Morale value for each formation begins at zero; the Vehicle Morale value can increase without limit but it can never drop below zero. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved.",
+"cited": 13,
+"parent_cited": 13
+},
+"TCS 17.8a": {
+"text": "Each time a Vehicle formation suffers a step loss, place a marker on the first open box or circle of the formation’s Vehicle Morale Track. Each time a marker is placed on a square box, add the number in the box (usually 1, sometimes 2 or 3 for small formations) to the formation’s Vehicle Morale. When all boxes on a track are filled, the player must record the formation’s current Vehicle Morale, then remove all the markers from the track. Check recent game errata on the MMP web site for new Morale charts for pre-v4.0 TCS games.",
+"cited": 1,
+"parent_cited": 13
+},
+"TCS 17.8b": {
+"text": "For each point of Vehicle Morale a formation gains, test the formation’s Morale by rolling one die. If the die roll is less than or equal to the current Vehicle Morale value, the formation fails its Vehicle Morale Check.",
+"cited": 1,
+"parent_cited": 13
+},
+"TCS 17.8c": {
+"text": "All units in a formation that fails a Vehicle Morale Check are immediately dropped from any implemented Op Sheets, fail their current mission, become Unassigned and must execute Failure Instructions [6.11b].",
+"cited": 1,
+"parent_cited": 13
+},
+"TCS 17.8d": {
+"text": "Vehicle formations recover Morale in the same fashion as Infantry battalions [17.1d]. Roll a single die each full hour: if the roll is less than or equal to the formation’s current Vehicle Morale, reduce the Vehicle Morale by 1. Units on an Attack Op Sheet with an attack mission may not roll to reduce Vehicle Morale.",
+"cited": 5,
+"parent_cited": 13
+},
+"TCS 17.8e": {
+"text": "Double the amount of Vehicle Morale added when a square box is filled if the formation has already lost at least half of its steps when the new loss is applied.",
+"cited": 1,
+"parent_cited": 13
+},
+"TCS 17.8f": {
+"text": "Losses from Vehicles not assigned to a Vehicle Morale box (such as HQ or recon tanks) are ignored. Example: A fresh Soviet formation of nine T-34s has a Vehicle Morale Track as shown above. A stack of its Vehicles is fired upon and loses three steps. The owning player places markers in the first and second boxes. Placing a marker in the second box adds one to the formation’s Vehicle Morale, so the player must check Morale. He rolls a 3 and passes. He then places a marker in the third box, another square, which adds another point to Vehicle Morale (now 2). After recording the formation’s curren",
+"cited": 1,
+"parent_cited": 13
+},
+"TCS 18.1a": {
+"text": "Unless specified otherwise, Artillery can hit targets anywhere on any map.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 18.1b": {
+"text": "A battery can execute one HE, Continuous Fire, Fast Fire or Smoke Mission in a single turn, plus one Illum Mission. The number of guns in a battery has no effect on the battery’s abilities or ammunition consumption [Exception: See",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 24.6": {
+"text": "On-Map Artillery]. On-Map Artillery Most games will restrict artillery to being off-map, but sometimes the situation will require these units to be on the map. On-Map Artillery functions like its off-map cousin in all ways except the following:",
+"cited": 7,
+"parent_cited": 7
+},
+"TCS 18.1c": {
+"text": "Artillery fires cannot be cancelled after being announced and placed.",
+"cited": 0,
+"parent_cited": 0
+},
+"TCS 18.2": {
+"text": "Ammunition Each scenario gives the ammunition available in the form of “Battery Fires”, which is defined as the quantity of ammunition needed to fire one Mission. Battery Fires are given as HE (High Explosive), Smoke, or Illum (Illumination) types. Early TCS games (2-01 through 2-05) allotted ammunition differently: divide their HE and Smoke ammunition allotments by 4, but leave their Illum allotments the same.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 18.2a": {
+"text": "Players must keep a running record of their remaining ammunition by type and caliber. Delete used ammunition the moment it is fired. A player can never use more total Battery Fires than he has available—either batteries or ammunition. Page 22",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 18.2b": {
+"text": "Each Mission can consist of only one ammunition type.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 18.2c": {
+"text": "A Battery Barrage marker costs one Battery Fire of ammunition, whether firing a normal HE Mission or a Continuous Fire Mission. A Battalion Barrage marker (and hence, Mission) requires three Battery Fires of ammunition. Fast Fire Missions cost triple the amount of ammunition for the type of Mission being fired.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 18.3": {
+"text": "Mission Execution 1. Place New Missions Each player (in Initiative order) first removes his own Continuous Fire Missions from the previous turn and then places the Barrage or Illum markers of all the Artillery Missions that he wishes to fire, in the target hex(es) of his choice, no more than one Barrage marker per hex. At this point the player must declare each Mission type. Illum missions are not adjusted – they are automatically successful and Artillery Illum markers just placed are now functioning and can be used for adjusting other Missions. 2. Adjustment In Initiative order, each player r",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 18.4": {
+"text": "Observing All Missions except Illum Missions require an observer with an unblocked LOS to the target hex. Identify the observing unit for the Mission when it is announced.",
+"cited": 3,
+"parent_cited": 3
+},
+"TCS 18.4a": {
+"text": "Unless restricted by the game rules, any unit from any organization can observe for any Artillery Mission.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 18.4b": {
+"text": "The observer must be in Fire Mode and have an unblocked LOS to the target hex. The observer cannot be Suppressed or Paralyzed. Any hex within Visibility and LOS of the observer unit may be targeted regardless of the presence or absence of enemy units in or near the target hex.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 18.4c": {
+"text": "Illumination Missions do not need observers and thus can be fired at any hex on the map.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 18.5a": {
+"text": "HE Missions. This is the most common type of Artillery Mission, dumping several sheaves in rapid succession on a target hex. An HE Mission doubles the printed Fire strength of the Barrage marker. The Attack Zone of a Battery HE Mission is the hex in which the Barrage marker is located. Hexes adjacent to an Attack Zone are attacked at half the strength of the Attack Zone. Barrage markers for HE Missions are removed at the end of the Aircraft & Artillery Phase.",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 18.5b": {
+"text": "Battalion Fire Missions. A Battalion Fire Mission is an HE Mission where all batteries from the same artillery battalion fire together (and expend ammo). Being part of a Battalion Fire Mission uses up a battery’s Mission for that turn. The Attack Zone of a Battalion Fire Mission is the target hex and the surrounding six hexes. In older TCS games with generic Barrage markers, when you are determining the Fire strength of the Artillery Attack Zone for a battalion with mixed caliber tubes, use the smallest caliber in the battalion. More recent games have the combined battalion Fire strength print",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 18.5c": {
+"text": "Smoke Missions. An artillery battery (not a battalion) can use Smoke ammunition to fire a Smoke Mission; no special requirements exist, simply use Smoke ammo in place of HE and fire the Mission normally. Roll on the Artillery Adjustment Table; a Smoke Mission is successful on any result other than a No Shoot. A Smoke Mission can scatter if the Artillery Adjustment Table calls for that result. For characteristics of Smoke see 19.0.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 18.5d": {
+"text": "Illum Missions. An artillery battery can use Illum Missions to light the battlefield at night. An Illum Mission does not count as a battery’s Mission for the turn. To fire an Illum Mission, simply place the Illum marker directly into the desired target hex during Subphase (3): Place New Missions. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 18.6": {
+"text": "Mission modifiers HE Missions, both battery and battalion, may be modified as below.",
+"cited": 5,
+"parent_cited": 5
+},
+"TCS 18.6a": {
+"text": "Fast Fire Missions. Only guns of 122mm caliber or smaller can fire a Fast Fire Mission. Declare the Mission (when the marker is placed) to be a Fast Fire Mission. Expend triple the Battery Fires you normally would for the size of Mission desired. Execute the Mission as an HE Mission except that the Fire strength of the Barrage marker is doubled and there is a modifier on the Artillery Point Fire Table. Yes, this means that Fast Fire HE Missions have quadruple (4x) the printed Fire strength of the Barrage marker.",
+"cited": 1,
+"parent_cited": 5
+},
+"TCS 18.6b": {
+"text": "Continuous Fire Missions. A Continuous Fire Mission spreads the fire out over time rather than trying to plaster the target in one swoop. The Barrage marker remains on the map for the duration of the turn and is removed during the next Aircraft & Artillery Phase. A Continuous Fire Mission consumes one Battery Fire per battery and attacks with the Fire strength printed on the Barrage marker. A Continuous Fire Mission may be combined with a Fast Fire Mission and a Battalion Fire Mission, combining the characteristics of each; a Battalion-sized, Fast Fire, Continuous Fire Mission, therefore, woul",
+"cited": 1,
+"parent_cited": 5
+},
+"TCS 18.6c": {
+"text": "Rocket Mission. Rocket Artillery must always scatter from its target hex and does not use the Adjustment Table. Rocket Artillery is always a simple HE Mission; it cannot execute Continuous or Fast Fire Missions. Rocket Artillery attacks only affect the hexes in the Attack Zone—adjacent hexes not in the actual Attack Zone are not affected by Rocket Artillery. To determine scatter, roll two dice, a red one for direction and a white one for distance. Scatter the Barrage marker the number of hexes equal to the distance roll in the direction indicated by the Scatter Direction diagram on the map. Ro",
+"cited": 2,
+"parent_cited": 5
+},
+"TCS 18.7": {
+"text": "Adjustment Adjustment determines whether a Mission scatters from its intended target hex and whether it uses its “Good Shoot” attack values or its “Bad Shoot” attack values. Adjustment is performed on the Artillery Adjustment Table. After both players have placed all their Barrage markers, each player (in Initiative order) rolls on the Artillery Adjustment Table and places remaining Barrage markers on their Good Shoot or Bad Shoot sides. Scatters are executed at this time too. Attacks are executed only after all barrages have been adjusted. Rocket Artillery always gives a Good Shoot and always",
+"cited": 6,
+"parent_cited": 6
+},
+"TCS 18.7a": {
+"text": "Artillery Adjustment Table. Find the base Adjustment Value for the firing Artillery. Games published with Version 4.0 rules will usually list this in the scenario information. Otherwise look up the nationality on the Artillery Adjustment Table. Roll two dice (11…66) and cross index the dice roll with the adjusted row of the firing unit.",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 18.7b": {
+"text": "No Shoot. Remove the marker from the map and return the ammunition to the player’s pool; nothing happened.",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 18.7c": {
+"text": "Scatter. Roll on the Artillery Scatter Table to see where the Mission lands. On a roll of 1–3 the attack scatters 1 hex (roll a die to determine direction). On a roll of 4–5 the attack scatters 2 hexes (again roll a die to determine direction). On a 6, the opposing player places the Mission in any hex desired within 3 hexes (it does not have to scatter in a straight line). All Missions which scatter are executed as Bad Shoots.",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 18.7d": {
+"text": "Bad Shoot. Flip the Barrage marker to the Bad Shoot side and use its Bad Shoot value when executing attacks.",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 18.7e": {
+"text": "Good Shoot. Leave the Barrage marker with the Good Shoot side up and use its Good Shoot value when executing attacks. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved.",
+"cited": 0,
+"parent_cited": 6
+},
+"TCS 18.8": {
+"text": "Artillery Barrage Markers and Fire Resolution After all fires have been adjusted, players execute their own Smoke Missions and then execute attacks on enemy hexes in Initiative order. Some early TCS games do not come with game-specific Artillery Barrage markers—for those games, use the generic Artillery Barrage markers included with the game, each side taking a different color.",
+"cited": 9,
+"parent_cited": 9
+},
+"TCS 18.8a": {
+"text": "Immediately after completing Subphase (4) Adjustment, and before any Artillery attacks are executed, players with A-targets or non-vehicle B-targets in Fire Mode currently in or adjacent to an Artillery Attack Zone may, in initiative order, voluntarily \"self-suppress\" any of these units by placing a Suppressed marker on all eligible units in the hex..",
+"cited": 5,
+"parent_cited": 9
+},
+"TCS 18.8b": {
+"text": "After all Missions have been resolved, both players remove all Barrage markers that are not Continuous Fire Missions.",
+"cited": 1,
+"parent_cited": 9
+},
+"TCS 18.8c": {
+"text": "While on the map, Barrage markers automatically attack any unit or stack each time it moves into a hex in or adjacent to their Attack Zone. Such attacks only affect the moving units—units already in the hex have no effect on the Area Fire (i.e., do not add their stacking value) and are not affected by it. Apply any road-movement modifiers if applicable.",
+"cited": 2,
+"parent_cited": 9
+},
+"TCS 18.9": {
+"text": "Indirect Fire vs. Point Targets Artillery rolls on the Artillery Point Fire Table to attack Point targets.",
+"cited": 7,
+"parent_cited": 7
+},
+"TCS 18.9a": {
+"text": "Only hexes inside the Attack Zone use this table. Point targets adjacent to an Attack Zone are not affected by it.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 18.9b": {
+"text": "Roll two dice for each Point target step (NOT B-type targets!) in each hex for each Barrage marker attacking it. If the modified roll is greater than or equal to the number indicated on the Artillery Point Fire Table, destroy the target. Make this same attack roll (once per target step per hex) whenever a moving Point target enters a Barrage marker’s Attack Zone.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 18.9c": {
+"text": "A “miss” dice roll on the Artillery Point Fire Table has no effect.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 18.9d": {
+"text": "Immediately after Subphase (4) Adjustment, players with Point target Vehicle units currently in the Attack Zone of a Barrage marker may, in initiative order, change any of these Vehicles to Move Mode. Page 23 TCS Series Rules v4.02",
+"cited": 5,
+"parent_cited": 7
+},
+"TCS 18.10": {
+"text": "Overwatch during Artillery & Aircraft Phase Overwatch Triggers are generated normally during the Aircraft & Artillery Phase.",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 18.10a": {
+"text": "Movement-based Overwatch Triggers can occur during the Aircraft & Artillery Phase from units conducting SYRs. Conduct these Overwatch Fires normally according to 15.1a, including Overwatch Return Fire.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 18.10b": {
+"text": "When On-Map Artillery fires an Artillery Mission, this fire offers a Firebased Overwatch Trigger [15.1b] at one hex containing an On-Map Artillery unit that participated in the Mission. Conduct this Fire-based Overwatch after the Artillery Mission has been executed. If an On-Map Artillery battery is firing a Continuous Fire Mission, and, because of this Overwatch Fire, fewer than two non-Suppressed/ non-Paralyzed steps remain, remove the Continuous Fire Barrage marker.",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 18.10c": {
+"text": "When an AA gun fires against a Sortie [25.1e], this fire offers a single Firebased Overwatch Trigger [15.1b] at the hex containing the AA gun that fired. Conduct this Fire-based Overwatch immediately, before the Sortie is executed, although the AA modifier is applied even if the AA gun is eliminated or suffers a morale result [25.2].",
+"cited": 1,
+"parent_cited": 2
+},
+"TCS 19.1a": {
+"text": "A Smoke marker creates an infinitely high LOS obstacle that affects the entire hex and all its hexsides. Any number of Smoke markers can be in one hex at one time, but multiple Smoke markers in the same hex give no additional effect. Units can always see into or out of a hex containing Smoke for any purpose, including observing and Overwatch Trigger spotting. However, units can never see through such a hex.",
+"cited": 3,
+"parent_cited": 6
+},
+"TCS 19.1b": {
+"text": "Smoke markers may not be placed in an all-water hex. Smoke markers which scatter into an all-water hex are treated as No Shoot.",
+"cited": 1,
+"parent_cited": 6
+},
+"TCS 19.1c": {
+"text": "Smoke adds +1MP to the cost to enter a hex.",
+"cited": 2,
+"parent_cited": 6
+},
+"TCS 19.2": {
+"text": "Smoke Reduction In each Clean Up Phase, first remove all Level 1 Smoke Barrage markers, then flip all Level 2 Smoke Barrage markers to Level 1 Smoke Barrage markers. At the beginning of Page 24 his Action Phase, each player removes any Mortar and Infantry Gun Smoke markers that he placed during the previous turn.",
+"cited": 3,
+"parent_cited": 3
+},
+"TCS 19.3": {
+"text": "Smoke Markers Artillery Missions place Smoke markers only when Smoke Missions are fired.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 19.3a": {
+"text": "Each Smoke Mission generates one Level 2 Smoke Barrage marker in the Attack Zone hex.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 19.3b": {
+"text": "Treat all hexes adjacent to a Smoke Barrage marker as also containing a regular Smoke marker.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 19.3c": {
+"text": "A Smoke marker placed by a Mortar or Infantry Gun fills only the hex that the marker itself occupies.",
+"cited": 0,
+"parent_cited": 1
+},
+"TCS 20.0a": {
+"text": "Only units in Move Mode can move. Units that move cannot fire an SFA later in the same phase. Units that have conducted any type of SYR in the current Action Phase may not use normal movement later in the same phase.",
+"cited": 1,
+"parent_cited": 8
+},
+"TCS 20.0b": {
+"text": "Units can move individually or in stacks. Stacks for movement are formed when units begin moving. A unit or stack must complete its movement before another unit or stack moves (Exception: Vehicle Impulses [20.2]). Units may not voluntarily split off from a stack during movement, though sometimes a stack may be broken up due to combat and Morale Checks.",
+"cited": 0,
+"parent_cited": 8
+},
+"TCS 20.0c": {
+"text": "Each unit moves along a contiguous path of hexes (in any direction or set of directions), using its movement allowance to pay the movement point cost of each hex and hexside, according to the game-specific Terrain Effects Chart. A unit cannot expend more movement points than its movement allowance. EXCEPTION: If otherwise able to move, a unit can always spend its entire movement allowance to move one hex in its Action Phase, into non-prohibited terrain, regardless of the Movement Point cost.",
+"cited": 1,
+"parent_cited": 8
+},
+"TCS 20.0d": {
+"text": "Units cannot save unused movement points from turn to turn or transfer them from unit to unit. The only time that the movement of one friendly unit assists another is when Carriers and Vehicles act as transports [24.1].",
+"cited": 0,
+"parent_cited": 8
+},
+"TCS 20.0e": {
+"text": "Players can move units as they see fit as long as they do not violate either the letter or the spirit of the units’ Op Sheet or Failure Instructions.",
+"cited": 0,
+"parent_cited": 8
+},
+"TCS 20.0f": {
+"text": "Units marked TO (tow-only) in place of a movement allowance cannot move under their own power and must be towed. If they are required to move by themselves (e.g., an SYR), destroy them instead. These units have an assumed movement allowance of 2 to be used solely for Mode Change and proportioning movement with respect to Carriers.",
+"cited": 0,
+"parent_cited": 8
+},
+"TCS 20.0g": {
+"text": "Units cannot enter the same hex as enemy units, except in Assault or Overrun combat. Destroy units forced to violate this rule.",
+"cited": 1,
+"parent_cited": 8
+},
+"TCS 20.0h": {
+"text": "Units can conduct an Assault or Overrun as a stack only if the stack has existed since the beginning of the current Action Phase (not Vehicle Impulse).",
+"cited": 3,
+"parent_cited": 8
+},
+"TCS 20.1": {
+"text": "Terrain Effects on Movement Terrain determines the movement point cost of various hexes and hexside features, as given on the Terrain Effects on Movement Chart. Each game has its own Terrain Effects on Movement Chart. Use the Basic Terrain Effects when playing earlier TCS games without a game-specific chart. The movement point cost of a hex is the entry cost of the hex plus the cost of any hexside feature crossed to enter it.",
+"cited": 12,
+"parent_cited": 12
+},
+"TCS 20.1a": {
+"text": "Certain map features may not be listed on the Terrain Effects on Movement Chart. These have no effect on movement.",
+"cited": 1,
+"parent_cited": 12
+},
+"TCS 20.1b": {
+"text": "Elevation Changes. Units which cross a solid contour line–including any solid contour line that runs through the center dot of the hex that the units are entering but excluding any solid contour lines that runs through the center dot of the hex being exited–must pay an additional +1MP for each solid contour line crossed. Using road movement [20.1e] negates this cost. Some TCS games also have broken contour lines (usually representing 10m contour intervals rather than the standard 20m intervals); these are used to determine elevation for LOS purposes [8.2] but do not add to movement costs.",
+"cited": 2,
+"parent_cited": 12
+},
+"TCS 20.1c": {
+"text": "Multiple Contour Lines. Vehicle, Carrier and B-target Weapons units may not enter a hex containing more than one solid contour line or cross more than one solid contour line when moving to an adjacent hex, except when using road movement [20.1e]. Count any solid contour line running through the center dot of the hex being entered but do not count any solid contour line running through the center dot of the hex being exited.",
+"cited": 3,
+"parent_cited": 12
+},
+"TCS 20.1d": {
+"text": "Bottlenecks. Bottlenecks are features such as bridges that channel move- Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc. ment within a hex or hexside. Bridges and Minefield Breaches are ALWAYS Bottlenecks; each game specifies any additional Bottleneck features applicable to that game. Units entering a hex or crossing a hexside with a Bottleneck feature generate an extra Movement-based Overwatch Trigger, in addition to the normal Movement-based Overwatch Trigger that the movement itself generates, so that p",
+"cited": 2,
+"parent_cited": 12
+},
+"TCS 20.1e": {
+"text": "Units using Roads and Road-like features (trails, etc.) ignore the movement point costs of the other terrain features and contours in the hex or along the hexside. This only applies to units that are following the road’s path from hex to hex. Moving along a road makes a unit vulnerable to negative modifiers in relation to Spotting [7.1] and Overwatch Fires [15.2]. To avoid these penalties associated with moving on the road, units can move paying the full non-road entry costs of hexes and hexsides and move off-road. [Exception: Vehicle, Carrier and B-target Weapons units may not enter a hex usi",
+"cited": 2,
+"parent_cited": 12
+},
+"TCS 20.1f": {
+"text": "Certain hexes and hexsides are prohibited. No unit can enter a prohibited hex or cross a prohibited hexside unless using a road or road-like feature. Destroy any unit forced to do so.",
+"cited": 0,
+"parent_cited": 12
+},
+"TCS 20.1g": {
+"text": "If more than one terrain type (each with different MP costs) exists within a hex, apply only the most costly. Add the cost of any hexside features that a unit must cross to enter the hex to the cost of the most expensive terrain in the hex to determine the hex’s total movement point cost.",
+"cited": 0,
+"parent_cited": 12
+},
+"TCS 20.1h": {
+"text": "Slow Go Terrain and Blocks. Slow Go Terrain and Blocks are no longer used.",
+"cited": 0,
+"parent_cited": 12
+},
+"TCS 20.1i": {
+"text": "Woods and Forest Features. Forest and woods map symbols sometimes occupy only a part of a hex. A hex is considered to be forest (or woods) for movement and combat if any part of the hex is covered by the symbol. The actual location of the symbol determines its LOS effects [8.1h].",
+"cited": 0,
+"parent_cited": 12
+},
+"TCS 20.2": {
+"text": "Vehicle Impulses While, as a general rule, each unit or stack must complete its movement before proceeding to the next unit/stack, Vehicle units have increased flexibility since they operate at a much higher tempo than do foot units.",
+"cited": 14,
+"parent_cited": 14
+},
+"TCS 20.2a": {
+"text": "Stacks consisting solely of Vehicles and units mounted on them may split their actions into three Impulses per turn, which can be executed in any order desired. That is, a player may execute one Impulse for a stack, then move some other units and come back to the stack to execute the remaining two Impulses later in the Action Phase. Vehicle units which fire as part of an SFA, however, may not conduct Vehicle Impulses.",
+"cited": 2,
+"parent_cited": 14
+},
+"TCS 20.2b": {
+"text": "A Vehicle Impulse may consist of movement, changing to Fire Mode, or conducting a PFA. Units conducting a movement Impulse may move with onethird their normal movement allowance. Any remaining fractional movement points may be used in the last Impulse. A Vehicle using Impulses could, for example, move in its first Impulse, change to Fire Mode in its second Impulse, and then fire a PFA to complete its three Impulses in an Action Phase.",
+"cited": 1,
+"parent_cited": 14
+},
+"TCS 20.2c": {
+"text": "A stack may execute two consecutive movement Impulses at once, using the total of their MPs for both Impulses, rounded normally. Once the MP expenditure exceeds the MPs for one Impulse, a new Impulse is considered to have begun for Overwatch purposes [15.3i].",
+"cited": 1,
+"parent_cited": 14
+},
+"TCS 20.2d": {
+"text": "Changing to Move Mode does not cost any MPs and may be done in any movement Impulse. Changing to Fire Mode requires an entire Impulse.",
+"cited": 3,
+"parent_cited": 14
+},
+"TCS 20.2e": {
+"text": "Vehicles using Impulse movement may not move in the same stack with any units not using Impulse movement. Exception: Carried units do not count against this restriction. Dismounted Infantry and Vehicles moving together must begin the Action Phase stacked together and cannot use Vehicle Impulses.",
+"cited": 0,
+"parent_cited": 14
+},
+"TCS 20.2f": {
+"text": "If Vehicles using Impulse movement move into a hex containing other Vehicles, these Vehicles may form a new stack and move together in another Impulse if desired. In a newly combined Vehicle stack, the number of Impulses expended thus far is that of the Vehicle in the stack which has expended the most Impulses. Vehicle Movement to enter a Minefield hex, destroying the step on a result of 8+.",
+"cited": 0,
+"parent_cited": 14
+},
+"TCS 21.0c": {
+"text": "Minefields only attack units when they enter the Minefield hex, not when they exit it, nor if they simply remain in the hex.",
+"cited": 0,
+"parent_cited": 5
+},
+"TCS 21.0d": {
+"text": "Do not use the Dummy Minefields found in earlier TCS games.",
+"cited": 0,
+"parent_cited": 5
+},
+"TCS 21.3a": {
+"text": "Only non-Paralyzed, non-Suppressed, Dismounted Infantry units can breach Minefields. Such a unit must begin the phase in or adjacent to the Minefield hex. It may be in either Move Mode or Fire Mode. If a unit in Fire Mode attempts a breach, it may not conduct an SFA or move during its Action Phase.",
+"cited": 1,
+"parent_cited": 7
+},
+"TCS 21.3b": {
+"text": "To breach a Minefield, the owning player must declare the breach attempt and move the unit, in its current Mode, into the Minefield hex (if it is not already there). Minefields can be used to inhibit enemy movement into an area or to channel the enemy into a kill zone.",
+"cited": 1,
+"parent_cited": 7
+},
+"TCS 21.0a": {
+"text": "Once emplaced, Minefields attack both sides in the same manner. There are no “friendly” Minefields.",
+"cited": 1,
+"parent_cited": 5
+},
+"TCS 21.0b": {
+"text": "Units using Foot Movement to enter a Minefield are attacked with an Area Fire strength of 18, modified for stacking only. Roll two dice for each step using Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved.",
+"cited": 3,
+"parent_cited": 5
+},
+"TCS 21.1": {
+"text": "Laying Mines Lay mines before the game begins (if given in the scenario set-up) or whenever a Prepared Defense Op Sheet implements. When laying mines before play begins, the side that sets up first cannot place them in any hex in which enemy units can set up. When a Prepared Defense Op Sheet implements, the player can place one Minefield for every two Infantry platoons on the Op Sheet (round down). Place Minefields the instant the Op Sheet implements, anywhere within four hexes of the two platoons that generated the Minefield. The hex must also be at least five hexes away from the nearest enem",
+"cited": 10,
+"parent_cited": 10
+},
+"TCS 21.2": {
+"text": "Crossing Minefields Units pay two additional movement points to enter a Minefield hex. After they undergo any Overwatch Fire triggered by their movement and/or any Artillery attack, the Minefield attacks them as described above [21.0b], after which they may freely exit the hex. Enemy units occupying Minefield hexes may be assaulted normally, although the assaulting units must undergo an attack by the Minefield when they enter the hex.",
+"cited": 3,
+"parent_cited": 3
+},
+"TCS 21.3": {
+"text": "Breaching Breaches allow units to enter Minefield hexes without being attacked by them. Dismounted Infantry units (only) may attempt to breach a Minefield if they begin their Action Phase in or adjacent to a Minefield hex and the Minefield hex is not occupied by enemy units. Units which attempt to breach a Minefield may not move, change Mode or participate in an SFA or AT Roll. Page 25 TCS Series Rules v4.02 Note that this is a Movement-based Overwatch Trigger, even though the breaching unit may be in either Move Mode or Fire Mode. Resolve any Overwatch Fires and Artillery attacks normally.",
+"cited": 7,
+"parent_cited": 7
+},
+"TCS 21.3c": {
+"text": "If the breaching unit is still in the Minefield hex, attack the breaching unit on the 9 column of the Fire Table, applying only the stacking modifier. If the unit still occupies the Minefield hex and is not Suppressed or Paralyzed, it has successfully created a Breach. Place a Minefield Breach marker in the hex.",
+"cited": 2,
+"parent_cited": 7
+},
+"TCS 21.3d": {
+"text": "Units must pay the two additional movement points [21.2] to enter a Minefield hex even if it is breached. Units may enter a breached Minefield from any direction without being attacked by it. However, units may not use the Breach when conducting an SYR (the Minefield attacks them normally). Minefield Breaches are Bottlenecks [20.1d].",
+"cited": 2,
+"parent_cited": 7
+},
+"TCS 22.0a": {
+"text": "Only units in Move Mode that have enough MPs left to enter the target hex may attack in Assault combat.",
+"cited": 1,
+"parent_cited": 45
+},
+"TCS 22.0b": {
+"text": "Infantry, Carrier, and Vehicle units may fire in Assault combat whether in Move Mode or Fire Mode. Weapons units must be in Fire Mode to fire. Mortar units (regardless of Mode) cannot fire in Assault combat.",
+"cited": 4,
+"parent_cited": 45
+},
+"TCS 22.0c": {
+"text": "Units which become Suppressed during a round of Assault combat and which receive another Suppressed result when checking Morale in a later round of that Assault combat must either execute an SYR or lose one step from the largest unit as per 10.0f, at the owning player’s discretion. Paralyzed units which receive a Suppressed result during a round of Assault combat must conduct an SYR [losing half their steps, rounded up; see 17.4]. If Paralyzed units receive another Paralyzed result they immediately Surrender [17.6].",
+"cited": 10,
+"parent_cited": 45
+},
+"TCS 22.0d": {
+"text": "The phasing player can Assault a hex as many times as he has the units to do so. He can make these Assaults in any order with respect to other actions and fires.",
+"cited": 0,
+"parent_cited": 45
+},
+"TCS 22.0e": {
+"text": "Area Fires in Assault combat affect only enemy units. Calculate the stacking modifier for each side separately.",
+"cited": 0,
+"parent_cited": 45
+},
+"TCS 22.0f": {
+"text": "Ignore any negative shifts on the Fire Table that apply to both sides equally (such as Night, both sides Suppressed, Smoke, etc.).",
+"cited": 2,
+"parent_cited": 45
+},
+"TCS 22.0g": {
+"text": "Terrain. If both sides have negative terrain modifiers, cancel enough shifts for both sides to bring the smaller negative modifier to 0. For instance, in a Protective terrain hex the assaulting stack is in Fire Mode (-3 shift) and the defender is Dug-In (-5 shift). The smaller negative modifier is the -3 for Fire Mode, so cancel three negative shifts for both sides. There is now no shift due to terrain for fires against the assaulting stack (originally –3, now 0) and a -2 shift for fires against the defender (originally –5, now –2).",
+"cited": 1,
+"parent_cited": 45
+},
+"TCS 22.0h": {
+"text": "In Assault combat units can conduct AT Rolls, Point Fires, and Area Fires in any order desired. All Area Fires must be consolidated into one fire.",
+"cited": 2,
+"parent_cited": 45
+},
+"TCS 22.0i": {
+"text": "After resolving an Assault combat, the attacking units may conduct no further actions (movement, PFAs, SFAs). They may observe for Mortars and may fire Overwatch if eligible.",
+"cited": 0,
+"parent_cited": 45
+},
+"TCS 22.0j": {
+"text": "Unassigned units may not initiate Assaults [6.3a].",
+"cited": 0,
+"parent_cited": 45
+},
+"TCS 22.0k": {
+"text": "Vehicle units from a formation which fails its Vehicle Morale Check during Assault combat must immediately conduct an SYR. If other friendly units still remain in the hex, the Assault combat continues normally (after conducting any Overwatch Fire against the retreating unit or units).",
+"cited": 3,
+"parent_cited": 45
+},
+"TCS 23.0a": {
+"text": "Only Carriers (including any passengers) and Vehicles in Move Mode with enough MPs to both enter and exit the target hex may conduct an Overrun. Mounted Infantry units may fire in Overruns.",
+"cited": 2,
+"parent_cited": 23
+},
+"TCS 23.0b": {
+"text": "Hexes which cost the overrunning stack more than 3 MPs to enter cannot be overrun. Vehicles and Carriers may use road movement to conduct an Overrun. Units using Integrated Carriers with Wheeled or Tracked movement may conduct Overruns if desired.",
+"cited": 4,
+"parent_cited": 23
+},
+"TCS 23.0c": {
+"text": "In Overrun combat, use the terrain of the target hex for combat purposes. Terrain modifiers are used normally on the Fire Table, unlike in regular Assault combat.",
+"cited": 1,
+"parent_cited": 23
+},
+"TCS 23.0d": {
+"text": "Any number of Overruns can be conducted against a single target hex in one phase.",
+"cited": 0,
+"parent_cited": 23
+},
+"TCS 23.0e": {
+"text": "Paralyzed units may NOT fire in Overrun combat.",
+"cited": 3,
+"parent_cited": 23
+},
+"TCS 23.0f": {
+"text": "Defending units may NOT voluntarily conduct an SYR during step 2 of the Overrun in lieu of firing Final Overwatch.",
+"cited": 1,
+"parent_cited": 23
+},
+"TCS 23.0g": {
+"text": "Defending units do NOT remove any Suppressed markers.",
+"cited": 0,
+"parent_cited": 23
+},
+"TCS 23.0h": {
+"text": "After resolving an Overrun combat, the phasing player may continue to move the units which made the Overrun (if they are still able to do so) with any MPs they have remaining.",
+"cited": 2,
+"parent_cited": 23
+},
+"TCS 23.0i": {
+"text": "Exiting an Overrun hex generates a Movement-based Overwatch Trigger.",
+"cited": 1,
+"parent_cited": 23
+},
+"TCS 23.0j": {
+"text": "Units using Vehicle Movement Impulses may conduct Overruns by executing consecutive movement Impulses if they do not have enough MPs in a single Impulse [20.2c].",
+"cited": 0,
+"parent_cited": 23
+},
+"TCS 23.0k": {
+"text": "If a stack has enough MPs left, it may leave one Overrun combat and immediately conduct another Overrun in the next hex. Such an Overrun does not offer a Movement-based Overwatch Trigger.",
+"cited": 1,
+"parent_cited": 23
+},
+"TCS 23.0l": {
+"text": "Unassigned units may not initiate Overruns [6.3a].",
+"cited": 0,
+"parent_cited": 23
+},
+"TCS 24.1": {
+"text": "Carriers Carriers are units designed to transport other units. Trucks, wagons, and half-tracks are the usual Carriers. Each Carrier unit represents the number of vehicles required to make up a platoon-sized portage capacity. Carrier units have two steps when at full strength. Carriers usually have a white box around their unit type to designate their status as Carriers. Consider a unit mounted (or towed) if the Carrier’s counter is on top of it. While a passenger, a unit expends MPs in proportion to the Carrier’s MA. For example, if a Carrier with a MA of 18 MPs expends a third (6 MPs), the tr",
+"cited": 22,
+"parent_cited": 22
+},
+"TCS 24.1a": {
+"text": "All full-strength Carriers can carry up to five steps or tow up to two towable units (AT guns, On-Map Artillery, TowOnly Mortars, and Infantry Guns). Only Area target units may be carried. Carriers which have lost one step may carry three steps or tow one towable unit. Units with Integrated Carriers may not be transported by other Carriers. A Carrier unit cannot carry Area target steps and tow a gun simultaneously.",
+"cited": 3,
+"parent_cited": 22
+},
+"TCS 24.1b": {
+"text": "Mounting costs the Carrier 3 MPs and the mounting unit 1 MP. Tow-only units have an assumed MA of two MPs for this purpose. Units must be in Move Mode to mount and remain so while mounted. Suppressed or Paralyzed units cannot voluntarily mount or dismount.",
+"cited": 6,
+"parent_cited": 22
+},
+"TCS 24.1c": {
+"text": "Mounted Infantry can fire in Assault combat and Overrun. No other mounted units may fire.",
+"cited": 1,
+"parent_cited": 22
+},
+"TCS 24.1d": {
+"text": "If a Carrier unit is destroyed, automatically destroy any units it was carrying or towing. If it suffers a step loss but still survived, the owner must eliminate the corresponding number of carried steps [10.0g]. These losses do not trigger a morale check.",
+"cited": 3,
+"parent_cited": 22
+},
+"TCS 24.1e": {
+"text": "Vehicles as Carriers. Players can use tanks and other vehicles as makeshift Carriers. Each Vehicle step with a P-defense strength of three or more can carry two Area target steps. Each Vehicle step with a P-defense of two may carry one Area target step. A Vehicle with a defense strength of one may not act as a carrier. Vehicles may not tow guns. Vehicles in a stack may add their capacity together to carry multi-step units. Units carried by Vehicles are treated normally for combat, (i.e., 10.0f and 11.3e do not apply). Carried units must remain in Move Mode [24.1b]. For losses, see 10.0g.",
+"cited": 4,
+"parent_cited": 22
+},
+"TCS 24.2": {
+"text": "Integrated Carriers In more recent TCS games many units have Integrated Carriers (i.e., the transport is organic to the counter).",
+"cited": 11,
+"parent_cited": 11
+},
+"TCS 24.2a": {
+"text": "When in Move Mode, treat units with Integrated Carriers for all purposes as being carried by a notional 1-step Carrier of the appropriate target type (2-step Carrier if an Area Target with 3+ steps). Notional Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Carrier steps are treated as in 24.1d. if destroyed in combat. Notional steps are counted for stacking in the same manner as regular Carriers.",
+"cited": 1,
+"parent_cited": 11
+},
+"TCS 24.2b": {
+"text": "Units with two movement types can choose between Foot Movement and Vehicle Movement. The Foot MA is given on the counter in white and the Vehicle MA next to it (black for Wheeled, yellow for Tracked). When such units are in Fire Mode or in Move Mode using their Foot MA, they are considered to be the target type shown on their counter (i.e., either Area targets or B-0 targets); when they are in Move Mode using their Vehicle MA they are considered to be B-0 targets (jeeps, trucks, wagons, etc) if they have Wheeled MA or B-1 targets (half-tracks, Bren Carriers, etc) if they have Tracked MA.",
+"cited": 5,
+"parent_cited": 11
+},
+"TCS 24.2c": {
+"text": "When units with Foot and Vehicle MAs enter Move Mode, they must declare which type of movement they are using. Only one type of movement can be used per phase. This type remains valid for all game purposes until the units enter Fire Mode or declare a different type of movement during a succeeding Action Phase.",
+"cited": 2,
+"parent_cited": 11
+},
+"TCS 24.2d": {
+"text": "Units with Integrated Carriers expend 1/2 their movement allowance to change Mode [4.1a].",
+"cited": 2,
+"parent_cited": 11
+},
+"TCS 24.2e": {
+"text": "Non-MG Weapons Units with Integrated Carriers may only conduct an SYR if they are in Move Mode and are using Vehicle Movement.",
+"cited": 0,
+"parent_cited": 11
+},
+"TCS 24.3": {
+"text": "Mortars All Mortar units have two steps and are subject to Morale effects. They may make indirect fire attacks using other units to observe for them.",
+"cited": 12,
+"parent_cited": 12
+},
+"TCS 24.3a": {
+"text": "Mortars do not require an unblocked LOS to the target from their own hex. They must, however, have an appropriate observer from the same next-higherechelon as the Mortar itself—the same company (in the case of company mortars), same battalion (in the case of battalion mortar platoons or heavy weapons companies), or the same regiment (in the case of regimental heavy weapons companies or battalions). Suppressed and Paralyzed units cannot observe for Mortars. Mode has no effect on a unit’s ability to observe for Mortars.",
+"cited": 3,
+"parent_cited": 12
+},
+"TCS 24.3b": {
+"text": "Mortars can fire only once per Action Phase and once during the Aircraft & Artillery Phase in response to an Overwatch Trigger. Mortars without Fired markers can fire Overwatch Fires if the observer can spot the Trigger. Mortars may not fire at range zero (i.e., in Assault or Overrun combat). Page 27 TCS Series Rules v4.02",
+"cited": 3,
+"parent_cited": 12
+},
+"TCS 24.3c": {
+"text": "In lieu of an SFA, a 3”/80mm or larger Mortar can fire one Mortar Smoke or Illum marker. For Illum, choose any hex within range of the Mortar (neither LOS nor an observer is required), place an Illum marker and mark the Mortar as Fired. Smoke requires an appropriate observer and must be within range of the Mortar. Identify the target hex, mark the Mortar as Fired, and roll on the Mortar and Infantry Gun Smoke Table; if successful place a Smoke marker in the target hex. A Mortar firing Smoke or Illum generates a Fire-based Overwatch Trigger. A Mortar cannot fire Smoke or Illum in response to an",
+"cited": 3,
+"parent_cited": 12
+},
+"TCS 24.3d": {
+"text": "Mortars can move by themselves or be carried by Carriers. Large Mortars (marked as Tow Only) cannot move by themselves and must be towed.",
+"cited": 0,
+"parent_cited": 12
+},
+"TCS 24.3e": {
+"text": "Negative modifiers from the Fire Table for Artillery Attack Zone and Smoke apply both to the observer (if not the Mortar unit itself) as well as to any firing Mortar unit(s).",
+"cited": 1,
+"parent_cited": 12
+},
+"TCS 24.4": {
+"text": "Anti-Tank (AT) Guns AT Guns are B-0 targets and Pfirers with a Morale of 3. When firing Area Fires, they use one-half their Point Fire rating, rounding up. Always add all AT Gun fire first, then round.",
+"cited": 3,
+"parent_cited": 3
+},
+"TCS 24.5": {
+"text": "Infantry Guns Infantry Guns are B-0 targets and High-Trajectory A-firers with a Morale of 3.",
+"cited": 6,
+"parent_cited": 6
+},
+"TCS 24.5a": {
+"text": "In lieu of an SFA, an Infantry Gun (IG) of 100mm or larger can fire one Smoke or Illum marker (use Mortar Smoke and Illum markers to indicate IG Smoke and Illum). For Illum, choose any hex within range of the IG (LOS is not required), place an Illum marker and mark the IG as Fired. Smoke requires an appropriate LOS and must be within range of the IG. Identify the target hex, mark the IG as Fired, and roll on the Mortar and Infantry Gun Smoke Table; if successful place a Smoke marker in the target hex. An IG firing Smoke or Illum generates a Fire-based Overwatch Trigger. An IG cannot fire Smoke",
+"cited": 2,
+"parent_cited": 6
+},
+"TCS 24.5b": {
+"text": "An Infantry Gun of 100mm or larger may attack Point targets on the Artillery Point Fire Table [18.9b] in addition to making an Area Fire attack on the same hex. For each Infantry Gun of 100mm or larger firing at a hex containing Point targets, Page 28 the firing player selects one Point target to be attacked and rolls once on the Artillery Point Fire Table. For multi-step On-Map Artillery units firing as IGs [24.6b], select all guns’ Point targets before any of them fire. IGs may not attack Point targets at any range greater than 14 hexes, and suffer a -1 modifier on the Artillery Point Fire T",
+"cited": 2,
+"parent_cited": 6
+},
+"TCS 24.6a": {
+"text": "On-Map Artillery units are B-0 targets and High-Trajectory A-firers with a Morale of 6. Depending on the game, an OnMap Artillery Battery may be represented by several single-step gun counters (i.e., one gun per counter) or by one or more multi-step gun counters.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 24.6b": {
+"text": "When firing direct, On-Map Artillery units are treated as Infantry Guns and may conduct SFAs and Overwatch Fires normally. A single-step On-Map Artillery unit is handled exactly like an Infantry Gun [24.5], except that it cannot fire Smoke or Illum [24.6d]. For a multi-step gun counter, all steps in the counter must fire together with an Area Fire strength equal to the number of steps remaining multiplied by the Fire strength printed on the counter. If no ratings are provided on the counters (as in older TCS games), use the following Area Fire strengths: Less than 100mm 4 [Range 14] 100–130mm ",
+"cited": 1,
+"parent_cited": 7
+},
+"TCS 24.6c": {
+"text": "If any gun of a battery fires direct during a phase, expend a total of one Battery Fire of ammunition no matter how many (or few) guns of the battery fire or how much (or little) they fire.",
+"cited": 2,
+"parent_cited": 7
+},
+"TCS 24.6d": {
+"text": "On-Map Artillery units can only fire Smoke or Illum as part of an Artillery Mission.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 24.6e": {
+"text": "To fire a regular Artillery Mission, an On-Map Artillery Battery must have a minimum of two guns/steps remaining in play, and these guns/steps must be in Fire Mode, may not be marked with a Fired marker, and may not be Suppressed or Paralyzed. It need not be assigned to an Op Sheet to fire Artillery Missions.",
+"cited": 2,
+"parent_cited": 7
+},
+"TCS 24.6f": {
+"text": "After an On-Map Artillery Battery has fired an Artillery Mission, even a No- Shoot, mark the Battery counter (or each unit in the Battery) with a Fired marker. OnMap guns firing Artillery Missions, even No-Shoots, generate Fire-based Overwatch Triggers normally, even though Artillery fires do not occur during the normal Action Phases. Execute these Overwatch Fires after the Artillery attack has been executed. If Overwatch Fires bring the total number of non-Suppressed/non-Paralyzed steps below two, remove any Continuous Fire Barrage markers associated with the artillery battery immediately (18",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 24.7": {
+"text": "AA Guns AA Guns are marked as AA on the counter. While the majority of AA Guns are A-firers, some are P-firers, such as the German 88mm Flak. AA Guns are always Low-Trajectory firers [11.2b]. AA Guns may also affect Aircraft Sorties [25.0]. Like AT guns and Infantry Guns, AA Guns are B-0 targets with a Morale of 3.",
+"cited": 1,
+"parent_cited": 1
+},
+"TCS 25.1": {
+"text": "Sorties Conduct Sorties in the first subphase of the Aircraft & Artillery Phase. Each player (in initiative order) places all Sortie attacks at once and then executes each Sortie separately, in any order desired.",
+"cited": 4,
+"parent_cited": 4
+},
+"TCS 25.1a": {
+"text": "On any turn in which Sorties are available, the owning player uses them in the Aircraft & Artillery Phase. He picks each target hex. There is no limit to the number of Sorties which can be placed in a hex.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 25.1b": {
+"text": "Sorties use their Area Fire rating to make an Area Fire on a hex. Sortie attacks are considered spotted High-Trajectory fire and use modifiers for Terrain, Target and Stacking on the Fire Table. The Sortie’s Point ability is a die roll to kill Point targets or B-targets. These abilities cannot be combined in one Sortie. The player must announce which ability the Sortie is to use before he resolves the attack and forfeits the other ability when he does so.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 25.1c": {
+"text": "The Point Kill roll requires a roll of two dice. Pick one target and modify the roll according to the Sortie Point Fire Modifications Chart. If the modified roll is greater than or equal to the kill number, destroy the target. Any other roll has no effect. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved. Multi-Man Publishing, Inc.",
+"cited": 1,
+"parent_cited": 4
+},
+"TCS 25.1d": {
+"text": "Vehicles destroyed by Sortie attacks add to Vehicle Morale, if applicable.",
+"cited": 0,
+"parent_cited": 4
+},
+"TCS 25.1e": {
+"text": "AA Guns. The non-phasing player may commit an unfired AA Gun to defend target hexes from Sorties. Such an AA Gun must be in Fire Mode and not marked as Fired, Suppressed or Paralyzed. Declare that the AA gun is firing against the Sortie and mark it with a Fired marker. AA firing offers a single Fire-based Overwatch Trigger. Only one AA Gun may be committed to any one Sortie. AA Guns must be able to trace LOS to the hex they are defending and may fire up to their printed range (if A-firer) or their long range (if P-firer). Unassigned AA guns may conduct AA fire normally.",
+"cited": 3,
+"parent_cited": 4
+},
+"TCS 25.2": {
+"text": "Aircraft Sortie Resolution Resolve Sorties as follows: •Place all the side’s available Sorties for the turn. •For each Sortie, follow the remaining steps after placement: •Identify the Sortie to be resolved and its type. •Non-phasing player identifies any AA Gun firing. Immediately place a Fired marker on this AA Gun and resolve any Fire-based Overwatch against it. Apply the modifier on the Sortie Success Table even if the AA Gun is eliminated or suffers a morale result. • Identify an observer if desired: any friendly unit within six hexes and LOS of the target hex, in Fire Mode, and neither S",
+"cited": 3,
+"parent_cited": 3
+},
+"TCS 26.1a": {
+"text": "Weighted turns accrue at a maximum base rate of two per turn (six for Vehicle Op Sheets).",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 26.1b": {
+"text": "Night Missions must be tightly controlled by their Op Sheets. Players must use much more precise routes and other control measures.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 26.1c": {
+"text": "Visibility at night is two hexes if not otherwise indicated in the game rules.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 26.1d": {
+"text": "Each night turn represents a full hour. Battalion Morale recovery attempts occur only on even Night turns (2000, 2200, 2400, etc.).",
+"cited": 2,
+"parent_cited": 2
+},
+"TCS 26.1e": {
+"text": "Morale Checks at night suffer additional modifiers. Illum-lighted areas do not negate these.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 26.1f": {
+"text": "Area Fires, Point Fires, and AT Rolls are modified at night.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 26.1g": {
+"text": "Sorties cannot be used at night.",
+"cited": 0,
+"parent_cited": 2
+},
+"TCS 26.2": {
+"text": "Illumination (Illum) Illum rounds provide battlefield illumination.",
+"cited": 7,
+"parent_cited": 7
+},
+"TCS 26.2a": {
+"text": "Each Illum Battery Fire and each Illum Mortar or Infantry Gun shot generates one Illum marker.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 26.2b": {
+"text": "Each Artillery Illum marker generates a lighted area with a five hex radius around its location. This lighted area acts as a spot of daylight and reduces the night effects on the Fire Table, but not on the Morale Table. Mortar and Infantry Gun Illum markers have a radius of three hexes. During Dawn, Dusk, and Twilight turns, Illum markers cannot be used.",
+"cited": 2,
+"parent_cited": 7
+},
+"TCS 26.2c": {
+"text": "Remove all Artillery Illum markers on the map during each Clean Up Phase. Each player removes his own Mortar and Infantry Gun Illum markers from the previous turn at the very beginning of his Action Phase.",
+"cited": 0,
+"parent_cited": 7
+},
+"TCS 26.2d": {
+"text": "Units in an illuminated hex can spot, observe or fire at illuminated hexes at any range (subject to other rules), but can only spot, observe or fire at non-illuminated hexes if they are adjacent to them. Multi-Man Publishing, Inc. 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2020 All Rights Reserved.",
+"cited": 4,
+"parent_cited": 7
+},
+"TCS 27.1": {
+"text": "Set-Up notes 27.1a “w/i X” means set up the unit at or within X hexes of the listed hex.",
+"cited": 3,
+"parent_cited": 3
+},
+"TCS 27.1b": {
+"text": "Units can set up in any Mode and can be mounted or dismounted.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 27.1c": {
+"text": "Units can never start the game overstacked unless specifically allowed in the game rules.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 27.1d": {
+"text": "Unless noted otherwise, units start at full strength.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 27.1e": {
+"text": "Where given, spread losses as equally as possible within the listed organization. If losses are by type, eliminate the losses from that type.",
+"cited": 0,
+"parent_cited": 3
+},
+"TCS 27.1f": {
+"text": "Historical orders are for informational purposes only. The player is free to create his Op Sheets before the game begins. All Op Sheets created before the game start play implemented. Unless the scenario requires otherwise, these can be of any type. Players cannot begin the game with unimplemented Op Sheets—these must be drawn up no earlier than turn one.",
+"cited": 2,
+"parent_cited": 3
+},
+"TCS 27.2a": {
+"text": "At the beginning of a player’s Action Phase, place reinforcements next to the map adjacent to their entry area. Reinforcements enter the map by paying MPs to enter the first hex at the map’s edge and continuing from there. If there are enemy units, Artillery Attack Zones or Minefields on or adjacent to the assigned entry area hexes, then reinforcements may shift their entry area to anywhere along the map edge within 10 hexes of that assigned entry area.",
+"cited": 3,
+"parent_cited": 8
+},
+"TCS 27.2b": {
+"text": "Reinforcements may not enter the map unless they are on an Implemented Op Sheet or executing Preliminary Instructions.",
+"cited": 0,
+"parent_cited": 8
+},
+"TCS 27.2c": {
+"text": "Unless otherwise noted, all reinforcing units enter with their full movement allowances. They are not “lined up” behind each other off the map.",
+"cited": 0,
+"parent_cited": 8
+},
+"TCS 27.2d": {
+"text": "Op Sheets drawn up for reinforcements before the game are automatically implemented.",
+"cited": 0,
+"parent_cited": 8
+},
+"TCS 27.2e": {
+"text": "Reinforcements may be assigned to an implemented Op Sheet at the beginning of each game or be assigned to an Op Sheet and accumulate weighted turns normally during the course of the game. Page 29 TCS Series Rules v4.02",
+"cited": 0,
+"parent_cited": 8
+},
+"TCS 27.2f": {
+"text": "Unless otherwise noted, reinforcements do not have to enter the map on their assigned turn of entry. They may enter on a later turn. Units of a reinforcement group do not all have to enter on the same turn.",
+"cited": 4,
+"parent_cited": 8
+},
+"TCS 27.3": {
+"text": "Playing Solitaire You can easily enjoy this game series solitaire. While such playings will lack the tension of not knowing the enemy’s plan, this can be made up for by rigidly following the orders you give as intended at the time you wrote them. Playing solitaire is best using the Command system. You do not have to “forget” what the enemy is doing, etc. Play each side (orders and all) the best way you can. Or write up multiple Op Sheets for each side at the beginning and choose one set randomly. During game play, do not write Op Sheets that directly counter the other side’s intentions not yet",
+"cited": 0,
+"parent_cited": 0
+},
+"GD42 1.1": {
+"text": "Snow During the Command Phase of each full hour turn the Soviet player rolls two dice and compares the result to the snow number shown on the Day Record Track. If the number rolled is equal to or greater than the snow number, the weather is snow. On snow turns, apply the following: •Use the snow movement cost (in parentheses) on the Terrain Effects Chart. •Maximum visibility is 3 hexes. •Apply a -2 column shift on the Artillery Adjustment Table.",
+"cited": 5,
+"parent_cited": 5
+},
+"GD42 1.2a": {
+"text": "Steep Slope Steep Slopes can affect lines of sight between non-adjacent units. A Steep Slope symbol (shown on the Terrain Effects Chart) blocks LOS to and from units which are down hill of, and adjacent to, this symbol. Steep Slopes also affect movement, as shown on the Terrain Effects Chart.",
+"cited": 2,
+"parent_cited": 19
+},
+"GD42 1.2b": {
+"text": "Intermediate Contours Contour lines are marked on the map every 10 meters. Dashed lines do not affect movement but are used to determine elevation.",
+"cited": 0,
+"parent_cited": 19
+},
+"GD42 1.2c": {
+"text": "Bridges/Fords Non-Infantry units may only cross the Luchessa at bridges and fords. For bridges the following rules apply: 1) Each Action Phase, the German player may destroy one bridge that he has held since the beginning of the game and has Multi-Man Publishing, LLC 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2009 All Rights Reserved. not yet been destroyed. Mark it using one of the bridge markers provided. A player can control a bridge by occupying both hexes with a unit. It remains in his control until the opposing player fulfills the same conditions. 2) The Soviet player may r",
+"cited": 3,
+"parent_cited": 19
+},
+"GD42 1.3": {
+"text": "Consolidation During the Command Phase of any night turn, both players may consolidate the losses of any platoons, MG units or multistep Vehicle units that are stacked with or adjacent to each other. Such units must be from the same battalion, be the same type and may not be Suppressed or Paralyzed. Units not assigned to a battalion may not consolidate. Simply remove any number of steps desired from from one unit and add them to another. Any units eliminated in this fashion do NOT count towards Battalion Morale.",
+"cited": 9,
+"parent_cited": 9
+},
+"GD42 1.4a": {
+"text": "German Command Prep The German Command Prep Rating is 2 for the entire game.",
+"cited": 0,
+"parent_cited": 33
+},
+"GD42 1.4b": {
+"text": "Soviet Command Prep The Soviet Command Prep Rating is 7 or 5 for Attack Page 1 Großdeutschland '42, TCS and Movement Op Sheets (based on the formation as shown in 1.4g) and 3 for any type of defensive mission. The Soviets always use a rating of 5 for Reserve activation. Ignore all “Size” and “Staff” modifiers for Soviet Op Sheets.",
+"cited": 3,
+"parent_cited": 33
+},
+"GD42 1.4c": {
+"text": "German Higher Intent The Germans are to stop the Soviet attack in the Luchessa Valley.",
+"cited": 0,
+"parent_cited": 33
+},
+"GD42 1.4d": {
+"text": "Soviet Higher Intent The Soviets are to break through the German lines and cut the main Olenino-Smolensk road.",
+"cited": 0,
+"parent_cited": 33
+},
+"GD42 1.4e": {
+"text": "Initial Orders In all scenarios, players may draw up Op Sheets of their choice before play begins. Such Op Sheets can also be drawn up for reinforcements. All such Op Sheets are implemented before play begins. If the player waits until the game begins to issue Op Sheets to reinforcements, those reinforcements are handled according to series rule 6.13e.",
+"cited": 0,
+"parent_cited": 33
+},
+"GD42 1.4f": {
+"text": "Night Attack Restrictions Both sides suffered from the rigors of the winter weather and found it necessary to halt operations at night. The following rule, however, also reflects the uncertainty of when operations would cease. Starting with the 1700 turn, each side rolls one die during the Command Phase and compares it to their halt number shown on the Turn Record Chart. If the result is equal to or less than their halt number, all of that side's active Attack Op Sheets immediately fail. Vehicle units become unassigned and must execute their failure instructions normally. All other units must ",
+"cited": 13,
+"parent_cited": 33
+},
+"GD42 1.4g": {
+"text": "Soviet Command Restrictions Soviet Op Sheets are further restricted as follows: 1) The Soviet player is limited in the number and content of his Op Sheets. A maximum of six implemented (and six unimplemented) Op Sheets are allowed organized as follows: Sheet Prep 1 7 2 7 3 5 4 5 5 5 6 5 Must include: 1319 Rifle 114 Rifle 1 Gd Tk/49 Tk* 1 Mech 3 Mech 10 Mech *One Motorized Battalion may be attached to 1 Gd Tk/49 Tk from 1, 3 or 10 Mech. Page 2 Units from 39 Tk and 35 AT Regiment may be freely attached to any Op Sheet. 2) Soviet Op Sheets may not use Preliminary Instructions or Alternates (TCS 6",
+"cited": 6,
+"parent_cited": 33
+},
+"GD42 1.5": {
+"text": "Set Up and Reinforcement Notes",
+"cited": 36,
+"parent_cited": 36
+},
+"GD42 1.5a": {
+"text": "Order of Set Up The Soviet player always sets up first. He must draw up his Op Sheets and any pre-planned Barrages before the German player sets up. The German player sets up and draws up his Op Sheets after the Soviet player has set up. The Soviet player always has the initiative in the first Action Phase.",
+"cited": 1,
+"parent_cited": 36
+},
+"GD42 1.5b": {
+"text": "Set Up Codes 1) Losses: unit losses are designated in parentheses (#) and steps of the type indicated may be removed in any manner desired. The Infantry designation includes SMG but not MG units. Units which are eliminated in this process do NOT count towards Battalion or Vehicle Morale. Players may assign step losses in any manner desired within the given formation (this supersedes TCS rule 27.1e). 2) Sub-units: in some instances only a portion of a unit is called for and the appropriate components are designated in brackets,[#]. 3) Battalion/Vehicle Morale: all formations have a Battalion or",
+"cited": 1,
+"parent_cited": 36
+},
+"GD42 1.5c": {
+"text": "Reinforcements In a campaign game, both sides receive reinforcements per their respective Order of Arrival Table. Once received, units may enter on that or any subsequent turn through the entry area indicated on the map (this supersedes TCS rule 27.2b). Thus, reinforcements can be delayed, but they cannot shift to a different entry area. Note: Soviet units entering at entry area SW enter with only 1/3 of their Movement Points (or 1 Vehicle impulse) remaining.",
+"cited": 2,
+"parent_cited": 36
+},
+"GD42 1.5d": {
+"text": "Artillery Ammunition Each scenario lists the artillery ammunition available at start. Both sides receive ammunition at the start of the 0300 turn each day.",
+"cited": 1,
+"parent_cited": 36
+},
+"GD42 1.5e": {
+"text": "Minefields Minefields may only be utilized by the German player and may not be placed in a bridge hex. During any point in his Action Phase, the Soviet player may remove any minefields that are not within 10 hexes of a German unit. Some minefields may be available at the beginning of a scenario: if so, they will be indicated in the scenario set-up instructions. Minefields given in a scenario must be placed w/i 3 hexes of a unit to which they are assigned and must adhere to all normal set-up restrictions (i.e. they may not be set up in hexes where German units may not set-up). A maximum of 15 m",
+"cited": 18,
+"parent_cited": 36
+},
+"GD42 2.1": {
+"text": "Artillery The following batteries may be available to the German player (see scenario rules and Reinforcement Table): Battery 4-II-GD 5-II-GD 6-II-GD 7-III-GD 8-III-GD 9-III-GD 12-III-186 4 -II-120 5 -II-120 6 -II-120 3-II-253 7-II- 253 2-I-74 Guns 105mm 105mm 150mm 150mm 150mm 105mm 150mm 105mm 105mm 105mm 105mm 105mm 105mm",
+"cited": 14,
+"parent_cited": 14
+},
+"GD42 2.1a": {
+"text": "Target Reference Points The German player can substitute Target Reference Points (TRPs) when determining the distance between the spotter and the target hex for the Adjustment Table. Missions using this technique still need a regular spotter Multi-Man Publishing, LLC 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2009 All Rights Reserved. The Gamers, Inc. with a clear LOS to the target and TRP hexes as the use of TRPs merely makes a mission more accurate.",
+"cited": 6,
+"parent_cited": 14
+},
+"GD42 2.1b": {
+"text": "On-Map Artillery The Germans start with on-map batteries and may optionally move several reinforcing batteries on map to bolster the German antitank defenses. Off-map batteries are maintained in the NE and SE Off-Map Artillery holding boxes on the German Morale Chart and enter and exit through the corresponding map edges. During the German Action Phase, onmap artillery adjacent to the NE or SE map edges may exit the map into the appropriate box. Starting the next turn the artillery is available for missions. Similarly, artillery units which did not fire during the Aircraft & Artillery Phase ma",
+"cited": 5,
+"parent_cited": 14
+},
+"GD42 2.2": {
+"text": "Air Power Several times during the game the Reinforcement Table lists air units that become available to the German player. A single die is rolled to determine the total number of sorties of each type. The German player may use these sorties at a maximum rate of one per turn during subsequent clear/ daylight turns. Any unused sorties are lost as soon as the weather turns to Snow or Dusk arrives",
+"cited": 3,
+"parent_cited": 3
+},
+"GD42 2.3": {
+"text": "German Movement Restrictions The Corps level Pioneer and Construction Battalions (Pio.632 and Bau.22) worked throughout the battle to keep the main road open to supply traffic (i.e. free of snow). They were also ordered to protect the main road bridge across the Luchessa and were thus available for action if needed. These units must remain within 20 hexes of entry area SE until any of them is attacked on the Fire Table. At that point these units are freed of this restriction and may operate normally.",
+"cited": 6,
+"parent_cited": 6
+},
+"GD42 2.4": {
+"text": "Replacements In addition to the many Alarm units that were organized and sent to the front lines, the GD Division was also able to send a number of replacements to the line companies. During each 0300 turn the German player rolls two dice and receives that number of replacement steps. These may be added to any GD Infantry or MG unit on the map. In addition, roll one die and halve the result rounding up. This number of Vehicle steps may be brought back into play from the dead pile. Add or place such steps or units within 5 hexes of a Vehicle unit from its Vehicle Morale formation, but not withi",
+"cited": 3,
+"parent_cited": 3
+},
+"GD42 2.5": {
+"text": "German Radio Interception Throughout most of the war, lower level Soviet Field Commands practiced only rudimentary forms of radio discipline and the Germans were able to intercept Soviet radio traffic whenever the proper equipment and personnel were available. In the Luchessa Valley, the 9th Army had just such a unit which provided excellent data to the Großdeutschland Division. Any time a Soviet Attack Op Sheet is implemented (including pre-game), the Soviet player must inform the German player of the name of the German controlled VP Village that is the objective of the Op Sheet. He need not ",
+"cited": 14,
+"parent_cited": 14
+},
+"GD42 3.1": {
+"text": "Artillery The following battalions may be available to the Soviet player (see scenario rules and Reinforcement Table). Note: reinforcement Artillery Battalions become available when any battalion of the formation they are attached to enters play: Battalion 1-695 Art 1-376 How 2-376 How 461 Art 463 Art 464 Art 1-405 Gd 2-405 Gd Multi-Man Publishing, LLC 403 Headquarters Drive, Suite 7, Millersville MD 21108 © 2009 All Rights Reserved. Guns 76mm 122mm 122mm 76mm 76mm 76mm BM-13 BM-13 Attached to 1319th Regt. 1st Mech Bde 3rd Mech Bde 10th Mech Bde -",
+"cited": 16,
+"parent_cited": 16
+},
+"GD42 3.1a": {
+"text": "Battalion Fires All Soviet artillery fires are conducted as Battalion Fire Missions and each point of Ammo represents a Battalion Fire. When firing Smoke, each mission still generates only one Level 2 Smoke marker and each Illumination mission generates only one Illumination marker.",
+"cited": 0,
+"parent_cited": 16
+},
+"GD42 3.1b": {
+"text": "Fast Fire The Soviets may only utilize Fast Fire for pre-planned barrages (see 3.1e).",
+"cited": 1,
+"parent_cited": 16
+},
+"GD42 3.1c": {
+"text": "Katyusha Rockets The Soviet player has two Batteries of Katyusha launchers (405th Guard Mortar Battalion) and each barrage has an attack radius of 5 hexes with a fire factor of 16. When rolling against Point Targets add a -1 modifier. The rockets may only fire pre-planned barrages (see 3.1e). As they are Rocket Artillery, Katyushas may not use Continuous or Fast Fire (TCS 18.6c).",
+"cited": 0,
+"parent_cited": 16
+},
+"GD42 3.1d": {
+"text": "Spotters Control of Soviet indirect fire was limited by the general lack of radios and the resulting heavy reliance on field telephones. As such, Soviet Indirect Fire is restricted by the following: 1) Brigade and regimental artillery must utilize spotters from the unit to which they are attached (see 3.1). Exception: units of the 1st Guard Tank Brigade and the 49th Tank Brigade may spot for the 461st, 463rd or 464th Artillery Battalions 2) The 376th Howitzer Regiment and 405th Guard Mortar Battalion (Katyushas) can only fire using pre-planned barrages (3.1e).",
+"cited": 3,
+"parent_cited": 16
+},
+"GD42 3.1e": {
+"text": "Pre-planned Barrages The Soviet player may utilize pre-planned artillery barrages in order to mass the fire of his artillery. This method of fire is the only way in which the Katyusha or Fast Fire rules may be used. Pre-planned missions may be plotted for any turn desired at the start of each scenario, including the first turn. However, new missions may not be scheduled to arrive for at least six hours after the last turn of execution. No artillery working on a pre-planned mission may fire in any other way. Plotting requires the player to record the firing unit, mission start time, initial tar",
+"cited": 8,
+"parent_cited": 16
+},
+"GD42 3.2": {
+"text": "Soviet Mortars All Soviet Mortar units may only fire at targets that they themselves can spot or that can be spotted from any hex adjacent to the Mortar unit (spotters from the actual Mortar unit going out and giving hand signals). No other type of Mortar spotting is allowed.",
+"cited": 2,
+"parent_cited": 2
+},
+"GD42 3.3": {
+"text": "Air Power At several times during the game the Reinforcement Table lists air units that become available to the Soviet player. A single die is rolled to determine the total number of sorties. The Soviet player may use these sorties at a maximum rate of one per turn during subsequent clear/daylight turns. Any unused sorties are lost as soon as the weather turns to snow or dusk arrives.",
+"cited": 2,
+"parent_cited": 2
+},
+"GD42 3.4": {
+"text": "Soviet Tank Restrictions Several operational limits are imposed on Soviet tanks due to their general lack of flexibility (primarily their lack of communications equipment).",
+"cited": 8,
+"parent_cited": 8
+},
+"GD42 3.4a": {
+"text": "Fire Restriction. Soviet vehicles cannot combine to make a single SFA or PFA unless stacked in the same hex.",
+"cited": 4,
+"parent_cited": 8
+},
+"GD42 3.4b": {
+"text": "Impulses. Soviet vehicles may not execute Fire Impulses and Movement Impulses in the same Action Phase. They may only conduct one kind of Impulse a turn.",
+"cited": 3,
+"parent_cited": 8
+},
+"GD42 3.5": {
+"text": "Soviet Tanks as Carriers The 1319th Rifle Regiment and 114th Rifle Brigade may not utilize Vehicles as Carriers (TCS 24.1e). Page 4",
+"cited": 2,
+"parent_cited": 2
+},
+"GD42 3.6": {
+"text": "Soviet Commissars Soviet Infantry and MG units that receive a Suppression result may choose to lose a step (one per stack) and ignore the suppression. This option may only be used once in a single phase for a given stack. Note: this can be useful in breaching minefields...",
+"cited": 3,
+"parent_cited": 3
+},
+"GD42 3.7": {
+"text": "The Soviet Southern Flank The Soviet 238th Rifle Division located south of the 3rd Mech Corps was very slow in matching the eastward movements of the attack. For this reason the Soviet player must keep the 3rd Mechanized Brigade south of the Luchessa at all times and the 10th Mechanized Brigade may not cross the river west of N33.01.",
+"cited": 2,
+"parent_cited": 2
+},
+"GD42 3.8": {
+"text": "Replacements Each day on the 0300 turn during the Command Phase the Soviet player rolls three dice and receives that number of steps as replacements (actually stragglers and reorganized troops.) These may be added to any Infantry or MG unit. Also roll one die for recovered vehicles: that number of Vehicle steps may be added to any multi-step vehicle counters (i.e. tanks) with step losses.",
+"cited": 2,
+"parent_cited": 2
+},
+"GD42 4.0": {
+"text": "Scenarios The first three scenarios represent the initial Soviet attack and are great standalone games while also training players how to conduct the initial assault for the Campaign Game. The Campaign Games can be started on Nov. 29-Dec. 1 and ended on any day up to Dec. 4. To determine a winner, the Soviet player adds up his Victory Points from the map at the end of the 1600 turn and compares this total to the Victory levels below. Victory Levels: German Soviet Day Mjr Mnr Drw Mnr Mjr 29 No 0-2 3-4 5 6-7 8+ 30 No 0-4 5-6 7 8-10 11+ 1 Dec 0-10 11-14 15 16-19 20+ 2 Dec 0-13 14-17 18 19-22 23+ ",
+"cited": 7,
+"parent_cited": 7
+},
+"GD42 4.1": {
+"text": "The Center Gives Ground This scenario covers the first Soviet thrust to the Bogoroditskoe Bridge and the tenacious German defense that stopped them short of the objective. First Turn: 0700, 29 Nov Last Turn: 1500, 29 Nov (23 turns) Map Area: West Map north of xx.16 Soviet Information: Set up: on or west of line W15.24–W15.28: • 1Gd TB on or west of W09.xx, south of the Luchessa River: • 49 TB entering per the Reinforcement Table: • 3 MB [2 Co, 16 TR + 452 Mot] Artillery: •463 Art (no pre-plot) •1-405 Rkt (w/barrage pre-plot) •1-376 How (w/barrage pre-plot) Ammunition: • 76mm: 15xHE, 5xSmk, 1xI",
+"cited": 17,
+"parent_cited": 17
+},
+"GD42 4.2": {
+"text": "Attack South in the This scenario covers the defense of the Karskaya strongpoint. First Turn: 0700, 29 Nov Last Turn: 1200, 29 Nov (16 turns) Map Area: West Map south of xx.17 Soviet Information: Set up: w/i 2 of W02.14: • 3 MB [1 Co, 16 TR + 451 Mot] entering per Reinforcement Table: • 3 MB [3 Co, 16 TR + 453 Mot] (Note: These units only have 1/3 their normal movement allowance the turn they enter; vehicles can use only 1 Vehicle Impulse). Artillery: • 463 Art (no pre-plot) • 2-405 Rkt (w/ barrage pre-plot) • 2-376 How (w/ barrage pre-plot) Ammunition: • 76mm: 15xHE, 5xSmk, 1xIll • 122mm: 3xH",
+"cited": 7,
+"parent_cited": 7
+},
+"GD42 4.3": {
+"text": "First Assault This scenario combines scenarios 4.1 and 4.2 into a nice 1-map scenario depicting the first day of combat. First Turn: 0700, 29 Nov Last Turn: 1600, 29 Nov (24 turns) Map Area: West Map Soviet Information: Set up: • combine 4.1 and 4.2 Reinforcements: As per Scenarios 4.1 and 4.2. Artillery: •463 Art (no pre-plot) •1-405 Rkt (w/barrage pre-plot) •2-405 Rkt (w/barrage pre-plot) •1-376 How (w/barrage pre-plot) •2-376 How (w/barrage pre-plot) Ammunition: • 76mm: 30xHE, 10xSmk, 2xIll • 122mm: 6xHE • Katyusha: 6xBarrages Orders: • Take Vasil'tsova and Karskaya. German Information: Set",
+"cited": 10,
+"parent_cited": 10
+},
+"GD42 4.4": {
+"text": "Campaign Start 29 November This scenario provides the information needed to start the Luchessa Valley campaign on 29 Nov. First Turn: 0700, 29 Nov Last Turn: Variable Map Area: All Soviet Information: Set up: • combine 4.1 and 4.2 Reinforcements: As per German and Soviet Order of Arrival table (ignore scenario reinforcements from 4.1 and 4.2). German Information: Set up: • combine 4.1 and 4.2 and add: north of River, west of W18.xx: • Jagd.Bn 110 • 4 Minefields w/i Belikovo [W28.51]: • 2 Co, Pio.186 w/i 5 of N10.11: • I Bn, Gr.R.GD • 17 Co, Gr.R.GD • 18 Co, Gr.R.GD [2xMarder] w/i Vaskovo [N35.",
+"cited": 10,
+"parent_cited": 10
+},
+"GD42 4.5": {
+"text": "The River Line Holds This scenario covers the repeated Soviet attempts to break through between the River and the forest along the main road. First Turn: 0700, 30 Nov Last Turn: 1100, 30 Nov (13 turns) Map Area: West Map north of xx.30 Soviet Information: Set up: south of the Luchessa River: • 1Gd TB (-9xT-34s, -12xInf) • 49 TB (-9xT-34s, -8xInf) • 1 MB [1 Co, 14 TR + 445 Mot] • 1 Bn, 35AT Artillery: • 461 Art (w/ barrage pre-plot) • 1-405 Rkt (w/ barrage pre-plot) • 1-376 How (w/ barrage pre-plot) Ammunition: • 76mm: 10xHE, 5xSmk, 1xIll • 122mm: 3xHE • Katyusha: 3xBarrages Orders: • Take Vasi",
+"cited": 5,
+"parent_cited": 5
+},
+"GD42 4.6": {
+"text": "Southern Flank is Turned This scenario covers the attempt by the I/GD to establish a formal front line in the south. Ultimately they would be fighting to simply hold the River crossings. First Turn: 0700, 30 Nov Last Turn: 1500, 30 Nov (25 turns) Map Area: West Map south of xx.30 and South Map (all) Soviet Information: Set up: w/i 3 of W22.22: • 3 MB [2 Co, 16 TR + 452 Mot] (-4xT-34s, -18xInf, -2xMG) w/i 5 of Goncharova: • 3 MB [1 & 3 Co, 16 TR + 451 & 453 Mot] (-4xT-34, -6xT-70, -27xInf, -2xMG) • 2 Bn, 35AT Artillery: • 463 Art (w/ barrage pre-plot) • 2-405 Rkt (w/ barrage pre-plot) • 2-376 H",
+"cited": 9,
+"parent_cited": 9
+},
+"GD42 4.7": {
+"text": "Campaign Start 30 November This scenario provides the information needed to start the Luchessa Valley campaign on 30 Nov. First Turn: 0700, 30 Nov Last Turn: Variable Map Area: All Soviet Information: Set up: • combine as 4.5 and 4.6 and add: w/i 2 of Starukhi and/or Anosovo: • 185 Rifle Bogoroditskoe Bridge: 5 hours have been accumulated. Artillery: • 461 Art (w/ barrage pre-plot) • 463 Art (w/ barrage pre-plot) • 1-405 Rkt (w/ barrage pre-plot) • 2-405 Rkt (w/ barrage pre-plot) • 1-376 How (w/ barrage pre-plot) • 2-376 How (w/ barrage pre-plot) Ammunition: • 76mm: 30xHE, 10xSmk, 2xIll • 122m",
+"cited": 10,
+"parent_cited": 10
+},
+"GD42 4.8": {
+"text": "Storm Across the Luchessa The Soviet steamroller finally gets moving and threatens a breakthrough. First Turn: 0700, 1 Dec Last Turn: 1600, 1 Dec (26 turns) Map Area: All - except the area on the South Map that is south of the Luchessa River and east of S11.xx. Soviet Information: Set up: south of Luchessa River west of W23.xx or on road west of Starukhi: • 185 Rifle (-18xInf, -3xMG) south of Luchessa River west of S06.xx: • 1Gd TB (-12xT-34s, -18xInf) • 49 TB (-12xT-34s, -12xInf) • 1 MB [1 & 2 Co, 14 TR + 445 & 446 Mot] (-6xT-34, -30xInf, -4xMG) • 1 Bn, 35AT (-3xAT) Bogoroditskoe Bridge: Repa",
+"cited": 19,
+"parent_cited": 19
+},
+"GD42 4.9": {
+"text": "Halted in the South The Soviet 3rd Mech Brigade finally runs out of steam south of the Luchessa River. First Turn: 0700, 1 Dec Last Turn: 1600, 1 Dec (26 turns) Map Area: South Map south of the Luchessa River. Soviet Information: Set up: w/i 3 of S14.20: • 10 MB [1 Co, 17 TR + 454 Mot] • 39 TR w/i 3 of S14.05: • 3 MB [all] (-10xT-34 ,-8xT-70, -81xInf, -9xMG) • 2 Bn, 35AT (-3xAT) Artillery: • 463 Art (w/barrage pre-plot) • 2-405 Rkt (w/ barrage pre-plot) • 2-376 How (w/ barrage pre-plot) Ammunition: • 76mm: 20xHE, 5xSmk, 1xIll • 122mm: 3xHE • Katyusha: 3xBarrages Orders: • take Gorovatka and Sh",
+"cited": 10,
+"parent_cited": 10
+},
+"GD42 4.10": {
+"text": "Campaign Start – 1 December This scenario provides the information needed to start the Luchessa Valley campaign on 1 Dec. First Turn: 0700, 1 Dec Last Turn: Variable Map Area: All Soviet Information: Set up: • combine 4.8 and 4.9. German Information: Set up: • combine 4.8 and 4.9 and add: w/i Gordeevo, Krivusha, and Aleksandrovka: • Pio.632/Bau.22 Artillery: • 4-II-GD: w/i Khudulikha • 5-II-GD: N15.13 • 6-II-GD: w/i Khudulikha • 7-III-GD: N15.11 • 8-III-GD: N57.28 • 9-III-GD: N14.16 • 4-II-120: W18.42 • 6-II-120: W35.43 • 7-III-253: N42.15 Victory Determination: •per 4.0 Page 7 Großdeutschland",
+"cited": 10,
+"parent_cited": 10
+}
+}

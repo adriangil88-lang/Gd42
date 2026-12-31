@@ -1,0 +1,109 @@
+{
+ "teaching": [
+  {
+   "title": "1. Armor Fight",
+   "start": "0800",
+   "end": "1000 (7 turns)"
+  },
+  {
+   "title": "2. Infantry Fight",
+   "start": "0800",
+   "end": "1100 (10 turns)"
+  },
+  {
+   "title": "3. Armor Overrun Assault",
+   "start": "0800",
+   "end": "0900 (4 turns)"
+  },
+  {
+   "title": "5. Minefield Assault",
+   "start": "0700",
+   "end": "1100 (13 turns)"
+  },
+  {
+   "title": "6. Jabos ! !",
+   "start": "0800",
+   "end": "0900 (4 turns)"
+  },
+  {
+   "title": null,
+   "start": "0800",
+   "end": "1000 (7 turns)"
+  }
+ ],
+ "main": [
+  {
+   "id": "M1 The Sixth of June",
+   "line": 2642,
+   "balance": "+1",
+   "first": "0640 6 June",
+   "last": "2200 6 June (47 turns)",
+   "maps": "All"
+  },
+  {
+   "id": "M2 The Landings",
+   "line": 2809,
+   "balance": "0",
+   "first": "0640 6 June",
+   "last": "1800 6 June (35 turns)",
+   "maps": "A and B, only."
+  },
+  {
+   "id": "M3 D-Day",
+   "line": 2934,
+   "balance": "+2",
+   "first": "0640 6 June",
+   "last": "1200 6 June (17 turns)",
+   "maps": "Map B, only"
+  },
+  {
+   "id": "M4 D-Day",
+   "line": 3129,
+   "balance": "+2",
+   "first": "0640 6 June",
+   "last": "1200 6 June (17 turns)",
+   "maps": "Map A, only."
+  },
+  {
+   "id": "M5 Getting Inland",
+   "line": 3298,
+   "balance": "+1",
+   "first": "1000 6 June",
+   "last": "2200 6 June (37 turns) or",
+   "maps": "All"
+  },
+  {
+   "id": "M6 The Seventh of June",
+   "line": 3525,
+   "balance": "+4",
+   "first": "0600 7 June",
+   "last": "2200 7 June (48 turns)",
+   "maps": "all"
+  },
+  {
+   "id": "M7 Night Assault",
+   "line": 3716,
+   "balance": "0",
+   "first": "2300 7 June",
+   "last": "1200 8 June (26 turns)",
+   "maps": "Map C only—in the"
+  },
+  {
+   "id": "M8 The Campaign Game",
+   "line": 3789,
+   "balance": "+1",
+   "first": "0640 6 June",
+   "last": "1200 8 June (129 turns)",
+   "maps": "all"
+  },
+  {
+   "id": "M9 Panzer Truppen",
+   "line": 3890,
+   "balance": "-1",
+   "first": "0640 6 June",
+   "last": "1200 8 June (129 turns)",
+   "maps": "all (Panzer divisions"
+  }
+ ],
+ "fuente": "pdftotext (orden de lectura) de OMH_Rules.pdf; columnas intercaladas → forces/victoria quedan en scenarios_raw.json como texto crudo, sin estructurar (LEDGER)"
+}

@@ -1,0 +1,38 @@
+[
+ {
+  "file": "web/src/engine/victory.js",
+  "line": 64,
+  "from": "false",
+  "to": "true",
+  "killed": true,
+  "by": "br_ai_oracle.js",
+  "code": "V.exitUnit = (st, map, uid) => { if (!V.canExit(st, map, uid)) return false; const u = st.units[uid]; (st.exited = st.exited || []).push({ uid, key: V.formation"
+ },
+ {
+  "file": "web/src/engine/aircraft.js",
+  "line": 39,
+  "from": "(!",
+  "to": "(",
+  "killed": true,
+  "by": "aircraft_oracle.js",
+  "code": "for (const e of st.air.sched) if (!e.done && e.date === st.day && e.time === st.turn) { e.done = true;"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 594,
+  "from": "(!",
+  "to": "(",
+  "killed": true,
+  "by": "sentence9_oracle.js",
+  "code": "if (!firers.length) return { ok: false, why: 'ningún tirador válido' };"
+ },
+ {
+  "file": "web/src/engine/status.js",
+  "line": 94,
+  "from": "(!",
+  "to": "(",
+  "killed": true,
+  "by": "losses_oracle.js",
+  "code": "if (!opts.vehicleOnly) for (const u of stack) if (['AT', 'IG', 'AA', 'Mtr', 'Art'].includes(u.group) && !carrierish(u)) { lose(st, u, u.steps); out.destroyed.pu"
+ }
+]

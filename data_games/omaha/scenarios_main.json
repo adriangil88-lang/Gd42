@@ -1,0 +1,1067 @@
+{
+ "fuente": "OMH_Rules escenarios principales (M1–M9) y plan histórico de desembarco",
+ "M1_sixth_of_june": {
+  "balance": "+1",
+  "inicio": "0640 6 Jun",
+  "fin": "2200 6 Jun",
+  "turns": 47,
+  "mapas": "todos",
+  "US": {
+   "despliegue": "procedimiento de desembarco del libro; las olas desembarcan a las horas indicadas; las fuerzas elegidas son todas las que tendrá; plan histórico o propio",
+   "artilleria": {
+    "LCT(R)": "cuatro fuegos disponibles en la turn 0640",
+    "naval": "según reglas de fuego naval",
+    "regular": "disponible al desembarcar; munición por la regla 2.9"
+   },
+   "refuerzos": "según el plan propio de olas iniciales y desembarcos de transporte posteriores",
+   "op_sheets": "sí, si el jugador quiere; ligadas a un sector de playa y redactadas antes",
+   "especiales": "reglas de líderes en vigor"
+  },
+  "alemán": {
+   "defensas_playa_liberadas": "15 PB(50), 8 PB(75), 4 PB(88) en hexes de zona fortificada, máx. uno por hex; 10 Rocket Pit, 4/1/726 y 3/1/726 en cualquier lugar a ≤10 del Shingle (lado tierra); 1/1352 a ≤10 de C28.19; 3/1352 a ≤10 de D9.27",
+   "historica_opcional": "3/1/726 a ≤10 de Colleville, 4/1/726 a ≤10 de Port en Bessin",
+   "otras_sin_liberar": "AT/1 Flak a ≤5 de C10.15; 5/3/1 Flak a ≤5 de C29.04; 4/3/1 Flak a ≤5 de D11.03; 2/916, 1xIG(75) de 13/916, Recn/916, 1xAT(75) a ≤10 de C11.33",
+   "artilleria": "1/1352 y 3/1352 disponibles al inicio; el resto por Variable Reinforcement; munición inicial 105 mm: 100 HE, 10 Smoke, 5 Illum; se añade más al liberar baterías",
+   "op_sheets": "sí",
+   "ordenes_historicas_opcionales": "las unidades de defensas de playa en defensa preparada salvo 3/1/726 y 4/1/726 en reserva con orden de contraatacar pill boxes perdidos; todas las unidades en mapa sin liberar en reserva, sin tirar compromiso hasta liberarse",
+   "tabla_variable": {
+    "2-8": "No Effect",
+    "9-10": "Company/Battery Release",
+    "11-12": "Variable Reinforcement"
+   },
+   "refuerzos": {
+    "2": "KG Meyer (915 completo, Fus/352)",
+    "3-4": "1/916",
+    "5-6": "1/352 PJ",
+    "7": "Ersatz/352",
+    "8-9": "1/915",
+    "10": "Pio/352",
+    "11": "517/30 Mob",
+    "12": "30 Mob (todo)"
+   },
+   "especial_2_916": "al usar una liberación de compañía en 2/916 (8/2/916 cuenta como una compañía) tirar un dado más: 1-3 se activa normal; 4-6 la compañía se retira del juego de inmediato (se considera que fue a combatir al desembarco de la 29.ª ID cerca de Vierville)"
+  },
+  "victoria": {
+   "Massive US": "controlar todos los hexes rojos de pueblo de mapas A y B y los pueblos Formigny, Surrain, La Chateau Rouge, La Ville, Bellefontaine; todas las brechas shingle abiertas; ninguna unidad alemana a ≤20 hexes del Shingle",
+   "Major US": "controlar todos los hexes rojos de pueblo de A y B; todas las brechas abiertas; ninguna alemana a ≤15 del Shingle al oeste de la fila B36.xx",
+   "Minor US": "controlar al menos 5 de: St. Laurent, Les Moulins, Le Bray, Colleville, Le Grande Hameau, St. Honerine des Pertes, Cabourg 2, Chateau D’Eau, Huppain; ninguna alemana a ≤10 del Shingle al oeste de B36.xx; al menos 4 brechas abiertas",
+   "Draw": "no se cumple ninguna",
+   "Minor German": "alemanes controlan al menos 5 de los pueblos de Minor US",
+   "Major German": "al menos 6 de ellos y no más de 3 brechas abiertas",
+   "Massive German": "ninguna tropa US al sur del Shingle"
+  },
+  "shifts": {
+   "1 a favor alemán": "110 a 199 unidades US eliminadas",
+   "2 a favor alemán": "200 o más"
+  }
+ },
+ "M2_landings": {
+  "balance": "0",
+  "inicio": "0640 6 Jun",
+  "fin": "1800 6 Jun",
+  "turns": 35,
+  "mapas": "A y B solamente",
+  "US": "ver M1; fuerzas de la 1.ª ID; lanchas por ola como en M1 (no colocar fuerzas en cajas de playa del mapa A para que dispersen al mapa: no ocurrirá salvo variante histórica)",
+  "variante_historica": "desplegar las fuerzas de Fox Green; tirar dispersión también para unidades de Easy Red (fuera del mapa) por si aterrizan dentro; las que lo hagan se dispersan como otras y siguen en juego; las que derivan fuera del mapa B se retiran",
+  "alemán": {
+   "defensas": "como M1 sin las «Other units (not yet released)»",
+   "artilleria": "como M1 sin rondas Illum",
+   "tabla_variable": {
+    "2-9": "No Effect",
+    "9-10": "Table 1",
+    "11-12": "Table 2"
+   },
+   "tabla_variable_anomalia": "el libro imprime 2-9 y 9-10 (el 9 en ambos): probable error de imprenta",
+   "table1_d6": {
+    "1-3": "una batería cualquiera puede liberarse",
+    "4": "una compañía de 2/916",
+    "5": "4/3/1 Flak",
+    "6": "sin efecto"
+   },
+   "table2_d6": {
+    "1-2": "Ersatz/352",
+    "3": "Pio/352",
+    "4": "1/352 PJ",
+    "5-6": "1/915"
+   },
+   "nota": "las unidades de estas tablas no disponibles para liberación en mapa entran como refuerzos",
+   "ordenes_historicas": "ver M1",
+   "especiales": null
+  },
+  "victoria": {
+   "Massive US": "controlar St. Laurent, Colleville, Le Bray, Chateau D’Eau, Huppain, Villers sur Port, Le Grand Hameau y Cabourg 2; ninguna alemana a ≤10 del Shingle al oeste de B36.xx; al menos 6 brechas abiertas",
+   "Major US": "controlar al menos 6 de los 8; ninguna alemana a ≤5 del Shingle al oeste de B36.xx; al menos 5 brechas abiertas",
+   "Minor US": "controlar al menos 4 de los pueblos; al menos 4 brechas abiertas y ninguna unidad alemana en o a ≤5 de las brechas contadas como abiertas",
+   "Draw": "ni alemán ni americano",
+   "Minor German": "US controla 4 o menos; no más de 3 brechas abiertas",
+   "Major German": "US controla 3 o menos; no más de 2 brechas abiertas",
+   "Massive German": "ninguna unidad US al sur del Shingle"
+  },
+  "shifts": {
+   "1 a favor alemán": "80 a 124 unidades US eliminadas",
+   "2 a favor alemán": "125 o más"
+  }
+ },
+ "M3_dday_eastern": {
+  "balance": "+2 (con plan histórico: 0)",
+  "inicio": "0640 6 Jun",
+  "fin": "1200 6 Jun",
+  "turns": 17,
+  "mapas": "solo mapa B",
+  "US": {
+   "lanchas": {
+    "LCA": [
+     6,
+     14,
+     12
+    ],
+    "Rhino": [
+     0,
+     3,
+     1
+    ],
+    "LCT": [
+     2,
+     0,
+     1
+    ],
+    "Dukw": [
+     0,
+     7,
+     6
+    ]
+   },
+   "olas": [
+    "ola 1",
+    "ola 2",
+    "ola 3"
+   ],
+   "unidades_dispersas_fuera_del_mapa_B": "se retiran y no vuelven; no cuentan como eliminadas; se ignora la deriva hacia el mapa B (ya contemplada en las asignaciones); no colocar fuerzas en cajas de playa del mapa A",
+   "variante_historica": "plan histórico de desembarco con las fuerzas de Fox Green; tirar dispersión para Easy Red",
+   "artilleria": {
+    "LCT(R)": "un fuego en la primera turn",
+    "naval": "desde 1000 una misión de destructor cada dos turns: 1000, 1040, 1120, 1200",
+    "regular": "debe llegar en las olas de asalto"
+   },
+   "refuerzos": {
+    "1000": "3 LCT",
+    "1100": "1 LCI y 2 LCT",
+    "1200": "ninguno",
+    "historica": "solo las unidades listadas como desembarcos de transporte"
+   },
+   "op_sheets": "sí, si quiere; ligadas a sector de playa y antes del juego",
+   "especiales": "reglas de líderes durante todo el escenario"
+  },
+  "alemán": {
+   "defensas_liberadas": "7 PB(50), 3 PB(75), 1 PB(88) en hex de zona fortificada, máx. uno por hex; 5 Rocket Pit, 3 PB Sqd y 4/1/726 a ≤10 del Shingle, solo lado tierra",
+   "artilleria": "3/1352 liberada; resto por Variable Reinforcement; munición 105 mm: 50 HE, 5 Smoke; más al liberar baterías",
+   "tabla_variable": {
+    "2-9": "No Effect",
+    "10": "Table 1",
+    "11-12": "Table 2"
+   },
+   "table1_d6": {
+    "1-3": "una batería",
+    "4": "una compañía de 2/916",
+    "5": "4/3/1 Flak",
+    "6": "sin efecto"
+   },
+   "table2_d6": {
+    "1-2": "Pio/352",
+    "3": "1/352 PJ",
+    "4-6": "1/915"
+   },
+   "op_sheets": "sí",
+   "ordenes_historicas": "defensa preparada salvo PB Sqd y 4/1/726 en reserva con orden de contraatacar"
+  },
+  "victoria": {
+   "Massive US": "todos los hexes rojos de pueblo controlados incluidos todo Villers sur Port y Chateau D’Eau; sacar al menos 10 pelotones de infantería o mortero por la ruta D97 o D206 con LOC; todas las brechas abiertas y ninguna alemana a ≤10 del Shingle",
+   "Major US": "controlar Le Grand Hameau, St. Honerine des Pertes y Huppain; todas las brechas abiertas; ninguna alemana a ≤10 del Shingle al oeste de 30.xx",
+   "Minor US": "controlar 2 de esos pueblos y 3 brechas abiertas; ninguna alemana a ≤10 del Shingle al oeste de 30.xx",
+   "Draw": "ninguna cumplida",
+   "Minor German": "al menos 5 unidades a ≤10 del Shingle al oeste de la fila 30.xx",
+   "Major German": "controlar 2 de los pueblos y al menos 5 unidades a ≤10 al oeste de 30.xx",
+   "Massive German": "controlar todos los pueblos y no más de una brecha abierta"
+  },
+  "shifts": {
+   "1 a favor US": "plan histórico de desembarco",
+   "1 a favor alemán": "35 a 49 unidades US eliminadas",
+   "2 a favor alemán": "50 o más"
+  }
+ },
+ "M4_dday_central": {
+  "balance": "+2",
+  "inicio": "0640 6 Jun",
+  "fin": "1200 6 Jun",
+  "turns": 17,
+  "mapas": "solo mapa A",
+  "US": {
+   "despliegue": "reglas de M3 con Dog Red, Easy Red, Easy Green y mapa A en lugar de Fox Green y mapa B",
+   "lanchas": {
+    "LCA": [
+     6,
+     15,
+     12
+    ],
+    "Rhino": [
+     0,
+     3,
+     2
+    ],
+    "LCT": [
+     2,
+     0,
+     2
+    ],
+    "Dukw": [
+     0,
+     8,
+     6
+    ]
+   },
+   "artilleria": {
+    "LCT(R)": "tres fuegos en la primera turn",
+    "naval": "desde 1020 una misión de destructor cada dos turns: 1020, 1100, 1140",
+    "regular": "ver M3"
+   },
+   "refuerzos": "como M3 salvo: 1000 → 1 LCI y 2 LCT; 1100 → 0 LCI y 3 LCT",
+   "op_sheets": "sí, si quiere",
+   "especiales": "reglas de líderes durante todo el escenario"
+  },
+  "alemán": {
+   "defensas_liberadas": "8 PB(50), 5 PB(75), 3 PB(88) en zona fortificada, máx. uno por hex; 5 Rocket Pit y 3/1/726 a ≤10 del Shingle, lado tierra",
+   "artilleria": "1/1352 liberada; munición 105 mm: 50 HE, 5 Smoke",
+   "tabla_variable": {
+    "2-9": "No Effect",
+    "10": "Table 1",
+    "11-12": "Table 2"
+   },
+   "table1_d6": {
+    "1-3": "una batería",
+    "4": "una compañía de 2/916",
+    "5": "4/3/1 Flak",
+    "6": "sin efecto"
+   },
+   "table2_d6": {
+    "1-2": "Ersatz/352",
+    "3": "1/352 PJ",
+    "4-6": "1/915"
+   },
+   "op_sheets": "sí",
+   "ordenes_historicas": "defensa preparada salvo 3/1/726 en reserva"
+  },
+  "victoria": {
+   "Massive US": "despejar el mapa A de alemanes y sacar 30 o más unidades de infantería/mortero por D208 y/o D517 con línea de comunicación",
+   "Major US": "controlar Colleville, Le Bray y St. Laurent; todas las brechas abiertas; ninguna alemana a menos de 10 hexes del Shingle",
+   "Minor US": "controlar Colleville o St. Laurent; al menos 2 brechas abiertas; no más de 10 alemanas a menos de 10 hexes del Shingle",
+   "Draw": "ninguno cumple",
+   "Minor German": "11 o más alemanas a ≤10 del Shingle y no más de 1 brecha abierta",
+   "Major German": "controlar Colleville y St. Laurent y cumplir la Minor German",
+   "Massive German": "no más de 15 unidades US de cualquier tipo al sur de la línea de obstáculos"
+  },
+  "shifts": {
+   "1 a favor alemán": "55 a 74 unidades US eliminadas",
+   "2 a favor alemán": "75 o más"
+  }
+ },
+ "M5_getting_inland": {
+  "balance": "+1",
+  "inicio": "1000 6 Jun",
+  "fin": "2200 6 Jun (37 turns) o 1200 8 Jun (119 turns, inicio alternativo de la campaña)",
+  "turns": [
+   37,
+   119
+  ],
+  "mapas": "todos",
+  "US": {
+   "regla_colocacion": "todas las unidades en el hex indicado o a ≤2 hexes",
+   "16_RCT": [
+    {
+     "unidad": "A/1/16",
+     "hex": "A30.25",
+     "detalle": "5I, CM=6"
+    },
+    {
+     "unidad": "B/1/16",
+     "hex": "A37.24",
+     "detalle": "2I, 1M, CM=3"
+    },
+    {
+     "unidad": "C/1/16",
+     "hex": "A26.26",
+     "detalle": "4I, CM=4"
+    },
+    {
+     "unidad": "D/1/16",
+     "hex": "A28.26",
+     "detalle": "2MG, 1M, 3AT, CM=8"
+    },
+    {
+     "unidad": "E/2/16",
+     "hex": "A31.26",
+     "detalle": "5I, CM=3"
+    },
+    {
+     "unidad": "F/2/16",
+     "hex": "A34.24",
+     "detalle": "6I, 1M, CM=8"
+    },
+    {
+     "unidad": "G/2/16",
+     "hex": "A30.20",
+     "detalle": "4I, CM=2"
+    },
+    {
+     "unidad": "H/2/16",
+     "hex": "A40.23",
+     "detalle": "3MG, 1M, 1AT, CM=6"
+    },
+    {
+     "unidad": "I/3/16",
+     "hex": "A34.20",
+     "detalle": "4I, 1M, CM=2"
+    },
+    {
+     "unidad": "K/3/16",
+     "hex": "A46.19",
+     "detalle": "5I, 2M, CM=2"
+    },
+    {
+     "unidad": "L/3/16",
+     "hex": "A44.20",
+     "detalle": "4I, CM=1"
+    },
+    {
+     "unidad": "M/3/16",
+     "hex": "A48.22",
+     "detalle": "4MG, 2M, 2AT, CM=10"
+    },
+    {
+     "unidad": "I&R/16",
+     "hex": "B7.24",
+     "detalle": "4I"
+    },
+    {
+     "unidad": "2x 16AT(57)",
+     "hex": "B1.24",
+     "detalle": null
+    },
+    {
+     "unidad": "3x 16AT(57)",
+     "hex": "A27.26",
+     "detalle": null
+    },
+    {
+     "unidad": "5x 16Truck",
+     "hex": "A30.26",
+     "detalle": null
+    }
+   ],
+   "116_RCT": [
+    {
+     "unidad": "E/2/116",
+     "hex": "A28.24",
+     "detalle": "5I, 2M, CM=7"
+    },
+    {
+     "unidad": "F/2/116",
+     "hex": "A17.25",
+     "detalle": "6I, 1M, CM=6"
+    },
+    {
+     "unidad": "G/2/116",
+     "hex": "A14.28",
+     "detalle": "4I, 1M, CM=4"
+    },
+    {
+     "unidad": "H/2/116",
+     "hex": "A11.29",
+     "detalle": "4MG, 2M, 2AT, CM=7"
+    },
+    {
+     "unidad": "I/3/116",
+     "hex": "A17.28",
+     "detalle": "1I, CM=1"
+    },
+    {
+     "unidad": "K/3/116",
+     "hex": "A21.27",
+     "detalle": "1I, CM=1"
+    },
+    {
+     "unidad": "L/3/116",
+     "hex": "A19.25",
+     "detalle": "2I, 1M, CM=3"
+    },
+    {
+     "unidad": "M/3/116",
+     "hex": "A23.27",
+     "detalle": "1MG, 1M, 1AT, CM=5"
+    }
+   ],
+   "18_RCT": {
+    "E/2/18": "A31.27",
+    "F/2/18": "A43.24",
+    "G/2/18": "A40.24",
+    "H/2/18": "A44.23",
+    "I&R/18": "B2.24"
+   },
+   "115_RCT": {
+    "A/1/115": "A29.27",
+    "B/1/115": "A37.25",
+    "C/1/115": "A44.24",
+    "D/1/115": "A35.25",
+    "E/2/115": "A26.27",
+    "F/2/115": "B13.24",
+    "G/2/115": "A48.23",
+    "H/2/115": "A24.27"
+   },
+   "AA": {
+    "A/197 AA": "A22.27 (3V)",
+    "B/197 AA": "A41.23 (4V)",
+    "C/197 AA": "B12.23 (3V)",
+    "A/467 AA": "A42.24 (3V)"
+   },
+   "otras": {
+    "B/635 TD": "B5.24 (2C, 4AT, 3I, CM=6)",
+    "A/81 Chem": "A46.23 (2M, 1C)",
+    "C/81 Chem": "B3.24 (1M, 1C)",
+    "7 FA Bn": "A41.24 (6 guns)",
+    "A/741 Tk Bn": "a ≤5 de A33.25 (7V)",
+    "B/741 Tk Bn": "a ≤2 de A24.26 (14V)",
+    "C/741 Tk Bn": "a ≤3 de A46.22 (13V)"
+   },
+   "lideres": "LTC Horner, LTC Hicks, BG Wyman, COL Taylor, LTC Meeks con cualquier unidad de su mando",
+   "huecos_obstaculo": [
+    "A15.24 a A21.25",
+    "A27.24 a A34.22",
+    "A43.21 a A49.30"
+   ],
+   "artilleria": {
+    "naval": "una misión por turn normal",
+    "regular": "7.º FA listo para disparar; otras baterías por desembarcos de transporte",
+    "munición": "105 mm: 30 HE, 4 Smoke, 1 Illum; más según reglas especiales US"
+   },
+   "refuerzos": "todos por desembarcos de transporte, el primero a las 1000 6 Jun; unidades y lugar de ese primer desembarco designados antes del juego",
+   "op_sheets": "ninguna",
+   "especiales": "reglas de líderes hasta las 1200 6 Jun"
+  },
+  "alemán": {
+   "defensas_liberadas": {
+    "PB(88)": [
+     "A6.25",
+     "B2.21",
+     "B45.22"
+    ],
+    "PB(75)": [
+     "A8.27",
+     "A11.24",
+     "A24.21",
+     "B8.21",
+     "B19.22"
+    ],
+    "PB(50)": [
+     "A12.26",
+     "A40.20",
+     "B4.21",
+     "B10.21",
+     "B16.21",
+     "B23.20",
+     "B31.22",
+     "B48.22"
+    ],
+    "PB Sqd": [
+     "A22.24",
+     "A27.23",
+     "A49.16"
+    ],
+    "4/1/726": "a ≤15 de B40.15",
+    "3/1/726": "a ≤5 de A39.10 (3I)",
+    "1/1352": "a ≤10 de C28.19",
+    "3/1352": "a ≤10 de D9.27"
+   },
+   "no_liberadas": {
+    "5/2/916, 6/2/916, 1xIG/13/916, 1xAT/14/916": "a ≤10 de C6.25",
+    "AT/1 Flak": "a ≤5 de C10.15 (2AT, 1C)",
+    "4/3/1 Flak": "a ≤5 de D11.03 (2 cañones)",
+    "5/3/1 Flak": "a ≤5 de C29.04 (1 cañón, 1C)"
+   },
+   "artilleria": "baterías liberadas: todas de 1/1352, todas de 3/1352, 10/1716; munición 105 mm: 50 HE, 10 Smoke, 3 Illum; 155 mm francés: 60 HE, 7 Smoke, 2 Illum; más según reglas especiales alemanas",
+   "tabla_variable": {
+    "2-8": "No Effect",
+    "9-10": "Company/Battery Release",
+    "11-12": "Variable Reinforcement"
+   },
+   "refuerzos": {
+    "2": "KG Meyer (915 completo, Fus/352)",
+    "3-4": "1/916",
+    "5-6": "1/352 PJ",
+    "7": "Ersatz/352",
+    "8-9": "1/915",
+    "10": "Pio/352",
+    "11": "517/30 Mob",
+    "12": "30 Mob (todo)"
+   },
+   "op_sheets": "sí",
+   "ordenes_historicas": "ver M1",
+   "especiales": "ver M1"
+  },
+  "victoria": "igual que M1; 95 unidades US ya eliminadas antes del juego, que cuentan para los desplazamientos de nivel alemán",
+  "alternativas": {
+   "A_extended": "todas las reglas de M5 salvo victoria: se usa la del escenario 8",
+   "B_dos_mapas": "solo mapas A y B; se ignoran los set ups de C y D; tabla variable y victoria del escenario 2; termina a las 1800 6 Jun",
+   "C_un_mapa": "solo mapa A; refuerzos y victoria del escenario 4",
+   "nota": "en todos los casos las 95 bajas US cuentan para los desplazamientos alemanes"
+  }
+ },
+ "M6_seventh_of_june": {
+  "balance": "+4",
+  "inicio": "0600 7 Jun",
+  "fin": "2200 7 Jun",
+  "turns": 48,
+  "mapas": "todos",
+  "US_parcial": {
+   "1/16": "a ≤4 de C36.35 (23I, 4M(60), 3MG, 2M(81), 3AT)",
+   "2/16 (sin G/2/16)": "a ≤3 de A37.09 (27I, 3M(60), 3MG, 1M(81), 1AT)",
+   "G/2/16": "a ≤2 de A42.02 (11I, 1M)",
+   "3/16": "a ≤4 de B7.15 (28I, 4M(60), 3MG, 2M(81), 2AT)",
+   "AT/16, I&R/16": "con cualquiera de las anteriores (4I, 6AT)",
+   "1/18": "a ≤3 de A23.11 (9I, 1M(60), 1MG)",
+   "2/18": "a ≤3 de A46.06 (11I, 2MG)",
+   "3/18": "a ≤2 de A30.08 (7I, 1MG)",
+   "1/26, I&R/26": "a ≤3 de A41.18",
+   "2/26": "a ≤2 de A30.17",
+   "3/26": "a ≤2 de A27.14",
+   "1/115": "a ≤2 de A12.08 (4I, 1M(60), 2MG)",
+   "2/115": "a ≤2 de A16.14 (5I, 1MG)",
+   "3/115": "a ≤2 de A22.16",
+   "2/116, 3/116": "a ≤5 de A14.20, en o al oeste de D517 (2/116: 34I, 5M(60), 3MG, 3M(81), 3AT; 3/116: 23I, 4M(60), 4MG, 2M(81), 3AT)",
+   "B/745": "a ≤5 de A26.15 (3V)",
+   "741 Tank Bn (sin D Co.)": "a ≤5 de A18.18 (42V)"
+  },
+  "turns_derivado": 49,
+  "turns_impreso": 48,
+  "US_parcial_cont": {
+   "Cannon/18": "a ≤5 de A29.20",
+   "62 FA Bn": "a ≤5 de A25.23 (2 cañones)",
+   "5 FA Bn": "a ≤5 de A20.20",
+   "7 FA Bn": "a ≤5 de A30.25 (6 cañones)",
+   "32 FA Bn": "a ≤5 de A18.15 (2 cañones)"
+  },
+  "US_seaward_shingle": "en cualquier sector de playa Easy Red o Fox Green, al lado mar del Shingle: 81 Chem (3M, 2C), 2x 16 Rgt Trucks, 197 AA (17V), 18 Rgt Trucks, AT & I&R, 26 Rgt Trucks, AT & Cannon Co., 745 Tank Bn (sin B/745), B/635 TD (3C, 5AT, 3I), D/741 Tank Bn, 115 Rgt AT & I&R, A/467 AA (4V)",
+  "US_artilleria": "las baterías del set up disponibles; más por futuros desembarcos de transporte; munición 105 mm: 145 HE, 30 Smoke, 10 Illum; 155 mm: 58 HE, 8 Smoke, 4 Illum; se añade más al desembarcar baterías y en la primera turn (0600) la asignación de 0600 7 Jun",
+  "US_refuerzos": "por futuros desembarcos de transporte: 4042 QM Truck Co, 33 FA Bn, 186 FA Bn, 115 Rgt Trucks y Cannon Co./115; las demás unidades no listadas se consideran destruidas",
+  "US_op_sheets": "ninguna",
+  "US_especiales": "las unidades adscritas a la 29.ª ID deben salir del mapa por el borde oeste de los mapas A o C antes de las 1200 7 Jun o EE. UU. pierde; reemplazos Overdraft a las 1200 7 Jun",
+  "alemán": {
+   "todas_liberadas": true,
+   "set_up": {
+    "AT/1 Flak (2AT, 1C), Ersatz/352": "en cualquier lugar del mapa C al oeste de la fila C30.xx",
+    "6/2/916, 1xAT/14/916, 1xIG/13/916": "a ≤3 de A5.15 (6I)",
+    "5/2/916": "a ≤5 de C6.25",
+    "2x PB Sqd": "a ≤5 de A4.25",
+    "4/1/726 y 2x PB Sqd": "a ≤5 de B19.15 (5MG)",
+    "3/1/726 y 2x PB Sqd": "a ≤3 de A41.11 o A45.12 (8I, CM=4)",
+    "2/915, 1/352 PJ": "a ≤10 de D9.33 (8I)",
+    "3/352 PJ": "a ≤10 de C28.20",
+    "5/3/1 Flak": "a ≤10 de C43.20 (1 cañón, 1C)",
+    "4/3/1 Flak": "a ≤10 de D14.30 (2 cañones)",
+    "1/1352": "a ≤10 de C28.19",
+    "3/1352": "a ≤10 de D9.27",
+    "PB(88)": "A6.25",
+    "PB(88)+PB(75)+4xPB(50)": "uno en cada hex B48.22, B45.22, B31.22, B23.22, B19.22, B16.21"
+   },
+   "artilleria": "todas las baterías disponibles; en el mapa A los TRP solo en cruces de carreteras principales (dos carreteras principales en el hex) o hexes rojos de pueblo; munición 105 mm: 100 HE, 10 Smoke; 150 mm: 50 HE, 25 Smoke; 155 mm francés: 20 HE, 5 Smoke; no habrá más",
+   "refuerzos": "tirar 2 dados cada turn horaria: con 10 o más entra un batallón de la 30.ª Mob (elige el alemán); en el segundo éxito entra además la unidad 30 Mob; cuando han entrado los tres batallones no hay más",
+   "ordenes_opcionales": "op sheet implementada para ir a un pueblo del mapa C o D y hacer defensa rápida, una por batallón; fallan automáticamente si al aproximarse el pueblo está ocupado por unidades US"
+  },
+  "victoria": {
+   "Massive US": "controlar Trevieres, Mosles, Tour en Bessin y Formigny; ninguna alemana a ≤25 hexes del Shingle en los sectores de Dog Red a Fox Green inclusive",
+   "Major US": "igual pero bastan dos pueblos",
+   "Minor US": "ninguna alemana en los mapas A y B y EE. UU. controla Formigny o tiene al menos 35 pasos de infantería al sur del río L’Aure",
+   "Draw": "ninguna",
+   "Minor German": "controlar Formigny y ninguna infantería US al sur del L’Aure",
+   "Major German": "EE. UU. no controla ninguno de sus objetivos en C y D y los alemanes tienen ≥10 unidades de infantería en A o B",
+   "Massive German": "igual que Major German con 20 unidades de infantería en A o B"
+  },
+  "shifts": {
+   "1 a favor alemán": "35 a 74 unidades US eliminadas",
+   "2 a favor alemán": "75 o más; no se cuentan las pérdidas previas al escenario"
+  }
+ },
+ "M7_night_assault": {
+  "balance": "0",
+  "inicio": "2300 7 Jun",
+  "fin": "1200 8 Jun",
+  "turns": 26,
+  "mapas": "solo mapa C, dentro de C1.35 a C20.35 a C20.15 a C1.15; la unidad forzada a salir no vuelve ni cuenta para la victoria",
+  "US": {
+   "3/26": "a ≤5 de C16.34 (5I)",
+   "B & D/1/18 (sin AT/D/1/18) (3I) y B/745 Tank Bn (5V)": "a ≤5 de C19.18",
+   "artilleria": "solo 5 FA Bn, a plena fuerza; munición 105 mm: 50 HE, 15 Smoke, 7 Illum; ninguna otra",
+   "refuerzos": null,
+   "op_sheets": "ninguna"
+  },
+  "alemán": {
+   "set_up": "1/Ersatz (3I), 5/Ersatz (2M), 2xAT(88), AT/1 Flak, 1x Truck AT/1 Flak, 5/2/916 (4I): a ≤5 de C6.25",
+   "artilleria": "1/4/352 y 2/3/1352 disponibles; called fire delay 2 para 4/352; munición 105 mm: 25 HE, 7 Smoke, 5 Illum; 150 mm: 15 HE, 5 Smoke, 1 Illum; ninguna otra",
+   "refuerzos": null,
+   "op_sheets": "sí, sin defensas preparadas",
+   "ordenes_historicas": "defensa rápida de Formigny; unidades alemanas en defensa rápida con orden de defender en el sitio"
+  },
+  "victoria": {
+   "Major US": "controlar Formigny y el hex C6.22 antes de las 0600 8 Jun",
+   "Minor US": "igual antes de las 1200 8 Jun",
+   "Draw": "ninguna",
+   "Minor German": "controlar Formigny o C6.22 al final",
+   "Major German": "solo por desplazamientos"
+  },
+  "shifts": {
+   "1 a favor US": "6 o más unidades US eliminadas",
+   "1 a favor alemán": "10 o más unidades US eliminadas"
+  }
+ },
+ "M8_campaign": {
+  "balance": "+1",
+  "inicio": "0640 6 Jun",
+  "fin": "1200 8 Jun",
+  "turns": 129,
+  "mapas": "todos",
+  "US": "mismas reglas que M1",
+  "alemán": "mismas reglas que M1",
+  "pueblos_21": {
+   "A": [
+    "Colleville sur Mer",
+    "Le Bray",
+    "St. Laurent sur Mer",
+    "St. Clair"
+   ],
+   "B": [
+    "Port en Bessin",
+    "Huppain",
+    "Villers sur Port",
+    "St. Honorine des Portes",
+    "Le Grand Hameau",
+    "Cabourg #1"
+   ],
+   "C": [
+    "Formigny",
+    "Trevieres",
+    "Surrain",
+    "La Beufrerie",
+    "Le Chateau Rouge"
+   ],
+   "D": [
+    "Mosles",
+    "Tour en Bessin",
+    "Le Calvaire",
+    "La Ville",
+    "Etreham",
+    "Belle Fontaine"
+   ]
+  },
+  "victoria": {
+   "Massive US": "controlar 19 o más pueblos; todas las brechas abiertas; ninguna alemana a ≤25 hexes del Shingle; condiciones cumplidas antes de las 0600 7 Jun",
+   "Major US": "igual con condiciones antes de las 2200 7 Jun",
+   "Minor US": "controlar 15 o más; todas las brechas abiertas; ninguna alemana a ≤25 hexes; al final del juego",
+   "Draw": "ninguna",
+   "Minor German": "controlar 9 pueblos y al menos 15 unidades alemanas a ≤15 hexes del Shingle, al final",
+   "Major German": "12 pueblos y 20 unidades a ≤15",
+   "Massive German": "15 pueblos y 30 unidades a ≤15"
+  },
+  "shifts": {
+   "1 a favor US": "54 a 107 unidades de infantería o mortero US salen por el borde sur de los mapas C y D por cualquier hex de carretera principal con línea de comunicación",
+   "2 a favor US": "108 o más",
+   "1 a favor alemán": "135 a 219 unidades US eliminadas",
+   "2 a favor alemán": "220 o más"
+  }
+ },
+ "M9_panzer_truppen": {
+  "balance": "-1",
+  "inicio": "0640 6 Jun",
+  "fin": "1200 8 Jun",
+  "turns": 129,
+  "mapas": "todos",
+  "US": "igual que M1",
+  "alemán": {
+   "set_up": "como M1 salvo: 1) quitar todas las unidades 916 (2/916 y algunas regimentales); 2) añadir, todas «yet to be released»: 1/915 a ≤10 de D34.25; 2/915 a ≤10 de C25.25; el resto del 915 a ≤10 de D14.10",
+   "artilleria": "como M1 más 1/130 Arty/Lehr (12x105mm, baterías 1,2,3) disponible para liberar sin called fire delay; al liberar una batería Lehr añadir 105 mm: 25 HE, 5 Smoke, 2 Illum",
+   "tabla_variable": {
+    "2-6": "No Effect",
+    "7-9": "Company/Battery Release",
+    "10-12": "Variable Reinforcement"
+   },
+   "refuerzos": {
+    "2-3": "Pio/352",
+    "4": "Ersatz/352",
+    "5": "352 PJ (todo)",
+    "6-7": "Fus/352",
+    "8": "2/916",
+    "9": "cualquier compañía de 901/Lehr (tropas regimentales cuentan como una compañía)",
+    "10": "cualquier compañía de 130/Lehr",
+    "11": "Recon/Lehr",
+    "12": "901/Lehr (todo lo restante) o 130/Lehr (todo lo restante), a elección alemana"
+   },
+   "op_sheets": "ver M1",
+   "ordenes_historicas": "ver M1",
+   "especiales": null
+  },
+  "victoria": "igual que M8"
+ },
+ "plan_historico_desembarco": {
+  "regla": "se colocan las unidades listadas en las cajas de playa nombradas en el turn de la ola; los grupos de lancha son las LCA listadas con la misma compañía; ya en la caja se desembarca normal",
+  "olas": {
+   "0640": {
+    "Fox Green": [
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "I/3/16"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "L/3/16"
+     },
+     {
+      "nota": "C/ 741 landing as DD’s"
+     }
+    ],
+    "Easy Red": [
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "E/2/16"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "F/2/16"
+     },
+     {
+      "n": 1,
+      "boat": "LCT",
+      "carga": "4x M4 from A/741"
+     },
+     {
+      "n": 1,
+      "boat": "LCT",
+      "carga": "4x M4 from A/741"
+     },
+     {
+      "n": 1,
+      "boat": "LCT",
+      "carga": "4x M4 from A/741"
+     },
+     {
+      "n": 1,
+      "boat": "LCT",
+      "carga": "4x M4 from A/741"
+     },
+     {
+      "nota": "B/ 741 landing as DD’s"
+     }
+    ],
+    "Easy Green": [
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "E/2/116"
+     }
+    ],
+    "Dog Red": [
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "F/2/116"
+     }
+    ]
+   },
+   "0740": {
+    "Fox Green": [
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "C/1/16"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "K/3/16"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "M/3/16"
+     },
+     {
+      "n": 3,
+      "boat": "LCA",
+      "carga": "B/635 TD (less carriers)"
+     },
+     {
+      "n": 1,
+      "boat": "Dukw",
+      "carga": "I&R/16"
+     },
+     {
+      "n": 1,
+      "boat": "Dukw",
+      "carga": "2x AT/16"
+     },
+     {
+      "n": 1,
+      "boat": "Dukw",
+      "carga": "1x AT/16"
+     },
+     {
+      "n": 1,
+      "boat": "Rhino",
+      "carga": "C/81 Chem, 2x Trucks/16"
+     },
+     {
+      "n": 1,
+      "boat": "Rhino",
+      "carga": "6x C/197 AA"
+     },
+     {
+      "n": 1,
+      "boat": "Rhino",
+      "carga": "3x C/197 AA, 3x B/197 AA"
+     }
+    ],
+    "Easy Red": [
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "A/1/16"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "B/1/16"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "D/1/16"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "G/2/16"
+     },
+     {
+      "n": 1,
+      "boat": "Dukw",
+      "carga": "3x MG-H/2/16, 1x AT-H/2/16"
+     },
+     {
+      "n": 1,
+      "boat": "Dukw",
+      "carga": "2x M(81)-H/2/16, 1x MG-H/2/16"
+     },
+     {
+      "n": 1,
+      "boat": "Dukw",
+      "carga": "2x AT-H/2/16"
+     },
+     {
+      "n": 6,
+      "boat": "Dukw",
+      "carga": "Cannon/16 (less all carriers)"
+     },
+     {
+      "n": 1,
+      "boat": "Rhino",
+      "carga": "Carriers for Can/16, 3x Trks/16"
+     },
+     {
+      "n": 1,
+      "boat": "Rhino",
+      "carga": "6x B/197 AA"
+     },
+     {
+      "n": 1,
+      "boat": "Dukw",
+      "carga": "2x AT/16"
+     },
+     {
+      "n": 1,
+      "boat": "Dukw",
+      "carga": "2x AT/16"
+     },
+     {
+      "n": 1,
+      "boat": "Dukw",
+      "carga": "2x AT/16"
+     }
+    ],
+    "Easy Green": [
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "L/3/116"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "G/2/116"
+     },
+     {
+      "n": 1,
+      "boat": "Rhino",
+      "carga": "6x A/467 AA"
+     }
+    ],
+    "Dog Red": [
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "I/3/116"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "H/2/116"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "M/3/116"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "K/3/116"
+     }
+    ]
+   },
+   "1000": {
+    "Easy Red": [
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "E/2/18"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "F/2/18"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "G/2/18"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "H/2/18"
+     },
+     {
+      "n": 1,
+      "boat": "Rhino",
+      "carga": "2x Trks/16, 4x B/635 TD Halftrks"
+     },
+     {
+      "n": 1,
+      "boat": "Rhino",
+      "carga": "Trucks/ 7 FA Bn"
+     },
+     {
+      "n": 12,
+      "boat": "Dukw",
+      "carga": "Guns/ 7 FA Bn"
+     },
+     {
+      "n": 1,
+      "boat": "LCT",
+      "carga": "5x A/197 AA"
+     },
+     {
+      "n": 1,
+      "boat": "LCT",
+      "carga": "4x A/197 AA"
+     },
+     {
+      "n": 1,
+      "boat": "LCT",
+      "carga": "A/81 Chem, I&R/18"
+     }
+    ],
+    "Easy Green": [
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "A/1/115"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "B/1/115"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "C/1/115"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "D/1/115"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "E/2/115"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "F/2/115"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "G/2/115"
+     },
+     {
+      "n": 2,
+      "boat": "LCA",
+      "carga": "H/2/115"
+     },
+     {
+      "n": 1,
+      "boat": "Rhino",
+      "carga": "3x A/467 AA"
+     }
+    ]
+   }
+  },
+  "desembarcos_de_transporte": {
+   "1000 6 Jun": "3/115",
+   "1100": "1/18, Rgt trps/115 (menos camiones y Can/115)",
+   "1200": "3/18",
+   "1300": "Rgt troops/18, 5 FA Bn",
+   "1400": "A/745 Tank Bn",
+   "1500": "62 Arm FA Bn",
+   "1600": "B/745 Tank Bn, 1 pelotón D/745",
+   "1700": "C/745 Tank Bn, 1 pelotón D/745",
+   "1800": "1/26, resto de D/745",
+   "1900": "2/26",
+   "2000": "3/26",
+   "2100": "Rgt troops/26, 32 FA Bn"
+  },
+  "7_jun": [
+   "4042 QM Truck Co",
+   "33 FA Bn",
+   "186 FA Bn",
+   "Rgt troops/115",
+   "Cannon/115",
+   "Recn/1 ID",
+   "D/741 Tank Bn"
+  ],
+  "nota_7_jun": "las unidades restantes aparecen en cualquier orden en desembarcos de transporte el 7 de junio"
+ }
+}

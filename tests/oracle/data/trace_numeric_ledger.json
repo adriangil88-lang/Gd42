@@ -1,0 +1,104 @@
+{
+ "web/src/engine/actions.js": {
+  "2@14.1g,14.1f": "«Long range: hasta el doble del alcance impreso» está en 12.1b (cita imprecisa del comentario); cubierto por point_oracle",
+  "200@22.0": "guarda de bucle (límite de seguridad), no de regla",
+  "3@9.3a": "valor verificado por otro oráculo: sentence7_oracle.js",
+  "2@12.0": "valor verificado por otro oráculo: datamut_oracle.js, fire_meta_oracle.js, mutant_oracle.js, run_oracle3.js",
+  "20@15.3a": "tope de búsqueda de distancia (A.dist con límite) — no constante de regla"
+ },
+ "web/src/engine/aircraft.js": {
+  "3@25.2": "valor de las tablas 25.2 (aviación): base 3/5/7 de Spotting/Sortie según terreno (25.2 nota), cubierto por aircraft_oracle",
+  "4@25.2": "valor de las tablas 25.2 (aviación): base 3/5/7 de Spotting/Sortie según terreno (25.2 nota), cubierto por aircraft_oracle",
+  "7@25.2": "valor de las tablas 25.2 (aviación): base 3/5/7 de Spotting/Sortie según terreno (25.2 nota), cubierto por aircraft_oracle",
+  "5@25.2": "valor de las tablas 25.2 (aviación): base 3/5/7 de Spotting/Sortie según terreno (25.2 nota), cubierto por aircraft_oracle"
+ },
+ "web/src/engine/artillery.js": {
+  "4@1.1": "−4 columnas de noche sin iluminar: valor de la tabla artillery_adjustment (18.7) cubierto por arty_oracle/datamut_oracle; el comentario cita sólo la nieve (1.1)",
+  "10@18.7a": "valor verificado por otro oráculo: sentence8_oracle.js",
+  "8@18.7a": "valor verificado por otro oráculo: sentence8_oracle.js",
+  "9@18.7a": "valor verificado por otro oráculo: sentence8_oracle.js",
+  "7@1.1": "alcance 7+/4-6 del observador: tabla artillery_adjustment (18.7); cubierto por arty_oracle/sentence8_oracle"
+ },
+ "web/src/engine/command.js": {
+  "0.5@1.4": "redondeo aritmético (round half up, 1.4): constante 0.5 de Math.floor(x+0.5), no de la regla",
+  "0.5@6.14b": "umbral/redondeo aritmético o peso heurístico (0.5), no constante de regla"
+ },
+ "web/src/engine/deploy.js": {
+  "6@5.0": "límite de apilamiento de Vehicles = 6 pasos (5.1); cubierto por stack_oracle/overstack_oracle; 5.0 sólo dice que el dueño destruye el exceso"
+ },
+ "web/src/engine/fire.js": {
+  "0.5@1.4": "redondeo aritmético (round half up, 1.4): constante 0.5 de Math.floor(x+0.5), no de la regla",
+  "19@11.0": "19 = índice de la última de las 20 columnas de la Fire Table (0..19); cubierto por tables_meta_oracle"
+ },
+ "web/src/engine/movement.js": {},
+ "web/src/engine/opsheet.js": {
+  "0.5@6.13d": "redondeo aritmético (round half up, 1.4): constante 0.5 de Math.floor(x+0.5), no de la regla",
+  "2@27.1f": "valor verificado por otro oráculo: coverage_oracle.js, initial_orders_oracle.js",
+  "9@27.1f": "valor verificado por otro oráculo: initial_orders_oracle.js",
+  "30@1.5e": "tope de búsqueda de distancia (A.dist con límite) — no constante de regla"
+ },
+ "web/src/engine/tables.js": {
+  "10@1.6": "índice/escala del RNG (d6/d66 = 6/36/10), no una constante de regla"
+ },
+ "web/src/ai/ai.js": {
+  "0.5@18.8a,18.9d,25.1e": "peso por defecto del autoaprendizaje de la IA (no es una regla)",
+  "0.3@18.8a,18.9d,25.1e": "peso por defecto del autoaprendizaje de la IA (no es una regla)",
+  "0.9@18.8a,18.9d,25.1e": "peso por defecto del autoaprendizaje de la IA (no es una regla)",
+  "6@1.5e": "índice/escala del RNG (d6/d66 = 6/36/10), no una constante de regla",
+  "0.5@1.5e": "heurística/RNG de la IA en el comentario de la regla 1.4f/1.5e (no constante de regla)",
+  "36@1.5e": "índice/escala del RNG (d6/d66 = 6/36/10), no una constante de regla",
+  "12@1.5e": "distancia de decisión de la IA (heurística aprendida/no regla)",
+  "0.5@1.4f": "heurística/RNG de la IA en el comentario de la regla 1.4f/1.5e (no constante de regla)",
+  "36@1.4f": "heurística/RNG de la IA en el comentario de la regla 1.4f/1.5e (no constante de regla)",
+  "0.8@22.0,22.0b": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.5@16.0": "umbral/redondeo aritmético o peso heurístico (0.5), no constante de regla",
+  "0.7@17.4l": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "8@24.2b": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.3@24.2b": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.95@2.0,1.0": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.05@2.0,1.0": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.5@2.0,1.0": "umbral/redondeo aritmético o peso heurístico (0.5), no constante de regla",
+  "0.95@5.0,1.0": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.05@5.0,1.0": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.5@5.0,1.0": "umbral/redondeo aritmético o peso heurístico (0.5), no constante de regla",
+  "0.95@3.6,1.0": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.02@3.6,1.0": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.5@3.6,1.0": "umbral/redondeo aritmético o peso heurístico (0.5), no constante de regla",
+  "0.25@3.6,1.0": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.9@9.2b,1.0": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.05@9.2b,1.0": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.3@9.2b,1.0": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "2@18.8a": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.15@18.8a": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "6@18.8a": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.5@18.8a": "umbral/redondeo aritmético o peso heurístico (0.5), no constante de regla",
+  "36@18.8a": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.5@18.9d": "umbral/redondeo aritmético o peso heurístico (0.5), no constante de regla",
+  "6@18.9d": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "36@18.9d": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.5@1.4": "umbral/redondeo aritmético o peso heurístico (0.5), no constante de regla",
+  "36@1.4": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "0.6@1.4": "heurística/peso/RNG de la IA (autoaprendizaje); no es constante de regla",
+  "6@1.2c": "heurística de la IA (radio de búsqueda), no regla",
+  "0.7@18.8a,18.9d,25.1e": "peso por defecto del autoaprendizaje de la IA (no es una regla)"
+ },
+ "B": {},
+ "web/src/engine/clock.js": {
+  "17@1.4f": "valor verificado por otro oráculo: night_oracle.js"
+ },
+ "web/src/engine/mines.js": {
+  "7@25.2": "valor verificado por otro oráculo: datamut_oracle.js, run_oracle2.js",
+  "5@25.2": "valor verificado por otro oráculo: datamut_oracle.js, run_oracle2.js",
+  "3@25.2": "valor verificado por otro oráculo: aircraft_oracle.js, datamut_oracle.js, run_oracle2.js"
+ },
+ "web/src/engine/status.js": {
+  "94@17.4,17.4e": "valor verificado por otro oráculo: run_oracle3.js"
+ },
+ "web/src/engine/los.js": {
+  "5@8.1h": "VERIFICADO con fuente externa (MMP TCS_Errata.pdf, «2-15 GD 42 (1 Aug 09), Terrain Chart TIF, item 2: The terrain elevations were omitted from the chart. Buildings are 5m high and Villages are 10m high»); fijado por el chequeo FUENTE-ERRATA del oráculo",
+  "10@8.1h": "VERIFICADO con fuente externa (MMP TCS_Errata.pdf, «2-15 GD 42 (1 Aug 09), Terrain Chart TIF, item 2: The terrain elevations were omitted from the chart. Buildings are 5m high and Villages are 10m high»); fijado por el chequeo FUENTE-ERRATA del oráculo"
+ },
+ "web/src/engine/state.js": {
+  "100@26.1d": "hora = hhmm/100: la paridad de la hora del turno Night (par: 1800, 2000, 2200, 2400, 0200, 0400) la verifican night2_oracle, seq_oracle y turnflow_dice_oracle"
+ }
+}

@@ -1,0 +1,2750 @@
+{
+ "_meta": {
+  "sides": "images[0] = Move side (red arrow, MA bottom-left, Defense bottom-right); images[1] = Fire side (Fire strength big, Range small, Defense bottom-right). Verified visually on all 266 unit slots.",
+  "colors": "Fire strength white=A-firer yellow=P-firer; Range black=low-trajectory white=high-trajectory; Defense white=Area(morale) yellow=Point black=B-target (printed with yellow outline on B-0/B-1); Movement white=foot black=wheeled yellow=tracked (rule 3.4)",
+  "dual_ma": "Weapons with a white foot MA plus a coloured vehicle MA beside it are Integrated Carriers (24.2b)",
+  "step_box": "Red/white box beside Defense on vehicle and on-map artillery counters = number of steps/vehicles/guns (3.3)",
+  "offmap_markers": "Bty/Bn Bad/Good: off-map artillery battery/battalion markers; numbers are the printed barrage strength on the Bad side (images[0], grey/blue) and Good side (images[1], black/dark blue). Strength meaning per 18.5a: HE doubles printed strength."
+ },
+ "n_types": 77,
+ "types": {
+  "de_inf_d2_f7": {
+   "category": "infantry",
+   "weapon_label": "Inf",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 2,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 2)"
+   },
+   "fire": {
+    "strength": 7,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 7w R 6k | DEF 2w | steps 5",
+   "key": "de_inf_d2_f7",
+   "members": [
+    "german-kg-hoernlein-i-gd-bn-1-i-gd-inf",
+    "german-kg-hoernlein-i-gd-bn-2-i-gd-inf",
+    "german-kg-hoernlein-i-gd-bn-3-i-gd-inf",
+    "german-kg-hoernlein-ii-gd-bn-6-ii-gd-inf",
+    "german-kg-hoernlein-ii-gd-bn-7-ii-gd-inf",
+    "german-kg-hoernlein-ii-gd-bn-8-ii-gd-inf"
+   ],
+   "n_members": 6,
+   "uncertain": []
+  },
+  "de_inf_d2_f7_mc": {
+   "category": "infantry",
+   "weapon_label": "Inf (motorcycle)",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 2,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 2)"
+   },
+   "fire": {
+    "strength": 7,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": "motorcycle",
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 7w R 6k | DEF 2w | steps 5",
+   "key": "de_inf_d2_f7_mc",
+   "members": [
+    "german-kg-hoernlein-iv-gd-bn-17-iv-gd-inf"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_inf_d3_f5": {
+   "category": "infantry",
+   "weapon_label": "Inf",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 5,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 5w R 6k | DEF 3w | steps 5",
+   "key": "de_inf_d3_f5",
+   "members": [
+    "german-86-inf-div-184-gren-reg-9-iii-184-inf",
+    "german-86-inf-div-184-gren-reg-10-iii-184-inf",
+    "german-86-inf-div-184-gren-reg-11-iii-184-inf",
+    "german-86-inf-div-216-gren-reg-3-iii-216-inf",
+    "german-86-inf-div-216-gren-reg-10-iii-216-inf",
+    "german-86-inf-div-216-gren-reg-11-iii-216-inf"
+   ],
+   "n_members": 6,
+   "uncertain": []
+  },
+  "de_inf_d4_f5": {
+   "category": "infantry",
+   "weapon_label": "Inf",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 4,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 4)"
+   },
+   "fire": {
+    "strength": 5,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 5w R 6k | DEF 4w | steps 5",
+   "key": "de_inf_d4_f5",
+   "members": [
+    "german-95-inf-div-278-gren-reg-9-iii-278-inf",
+    "german-95-inf-div-278-gren-reg-10-iii-278-inf",
+    "german-95-inf-div-278-gren-reg-11-iii-278-inf",
+    "german-110-inf-div-i-252-gren-bn-1-i-252-inf",
+    "german-110-inf-div-i-252-gren-bn-2-i-252-inf",
+    "german-110-inf-div-i-252-gren-bn-3-i-252-inf",
+    "german-110-inf-div-ii-252-gren-bn-7-ii-252-inf"
+   ],
+   "n_members": 7,
+   "uncertain": []
+  },
+  "de_inf_d4_f3": {
+   "category": "infantry",
+   "weapon_label": "Inf",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 4,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 4)"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 3w R 6k | DEF 4w | steps 5",
+   "key": "de_inf_d4_f3",
+   "members": [
+    "german-253-inf-div-ii-473-gren-bn-5-ii-473-inf",
+    "german-253-inf-div-ii-473-gren-bn-6-ii-473-inf",
+    "german-253-inf-div-ii-473-gren-bn-7-ii-473-inf"
+   ],
+   "n_members": 3,
+   "uncertain": []
+  },
+  "de_inf_d3_f7_mc": {
+   "category": "infantry",
+   "weapon_label": "Inf (motorcycle)",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 7,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": "motorcycle",
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 7w R 6k | DEF 3w | steps 5",
+   "key": "de_inf_d3_f7_mc",
+   "members": [
+    "german-2-pz-div-2-pz-div-krad-2-inf"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_inf_d5_f3": {
+   "category": "infantry",
+   "weapon_label": "Inf",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 5,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 5)"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 3w R 6k | DEF 5w | steps 5",
+   "key": "de_inf_d5_f3",
+   "members": [
+    "german-110-inf-div-assorted-2-jagd-110-inf"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_ski_10": {
+   "category": "infantry",
+   "weapon_label": "Ski",
+   "move": {
+    "ma": 10,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 10w | FS 3w R 6k | DEF 3w | steps 5",
+   "key": "de_ski_10",
+   "members": [
+    "german-110-inf-div-assorted-1-jagd-110-ski",
+    "german-253-inf-div-assorted-det-ski-253"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "de_eng_d2_f6": {
+   "category": "infantry",
+   "weapon_label": "Eng",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 2,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 2)"
+   },
+   "fire": {
+    "strength": 6,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 6w R 6k | DEF 2w | steps 5",
+   "key": "de_eng_d2_f6",
+   "members": [
+    "german-kg-hoernlein-assorted-1-pio-gd-eng",
+    "german-kg-hoernlein-assorted-2-pio-gd-eng"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "de_eng_d4_f3": {
+   "category": "infantry",
+   "weapon_label": "Eng",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 4,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 4)"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 3w R 6k | DEF 4w | steps 5",
+   "key": "de_eng_d4_f3",
+   "members": [
+    "german-86-inf-div-assorted-2-pio-186-eng",
+    "german-86-inf-div-assorted-3-pio-186-eng"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "de_eng_d4_f4": {
+   "category": "infantry",
+   "weapon_label": "Eng",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 4,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 4)"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 4w R 6k | DEF 4w | steps 5",
+   "key": "de_eng_d4_f4",
+   "members": [
+    "german-110-inf-div-assorted-1-pio-110-eng"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_eng_d3_f3": {
+   "category": "infantry",
+   "weapon_label": "Eng",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 3w R 6k | DEF 3w | steps 5",
+   "key": "de_eng_d3_f3",
+   "members": [
+    "german-110-inf-div-assorted-pio-jagd-110-eng",
+    "german-xxiii-korps-aok-9-xxiii-aok-9-1-pio-632-eng",
+    "german-xxiii-korps-aok-9-xxiii-aok-9-2-pio-632-eng",
+    "german-xxiii-korps-aok-9-xxiii-aok-9-3-pio-632-eng"
+   ],
+   "n_members": 4,
+   "uncertain": []
+  },
+  "de_alarm_d5_f3": {
+   "category": "infantry",
+   "weapon_label": "Alarm",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 5,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 5)"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 3w R 6k | DEF 5w | steps 5",
+   "key": "de_alarm_d5_f3",
+   "members": [
+    "german-kg-hoernlein-assorted-hq-gd-alarm"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_alarm_d5_f2": {
+   "category": "infantry",
+   "weapon_label": "Alarm",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 5,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 5)"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 2w R 6k | DEF 5w | steps 5",
+   "key": "de_alarm_d5_f2",
+   "members": [
+    "german-kg-hoernlein-assorted-mp-gd-alarm",
+    "german-253-inf-div-assorted-hq-253-alarm"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "de_alarm_d4_f5": {
+   "category": "infantry",
+   "weapon_label": "Alarm",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 4,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 4)"
+   },
+   "fire": {
+    "strength": 5,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 5w R 6k | DEF 4w | steps 5",
+   "key": "de_alarm_d4_f5",
+   "members": [
+    "german-kg-hoernlein-assorted-pzj-gd-alarm"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_alarm_d5_f4": {
+   "category": "infantry",
+   "weapon_label": "Alarm",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 5,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 5)"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 4w R 6k | DEF 5w | steps 5",
+   "key": "de_alarm_d5_f4",
+   "members": [
+    "german-kg-hoernlein-assorted-sup-gd-alarm"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_alarm_d6_f2": {
+   "category": "infantry",
+   "weapon_label": "Alarm",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 6,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 6)"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 2w R 6k | DEF 6w | steps 5",
+   "key": "de_alarm_d6_f2",
+   "members": [
+    "german-xxiii-korps-aok-9-xxiii-aok-9-hq-xxiii-alarm-inf",
+    "german-xxiii-korps-aok-9-xxiii-aok-9-sup-xxiii-alarm-inf"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "de_pow": {
+   "category": "infantry",
+   "weapon_label": "Pow",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 9,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 9)"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "w",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 3w R 4k | DEF 9w | steps 5",
+   "key": "de_pow",
+   "members": [
+    "german-xxiii-korps-aok-9-xxiii-aok-9-bau-bn-22-pow"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_mg_d2": {
+   "category": "weapon",
+   "weapon_label": "MG",
+   "move": {
+    "ma": 5,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 2,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 2)"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "w",
+    "range": 8,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 2,
+   "steps_source": "rule 3.1b/9.x MG 2 steps",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 5w | FS 2w R 8k | DEF 2w | steps 2",
+   "key": "de_mg_d2",
+   "members": [
+    "german-kg-hoernlein-i-gd-bn-1-i-gd-mg",
+    "german-kg-hoernlein-i-gd-bn-2-i-gd-mg",
+    "german-kg-hoernlein-i-gd-bn-3-i-gd-mg",
+    "german-kg-hoernlein-i-gd-bn-4-i-gd-mg",
+    "german-kg-hoernlein-ii-gd-bn-6-ii-gd-mg",
+    "german-kg-hoernlein-ii-gd-bn-7-ii-gd-mg",
+    "german-kg-hoernlein-ii-gd-bn-8-ii-gd-mg",
+    "german-kg-hoernlein-ii-gd-bn-9-ii-gd-mg"
+   ],
+   "n_members": 8,
+   "uncertain": []
+  },
+  "de_mg_d3": {
+   "category": "weapon",
+   "weapon_label": "MG",
+   "move": {
+    "ma": 5,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "w",
+    "range": 8,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 2,
+   "steps_source": "rule 3.1b/9.x MG 2 steps",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 5w | FS 2w R 8k | DEF 3w | steps 2",
+   "key": "de_mg_d3",
+   "members": [
+    "german-86-inf-div-184-gren-reg-12-iii-184-mg",
+    "german-86-inf-div-216-gren-reg-12-iii-216-mg"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "de_mg_d4": {
+   "category": "weapon",
+   "weapon_label": "MG",
+   "move": {
+    "ma": 5,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 4,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 4)"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "w",
+    "range": 8,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 2,
+   "steps_source": "rule 3.1b/9.x MG 2 steps",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 5w | FS 2w R 8k | DEF 4w | steps 2",
+   "key": "de_mg_d4",
+   "members": [
+    "german-95-inf-div-278-gren-reg-12-iii-278-mg",
+    "german-110-inf-div-i-252-gren-bn-4-i-252-mg",
+    "german-110-inf-div-ii-252-gren-bn-8-ii-252-mg",
+    "german-253-inf-div-ii-473-gren-bn-8-ii-473-mg"
+   ],
+   "n_members": 4,
+   "uncertain": []
+  },
+  "de_81mm_d2": {
+   "category": "weapon",
+   "weapon_label": "81mm",
+   "move": {
+    "ma": 4,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 2,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 2)"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "w",
+    "range": 20,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 2,
+   "steps_source": "rule 24.3 mortars 2 steps",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 4w | FS 4w R 20w | DEF 2w | steps 2",
+   "key": "de_81mm_d2",
+   "members": [
+    "german-kg-hoernlein-i-gd-bn-1-i-gd-81mm",
+    "german-kg-hoernlein-i-gd-bn-2-i-gd-81mm",
+    "german-kg-hoernlein-i-gd-bn-3-i-gd-81mm",
+    "german-kg-hoernlein-i-gd-bn-4-i-gd-81mm",
+    "german-kg-hoernlein-ii-gd-bn-6-ii-gd-81mm",
+    "german-kg-hoernlein-ii-gd-bn-7-ii-gd-81mm",
+    "german-kg-hoernlein-ii-gd-bn-8-ii-gd-81mm",
+    "german-kg-hoernlein-ii-gd-bn-9-ii-gd-81mm"
+   ],
+   "n_members": 8,
+   "uncertain": []
+  },
+  "de_81mm_d3": {
+   "category": "weapon",
+   "weapon_label": "81mm",
+   "move": {
+    "ma": 4,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "w",
+    "range": 20,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 2,
+   "steps_source": "rule 24.3 mortars 2 steps",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 4w | FS 4w R 20w | DEF 3w | steps 2",
+   "key": "de_81mm_d3",
+   "members": [
+    "german-86-inf-div-184-gren-reg-12-iii-184-81mm",
+    "german-86-inf-div-216-gren-reg-12-iii-216-81mm"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "de_81mm_d4": {
+   "category": "weapon",
+   "weapon_label": "81mm",
+   "move": {
+    "ma": 4,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 4,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 4)"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "w",
+    "range": 20,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 2,
+   "steps_source": "rule 24.3 mortars 2 steps",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 4w | FS 4w R 20w | DEF 4w | steps 2",
+   "key": "de_81mm_d4",
+   "members": [
+    "german-95-inf-div-278-gren-reg-12-iii-278-81mm",
+    "german-110-inf-div-i-252-gren-bn-4-i-252-81mm",
+    "german-110-inf-div-ii-252-gren-bn-8-ii-252-81mm",
+    "german-110-inf-div-assorted-mt-jagd-110-81mm",
+    "german-253-inf-div-ii-473-gren-bn-8-ii-473-81mm"
+   ],
+   "n_members": 5,
+   "uncertain": []
+  },
+  "de_81mm_krad": {
+   "category": "weapon",
+   "weapon_label": "81mm",
+   "move": {
+    "ma": 4,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "w",
+    "range": 20,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 2,
+   "steps_source": "rule 24.3 mortars 2 steps",
+   "icon": "motorcycle",
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 4w | FS 4w R 20w | DEF 3w | steps 2",
+   "key": "de_81mm_krad",
+   "members": [
+    "german-2-pz-div-2-pz-div-krad-2-82mm"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_mg_krad": {
+   "category": "weapon",
+   "weapon_label": "MG",
+   "move": {
+    "ma": 5,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "w",
+    "range": 8,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 2,
+   "steps_source": "rule 3.1b MG 2 steps",
+   "icon": "motorcycle",
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 5w | FS 2w R 8k | DEF 3w | steps 2",
+   "key": "de_mg_krad",
+   "members": [
+    "german-2-pz-div-2-pz-div-krad-2-mg"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_75IG_tow18": {
+   "category": "weapon",
+   "weapon_label": "75mm IG",
+   "move": {
+    "ma": 18,
+    "ma_color": "k",
+    "move_class": "wheeled"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "w",
+    "range": 14,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b IG 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 18k | FS 4w R 14w | DEF 0k | steps 1",
+   "key": "de_75IG_tow18",
+   "members": [
+    "german-kg-hoernlein-i-gd-bn-5-i-gd-75ig",
+    "german-kg-hoernlein-ii-gd-bn-10-ii-gd-75mm",
+    "german-110-inf-div-252-gren-reg-troops-13-iv-252-75mm",
+    "german-253-inf-div-473-gren-reg-troops-13-iv-473-75mm"
+   ],
+   "n_members": 4,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_150IG_trk12": {
+   "category": "weapon",
+   "weapon_label": "150mm IG",
+   "move": {
+    "ma": 12,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 8,
+    "strength_color": "w",
+    "range": 24,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b IG 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12y | FS 8w R 24w | DEF 0k | steps 1",
+   "key": "de_150IG_trk12",
+   "members": [
+    "german-kg-hoernlein-iv-gd-bn-19-iv-gd-150mm"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_50AT_tow18": {
+   "category": "weapon",
+   "weapon_label": "50mm AT",
+   "move": {
+    "ma": 18,
+    "ma_color": "k",
+    "move_class": "wheeled"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "y",
+    "range": 5,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b AT gun 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 18k | FS 3y R 5k | DEF 0k | steps 1",
+   "key": "de_50AT_tow18",
+   "members": [
+    "german-kg-hoernlein-i-gd-bn-5-i-gd-50at",
+    "german-kg-hoernlein-ii-gd-bn-10-ii-gd-50mm",
+    "german-110-inf-div-252-gren-reg-troops-14-iv-252-50mm",
+    "german-253-inf-div-473-gren-reg-troops-14-iv-473-50mm",
+    "german-253-inf-div-assorted-sa-253-50mm",
+    "german-xxiii-korps-aok-9-xxiii-aok-9-alarm-aok-9-50mm"
+   ],
+   "n_members": 6,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_50AT_tow12": {
+   "category": "weapon",
+   "weapon_label": "50mm AT",
+   "move": {
+    "ma": 12,
+    "ma_color": "k",
+    "move_class": "wheeled"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "y",
+    "range": 5,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b AT gun 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12k | FS 3y R 5k | DEF 0k | steps 1",
+   "key": "de_50AT_tow12",
+   "members": [
+    "german-86-inf-div-assorted-sa-186-50mm",
+    "german-2-pz-div-2-pz-div-krad-2-50mm"
+   ],
+   "n_members": 2,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_50AT_trk12": {
+   "category": "weapon",
+   "weapon_label": "50mm AT",
+   "move": {
+    "ma": 12,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "y",
+    "range": 5,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b AT gun 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12y | FS 3y R 5k | DEF 0k | steps 1",
+   "key": "de_50AT_trk12",
+   "members": [
+    "german-kg-hoernlein-assorted-3-pzj-gd-50mm"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_75AT_tow18": {
+   "category": "weapon",
+   "weapon_label": "75mm AT",
+   "move": {
+    "ma": 18,
+    "ma_color": "k",
+    "move_class": "wheeled"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "y",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b AT gun 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 18k | FS 4y R 6k | DEF 0k | steps 1",
+   "key": "de_75AT_tow18",
+   "members": [
+    "german-110-inf-div-252-gren-reg-troops-14-iv-252-75mm"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_75AT_tow12": {
+   "category": "weapon",
+   "weapon_label": "75mm AT",
+   "move": {
+    "ma": 12,
+    "ma_color": "k",
+    "move_class": "wheeled"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "y",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b AT gun 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12k | FS 4y R 6k | DEF 0k | steps 1",
+   "key": "de_75AT_tow12",
+   "members": [
+    "german-2-pz-div-2-pz-div-krad-2-75mm"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_75ATf_tow18": {
+   "category": "weapon",
+   "weapon_label": "75mm AT(f)",
+   "move": {
+    "ma": 18,
+    "ma_color": "k",
+    "move_class": "wheeled"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "y",
+    "range": 3,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b AT gun 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 18k | FS 3y R 3k | DEF 0k | steps 1",
+   "key": "de_75ATf_tow18",
+   "members": [
+    "german-253-inf-div-assorted-sa-253-75mm",
+    "german-xxiii-korps-aok-9-xxiii-aok-9-at-pio-632-75mm"
+   ],
+   "n_members": 2,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_762AT_tow18": {
+   "category": "weapon",
+   "weapon_label": "76.2mm AT",
+   "move": {
+    "ma": 18,
+    "ma_color": "k",
+    "move_class": "wheeled"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "y",
+    "range": 5,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b AT gun 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 18k | FS 4y R 5k | DEF 0k | steps 1",
+   "key": "de_762AT_tow18",
+   "members": [
+    "german-86-inf-div-assorted-sa-186-76-2mm"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_37AT_integ": {
+   "category": "weapon",
+   "weapon_label": "37mm AT",
+   "move": {
+    "ma_vehicle": 18,
+    "ma": 2,
+    "ma_color": "w",
+    "ma_vehicle_color": "k",
+    "move_class": "foot",
+    "vehicle_move_class": "wheeled",
+    "ma_foot": 2,
+    "dual_ma": "integrated carrier (rule 24.2b): foot MA white + vehicle MA beside it"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b 1 step; integrated carrier 24.2b",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 2w + veh 18k | FS 2y R 4k | DEF 0k | steps 1",
+   "key": "de_37AT_integ",
+   "members": [
+    "german-95-inf-div-278-gren-reg-12-iii-278-37mm",
+    "german-110-inf-div-252-gren-reg-troops-14-iv-252-37mm",
+    "german-110-inf-div-assorted-at-jagd-110-37mm"
+   ],
+   "n_members": 3,
+   "uncertain": []
+  },
+  "de_20AA_integ_wh": {
+   "category": "weapon",
+   "weapon_label": "20mm AA",
+   "move": {
+    "ma_vehicle": 18,
+    "ma": 2,
+    "ma_color": "w",
+    "ma_vehicle_color": "k",
+    "move_class": "foot",
+    "vehicle_move_class": "wheeled",
+    "ma_foot": 2,
+    "dual_ma": "integrated carrier (rule 24.2b): foot MA white + vehicle MA beside it"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 1,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b 1 step; integrated carrier 24.2b",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 2w + veh 18k | FS 1y R 4k | DEF 0k | steps 1",
+   "key": "de_20AA_integ_wh",
+   "members": [
+    "german-kg-hoernlein-iv-gd-bn-16-iv-gd-20mm",
+    "german-xxiii-korps-aok-9-xxiii-aok-9-10-ii-fla-4-20mm"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "de_20AA_integ_trk": {
+   "category": "weapon",
+   "weapon_label": "20mm AA",
+   "move": {
+    "ma_vehicle": 12,
+    "ma": 2,
+    "ma_color": "w",
+    "ma_vehicle_color": "y",
+    "move_class": "foot",
+    "vehicle_move_class": "tracked",
+    "ma_foot": 2,
+    "dual_ma": "integrated carrier (rule 24.2b): foot MA white + vehicle MA beside it"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 1,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b 1 step; integrated carrier 24.2b",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 2w + veh 12y | FS 1y R 4k | DEF 0k | steps 1",
+   "key": "de_20AA_integ_trk",
+   "members": [
+    "german-kg-hoernlein-assorted-1-fla-gd-20mm"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_88AA_trk12": {
+   "category": "weapon",
+   "weapon_label": "88mm AA",
+   "move": {
+    "ma": 12,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 5,
+    "strength_color": "y",
+    "range": 8,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b AA gun 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12y | FS 5y R 8k | DEF 0k | steps 1",
+   "key": "de_88AA_trk12",
+   "members": [
+    "german-kg-hoernlein-assorted-1-fla-gd-88mm",
+    "german-xxiii-korps-aok-9-xxiii-aok-9-fla-49-88mm"
+   ],
+   "n_members": 2,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_marderII": {
+   "category": "vehicle",
+   "weapon_label": "Marder II",
+   "move": {
+    "ma": 10,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 1,
+    "color": "y",
+    "target_class": "Point",
+    "label": "P-1"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "y",
+    "range": 5,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "no step box printed; default 1 (rule 3.3/3.1c)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 10y | FS 4y R 5k | DEF 1y | steps 1",
+   "key": "de_marderII",
+   "members": [
+    "german-kg-hoernlein-iv-gd-bn-18-iv-gd-marder-ii",
+    "german-kg-hoernlein-assorted-1-pzj-gd-marder-ii"
+   ],
+   "n_members": 2,
+   "uncertain": [
+    "steps (no box printed)"
+   ]
+  },
+  "de_stugIIIF": {
+   "category": "vehicle",
+   "weapon_label": "StuG III F",
+   "move": {
+    "ma": 15,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 2,
+    "color": "y",
+    "target_class": "Point",
+    "label": "P-2"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "y",
+    "range": 5,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "no step box printed; default 1 (rule 3.3/3.1c)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 15y | FS 4y R 5k | DEF 2y | steps 1",
+   "key": "de_stugIIIF",
+   "members": [
+    "german-kg-hoernlein-assorted-2-stug-gd",
+    "german-kg-hoernlein-assorted-3-stug-gd"
+   ],
+   "n_members": 2,
+   "uncertain": [
+    "steps (no box printed)"
+   ]
+  },
+  "de_pzIVF2": {
+   "category": "vehicle",
+   "weapon_label": "Pz IV F2",
+   "move": {
+    "ma": 15,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 2,
+    "color": "y",
+    "target_class": "Point",
+    "label": "P-2"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "y",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "no step box printed; default 1 (rule 3.3/3.1c)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 15y | FS 4y R 6k | DEF 2y | steps 1",
+   "key": "de_pzIVF2",
+   "members": [
+    "german-kg-hoernlein-assorted-3-pz-gd-pziv"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "steps (no box printed)"
+   ]
+  },
+  "de_sdkfz62": {
+   "category": "vehicle",
+   "weapon_label": "Sdkfz 6/2 (20mm AA half-track)",
+   "move": {
+    "ma": 12,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 1,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-1"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "y",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "no step box printed; default 1 (rule 3.3/3.1c)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 12y | FS 2y R 6k | DEF 1k | steps 1",
+   "key": "de_sdkfz62",
+   "members": [
+    "german-kg-hoernlein-assorted-4-fla-gd-sdkfz-6-2",
+    "german-kg-hoernlein-assorted-5-fla-gd-sdkfz-6-2"
+   ],
+   "n_members": 2,
+   "uncertain": [
+    "steps (no box printed)",
+    "category vehicle vs carrier"
+   ]
+  },
+  "de_art105_4": {
+   "category": "artillery_onmap",
+   "weapon_label": "105mm",
+   "move": {
+    "ma": 12,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 6,
+    "strength_color": "w",
+    "range": 24,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 4,
+   "steps_source": "red box printed on counter",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12y | FS 6w R 24w | DEF 0k | steps 4",
+   "key": "de_art105_4",
+   "members": [
+    "german-kg-hoernlein-assorted-4-ii-gd-art-105mm",
+    "german-kg-hoernlein-assorted-5-ii-gd-art-105mm"
+   ],
+   "n_members": 2,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_art105_3": {
+   "category": "artillery_onmap",
+   "weapon_label": "105mm",
+   "move": {
+    "ma": 12,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 6,
+    "strength_color": "w",
+    "range": 24,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 3,
+   "steps_source": "red box printed on counter",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12y | FS 6w R 24w | DEF 0k | steps 3",
+   "key": "de_art105_3",
+   "members": [
+    "german-kg-hoernlein-assorted-9-iii-gd-art-105mm",
+    "german-110-inf-div-assorted-4-ii-120-art-105mm",
+    "german-110-inf-div-assorted-5-ii-120-art-105mm",
+    "german-110-inf-div-assorted-6-ii-120-art-105mm",
+    "german-253-inf-div-assorted-3-ii-253-105mm",
+    "german-253-inf-div-assorted-7-ii-253-art-105mm"
+   ],
+   "n_members": 6,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_art105_2": {
+   "category": "artillery_onmap",
+   "weapon_label": "105mm",
+   "move": {
+    "ma": 12,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 6,
+    "strength_color": "w",
+    "range": 24,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 2,
+   "steps_source": "red box printed on counter",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12y | FS 6w R 24w | DEF 0k | steps 2",
+   "key": "de_art105_2",
+   "members": [
+    "german-2-pz-div-2-pz-div-2-i-74-pz-art-105mm"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_art150_2": {
+   "category": "artillery_onmap",
+   "weapon_label": "150mm",
+   "move": {
+    "ma": 12,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 8,
+    "strength_color": "w",
+    "range": 40,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 2,
+   "steps_source": "red box printed on counter",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12y | FS 8w R 40w | DEF 0k | steps 2",
+   "key": "de_art150_2",
+   "members": [
+    "german-kg-hoernlein-assorted-6-ii-gd-art-150mm",
+    "german-kg-hoernlein-assorted-8-iii-gd-art-150mm"
+   ],
+   "n_members": 2,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_art150_3": {
+   "category": "artillery_onmap",
+   "weapon_label": "150mm",
+   "move": {
+    "ma": 12,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 8,
+    "strength_color": "w",
+    "range": 40,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 3,
+   "steps_source": "red box printed on counter",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12y | FS 8w R 40w | DEF 0k | steps 3",
+   "key": "de_art150_3",
+   "members": [
+    "german-kg-hoernlein-assorted-7-iii-gd-art-150mm",
+    "german-86-inf-div-assorted-12-iii-186-art-150mm"
+   ],
+   "n_members": 2,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "de_bty_105": {
+   "category": "offmap_artillery_marker",
+   "weapon_label": "Battery 105mm",
+   "caliber": "105mm",
+   "strength_bad_side": 5,
+   "strength_good_side": 12,
+   "side_images": "images[0]=Bad/Bn Bad, images[1]=Good",
+   "key": "de_bty_105",
+   "members": [
+    "german-kg-hoernlein-assorted-4-ii-gd-bty-good",
+    "german-kg-hoernlein-assorted-5-ii-gd-bty-good",
+    "german-kg-hoernlein-assorted-9-iii-gd-bty-good",
+    "german-110-inf-div-assorted-4-ii-120-art-bty-good",
+    "german-110-inf-div-assorted-5-ii-120-art-bty-good",
+    "german-110-inf-div-assorted-6-ii-120-art-bty-good",
+    "german-253-inf-div-assorted-3-ii-253-art-bty-good",
+    "german-253-inf-div-assorted-7-ii-253-art-bty-good",
+    "german-2-pz-div-2-pz-div-2-i-74-pz-art-105mm-bty-good"
+   ],
+   "n_members": 9,
+   "uncertain": []
+  },
+  "de_bty_150": {
+   "category": "offmap_artillery_marker",
+   "weapon_label": "Battery 150mm",
+   "caliber": "150mm",
+   "strength_bad_side": 8,
+   "strength_good_side": 18,
+   "side_images": "images[0]=Bad/Bn Bad, images[1]=Good",
+   "key": "de_bty_150",
+   "members": [
+    "german-kg-hoernlein-assorted-6-ii-gd-bty-good",
+    "german-kg-hoernlein-assorted-7-iii-gd-bty-good",
+    "german-kg-hoernlein-assorted-8-iii-gd-bty-good",
+    "german-86-inf-div-assorted-12-iii-186-bty-good"
+   ],
+   "n_members": 4,
+   "uncertain": []
+  },
+  "de_bn_II_105_150": {
+   "category": "offmap_artillery_battalion_marker",
+   "weapon_label": "Battalion 105/150mm (GD II)",
+   "caliber": "105/150mm",
+   "strength_bad_side": 8,
+   "strength_good_side": 19,
+   "side_images": "images[0]=Bad/Bn Bad, images[1]=Good",
+   "key": "de_bn_II_105_150",
+   "members": [
+    "german-kg-hoernlein-assorted-ii-gd-bn-good"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_bn_III_105_150": {
+   "category": "offmap_artillery_battalion_marker",
+   "weapon_label": "Battalion 105/150mm (GD III)",
+   "caliber": "105/150mm",
+   "strength_bad_side": 10,
+   "strength_good_side": 22,
+   "side_images": "images[0]=Bad/Bn Bad, images[1]=Good",
+   "key": "de_bn_III_105_150",
+   "members": [
+    "german-kg-hoernlein-assorted-iii-gd-bn-good"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_bn_II_120_105": {
+   "category": "offmap_artillery_battalion_marker",
+   "weapon_label": "Battalion 105mm (120 Art II)",
+   "caliber": "105mm",
+   "strength_bad_side": 7,
+   "strength_good_side": 16,
+   "side_images": "images[0]=Bad/Bn Bad, images[1]=Good",
+   "key": "de_bn_II_120_105",
+   "members": [
+    "german-110-inf-div-assorted-ii-120-art-bn-good"
+   ],
+   "n_members": 1,
+   "uncertain": []
+  },
+  "de_ju87": {
+   "category": "aircraft",
+   "weapon_label": "Ju-87",
+   "point_kill_number": 8,
+   "area_fire": 12,
+   "note": "images[0]: yellow 8+ (Point Kill #), images[1]: white 12 (Area Fire)",
+   "key": "de_ju87",
+   "members": [
+    "german-air-air-ju-87"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "which side is Move/Fire for aircraft; meaning of yellow N+ (Point Kill number, 25.1c) and white N (Area Fire) inferred from rules 25.1b"
+   ]
+  },
+  "de_ju88": {
+   "category": "aircraft",
+   "weapon_label": "Ju-88",
+   "point_kill_number": 10,
+   "area_fire": 12,
+   "note": "images[0]: yellow 10+ (Point Kill #), images[1]: white 12 (Area Fire)",
+   "key": "de_ju88",
+   "members": [
+    "german-air-air-ju-88"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "which side is Move/Fire for aircraft; meaning of yellow N+ (Point Kill number, 25.1c) and white N (Area Fire) inferred from rules 25.1b"
+   ]
+  },
+  "su_inf_d4_f3": {
+   "category": "infantry",
+   "weapon_label": "Inf",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 4,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 4)"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 3w R 6k | DEF 4w | steps 5",
+   "key": "su_inf_d4_f3",
+   "members": [
+    "soviet-185-rifle-div-1319-r-reg-1-1-1319-inf",
+    "soviet-185-rifle-div-1319-r-reg-2-1-1319-inf",
+    "soviet-185-rifle-div-1319-r-reg-3-1-1319-inf",
+    "soviet-185-rifle-div-1319-r-reg-1-2-1319-inf",
+    "soviet-185-rifle-div-1319-r-reg-2-2-1319-inf",
+    "soviet-185-rifle-div-1319-r-reg-3-2-1319-inf",
+    "soviet-185-rifle-div-1319-r-reg-1-3-1319-inf",
+    "soviet-185-rifle-div-1319-r-reg-2-3-1319-inf",
+    "soviet-185-rifle-div-1319-r-reg-3-3-1319-inf"
+   ],
+   "n_members": 9,
+   "uncertain": []
+  },
+  "su_inf_d3_f3": {
+   "category": "infantry",
+   "weapon_label": "Inf",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 3w R 6k | DEF 3w | steps 5",
+   "key": "su_inf_d3_f3",
+   "members": [
+    "soviet-114-rifle-bde-114-r-bde-1-1-114-inf",
+    "soviet-114-rifle-bde-114-r-bde-1-2-114-inf",
+    "soviet-114-rifle-bde-114-r-bde-1-3-114-inf",
+    "soviet-114-rifle-bde-114-r-bde-2-1-114-inf",
+    "soviet-114-rifle-bde-114-r-bde-2-2-114-inf",
+    "soviet-114-rifle-bde-114-r-bde-2-3-114-inf",
+    "soviet-114-rifle-bde-114-r-bde-3-1-114-inf",
+    "soviet-114-rifle-bde-114-r-bde-3-2-114-inf",
+    "soviet-114-rifle-bde-114-r-bde-3-3-114-inf",
+    "soviet-3-mech-corps-1-mech-bde-1-445-mot-inf",
+    "soviet-3-mech-corps-1-mech-bde-2-445-mot-inf",
+    "soviet-3-mech-corps-1-mech-bde-3-445-mot-inf",
+    "soviet-3-mech-corps-1-mech-bde-1-446-mot-inf",
+    "soviet-3-mech-corps-1-mech-bde-2-446-mot-inf",
+    "soviet-3-mech-corps-1-mech-bde-3-446-mot-inf",
+    "soviet-3-mech-corps-1-mech-bde-1-447-mot-inf",
+    "soviet-3-mech-corps-1-mech-bde-2-447-mot-inf",
+    "soviet-3-mech-corps-1-mech-bde-3-447-mot-inf",
+    "soviet-3-mech-corps-3-mech-bde-1-451-mot-inf",
+    "soviet-3-mech-corps-3-mech-bde-2-451-mot-inf",
+    "soviet-3-mech-corps-3-mech-bde-3-451-mot-inf",
+    "soviet-3-mech-corps-3-mech-bde-1-452-mot-inf",
+    "soviet-3-mech-corps-3-mech-bde-2-452-mot-inf",
+    "soviet-3-mech-corps-3-mech-bde-3-452-mot-inf",
+    "soviet-3-mech-corps-3-mech-bde-1-453-mot-inf",
+    "soviet-3-mech-corps-3-mech-bde-2-453-mot-inf",
+    "soviet-3-mech-corps-3-mech-bde-3-453-mot-inf",
+    "soviet-3-mech-corps-10-mech-bde-1-454-mot-inf",
+    "soviet-3-mech-corps-10-mech-bde-2-454-mot-inf",
+    "soviet-3-mech-corps-10-mech-bde-3-454-mot-inf",
+    "soviet-3-mech-corps-10-mech-bde-1-455-mot-inf",
+    "soviet-3-mech-corps-10-mech-bde-2-455-mot-inf",
+    "soviet-3-mech-corps-10-mech-bde-3-455-mot-inf",
+    "soviet-3-mech-corps-10-mech-bde-1-456-mot-inf",
+    "soviet-3-mech-corps-10-mech-bde-2-456-mot-inf",
+    "soviet-3-mech-corps-10-mech-bde-3-456-mot-inf"
+   ],
+   "n_members": 36,
+   "uncertain": []
+  },
+  "su_inf_d3_f4": {
+   "category": "infantry",
+   "weapon_label": "Inf",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "w",
+    "range": 6,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 4w R 6k | DEF 3w | steps 5",
+   "key": "su_inf_d3_f4",
+   "members": [
+    "soviet-3-mech-corps-1-gd-tank-bde-1-9-gd-mot",
+    "soviet-3-mech-corps-1-gd-tank-bde-2-9-gd-mot",
+    "soviet-3-mech-corps-49-tk-bde-1-49-mot"
+   ],
+   "n_members": 3,
+   "uncertain": []
+  },
+  "su_smg": {
+   "category": "infantry",
+   "weapon_label": "Inf",
+   "move": {
+    "ma": 6,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 6,
+    "strength_color": "w",
+    "range": 1,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "rule 3.1a default (infantry platoon 5)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 6w | FS 6w R 1k | DEF 3w | steps 5",
+   "key": "su_smg",
+   "members": [
+    "soviet-3-mech-corps-1-gd-tank-bde-s-9-gd-mot",
+    "soviet-3-mech-corps-49-tk-bde-smg-49-mot"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "su_mg_d4": {
+   "category": "weapon",
+   "weapon_label": "MG",
+   "move": {
+    "ma": 5,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 4,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 4)"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "w",
+    "range": 8,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 2,
+   "steps_source": "rule 3.1b/9.x MG 2 steps",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 5w | FS 2w R 8k | DEF 4w | steps 2",
+   "key": "su_mg_d4",
+   "members": [
+    "soviet-185-rifle-div-1319-r-reg-mg-1-1319-mg",
+    "soviet-185-rifle-div-1319-r-reg-mg-2-1319-mg",
+    "soviet-185-rifle-div-1319-r-reg-mg-3-1319-mg"
+   ],
+   "n_members": 3,
+   "uncertain": []
+  },
+  "su_mg_d3": {
+   "category": "weapon",
+   "weapon_label": "MG",
+   "move": {
+    "ma": 5,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "w",
+    "range": 8,
+    "range_color": "k",
+    "firer_class": "A",
+    "trajectory": "low"
+   },
+   "steps": 2,
+   "steps_source": "rule 3.1b/9.x MG 2 steps",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 5w | FS 2w R 8k | DEF 3w | steps 2",
+   "key": "su_mg_d3",
+   "members": [
+    "soviet-114-rifle-bde-114-r-bde-mg-114-mg",
+    "soviet-3-mech-corps-1-mech-bde-mg-445-mot-mg",
+    "soviet-3-mech-corps-1-mech-bde-mg-446-mot-mg",
+    "soviet-3-mech-corps-1-mech-bde-mg-447-mot-mg",
+    "soviet-3-mech-corps-3-mech-bde-mg-451-mot-mg",
+    "soviet-3-mech-corps-3-mech-bde-mg-452-mot-mg",
+    "soviet-3-mech-corps-3-mech-bde-mg-453-mot-mg",
+    "soviet-3-mech-corps-10-mech-bde-mg-454-mot-mg",
+    "soviet-3-mech-corps-10-mech-bde-mg-455-mot-mg",
+    "soviet-3-mech-corps-10-mech-bde-mg-456-mot-mg"
+   ],
+   "n_members": 10,
+   "uncertain": []
+  },
+  "su_82mm": {
+   "category": "weapon",
+   "weapon_label": "82mm",
+   "move": {
+    "ma": 4,
+    "ma_color": "w",
+    "move_class": "foot"
+   },
+   "defense": {
+    "value": 3,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 3)"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "w",
+    "range": 20,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 2,
+   "steps_source": "rule 24.3 mortars 2 steps",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 4w | FS 4w R 20w | DEF 3w | steps 2",
+   "key": "su_82mm",
+   "members": [
+    "soviet-114-rifle-bde-114-r-bde-mtr-114-82mm",
+    "soviet-3-mech-corps-1-gd-tank-bde-m-9-gd-mot-82mm",
+    "soviet-3-mech-corps-49-tk-bde-mtr-49-mot-82mm",
+    "soviet-3-mech-corps-1-mech-bde-m-445-mot-82mm",
+    "soviet-3-mech-corps-1-mech-bde-m-446-mot-82mm",
+    "soviet-3-mech-corps-1-mech-bde-m-447-mot-82mm",
+    "soviet-3-mech-corps-3-mech-bde-m-451-mot-82mm",
+    "soviet-3-mech-corps-3-mech-bde-m-452-mot-82mm",
+    "soviet-3-mech-corps-3-mech-bde-m-453-mot-82mm",
+    "soviet-3-mech-corps-10-mech-bde-m-454-mot-82mm",
+    "soviet-3-mech-corps-10-mech-bde-m-455-mot-82mm",
+    "soviet-3-mech-corps-10-mech-bde-m-456-mot-82mm"
+   ],
+   "n_members": 12,
+   "uncertain": []
+  },
+  "su_120mm": {
+   "category": "weapon",
+   "weapon_label": "120mm Mtr",
+   "move": {
+    "ma": 12,
+    "ma_color": "k",
+    "move_class": "wheeled"
+   },
+   "defense": {
+    "value": 5,
+    "color": "w",
+    "target_class": "Area",
+    "label": "Area (morale 5)"
+   },
+   "fire": {
+    "strength": 6,
+    "strength_color": "w",
+    "range": 40,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 2,
+   "steps_source": "rule 24.3 mortars 2 steps",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12k | FS 6w R 40w | DEF 5w | steps 2",
+   "key": "su_120mm",
+   "members": [
+    "soviet-185-rifle-div-1319-r-reg-mtr-1319-120mm"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "su_45AT_integ": {
+   "category": "weapon",
+   "weapon_label": "45mm AT",
+   "move": {
+    "ma_vehicle": 12,
+    "ma": 2,
+    "ma_color": "w",
+    "ma_vehicle_color": "k",
+    "move_class": "foot",
+    "vehicle_move_class": "wheeled",
+    "ma_foot": 2,
+    "dual_ma": "integrated carrier (rule 24.2b): foot MA white + vehicle MA beside it"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b 1 step; integrated carrier 24.2b",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 2w + veh 12k | FS 2y R 4k | DEF 0k | steps 1",
+   "key": "su_45AT_integ",
+   "members": [
+    "soviet-185-rifle-div-1319-r-reg-at-1319-45mm",
+    "soviet-114-rifle-bde-114-r-bde-at-114-45mm",
+    "soviet-3-mech-corps-35-at-reg-1-1-35-at-45mm",
+    "soviet-3-mech-corps-35-at-reg-2-1-35-at-45mm",
+    "soviet-3-mech-corps-35-at-reg-3-1-35-at-45mm",
+    "soviet-3-mech-corps-35-at-reg-1-2-35-at-45mm",
+    "soviet-3-mech-corps-35-at-reg-2-2-35-at-45mm",
+    "soviet-3-mech-corps-35-at-reg-3-2-35-at-45mm"
+   ],
+   "n_members": 8,
+   "uncertain": []
+  },
+  "su_762AT_tow12": {
+   "category": "weapon",
+   "weapon_label": "76.2mm AT",
+   "move": {
+    "ma": 12,
+    "ma_color": "k",
+    "move_class": "wheeled"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b AT gun 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12k | FS 4y R 4k | DEF 0k | steps 1",
+   "key": "su_762AT_tow12",
+   "members": [
+    "soviet-3-mech-corps-1-gd-tank-bde-at-9-gd-mot-76-2mm",
+    "soviet-3-mech-corps-49-tk-bde-at-49-mot-76-2mm"
+   ],
+   "n_members": 2,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "su_762IG_tow12": {
+   "category": "weapon",
+   "weapon_label": "76.2mm IG",
+   "move": {
+    "ma": 12,
+    "ma_color": "k",
+    "move_class": "wheeled"
+   },
+   "defense": {
+    "value": 0,
+    "color": "k",
+    "target_class": "B",
+    "label": "B-0"
+   },
+   "fire": {
+    "strength": 4,
+    "strength_color": "w",
+    "range": 14,
+    "range_color": "w",
+    "firer_class": "A",
+    "trajectory": "high"
+   },
+   "steps": 1,
+   "steps_source": "rule 3.1b IG 1 step",
+   "icon": null,
+   "extra": {},
+   "tow_only": true,
+   "tow_only_note": "no white foot MA printed: counter moves only towed/mounted (rules 24.1/24.3d); printed MA colour (black wheeled / yellow tracked) taken as printed - meaning UNCERTAIN",
+   "printed": "MA 12k | FS 4w R 14w | DEF 0k | steps 1",
+   "key": "su_762IG_tow12",
+   "members": [
+    "soviet-185-rifle-div-1319-r-reg-can-1319-76-2mm-ig"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "printed MA colour on tow-only weapon"
+   ]
+  },
+  "su_t34_3": {
+   "category": "vehicle",
+   "weapon_label": "T-34",
+   "move": {
+    "ma": 30,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 4,
+    "color": "y",
+    "target_class": "Point",
+    "label": "P-4"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 3,
+   "steps_source": "red box printed on counter (vehicle count)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 30y | FS 3y R 4k | DEF 4y | steps 3",
+   "key": "su_t34_3",
+   "members": [
+    "soviet-3-mech-corps-1-gd-tank-bde-1-253-tk-t-34-3",
+    "soviet-3-mech-corps-1-gd-tank-bde-2-253-tk-t-34-3",
+    "soviet-3-mech-corps-1-gd-tank-bde-3-253-tk-t-34-3",
+    "soviet-3-mech-corps-49-tk-bde-1-49-tk-t-34-3",
+    "soviet-3-mech-corps-49-tk-bde-2-49-tk-t-34-3",
+    "soviet-3-mech-corps-49-tk-bde-3-49-tk-t-34-3"
+   ],
+   "n_members": 6,
+   "uncertain": []
+  },
+  "su_t34_4": {
+   "category": "vehicle",
+   "weapon_label": "T-34",
+   "move": {
+    "ma": 30,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 4,
+    "color": "y",
+    "target_class": "Point",
+    "label": "P-4"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 4,
+   "steps_source": "red box printed on counter (vehicle count)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 30y | FS 3y R 4k | DEF 4y | steps 4",
+   "key": "su_t34_4",
+   "members": [
+    "soviet-3-mech-corps-1-gd-tank-bde-1-253-tk-t-34-4",
+    "soviet-3-mech-corps-1-gd-tank-bde-2-253-tk-t-34-4",
+    "soviet-3-mech-corps-1-gd-tank-bde-3-253-tk-t-34-4",
+    "soviet-3-mech-corps-49-tk-bde-1-49-tk-t-34-4",
+    "soviet-3-mech-corps-49-tk-bde-2-49-tk-t-34-4",
+    "soviet-3-mech-corps-49-tk-bde-3-49-tk-t-34-4",
+    "soviet-3-mech-corps-1-mech-bde-1-14-tk-t-34-4",
+    "soviet-3-mech-corps-1-mech-bde-2-14-tk-t-34-4",
+    "soviet-3-mech-corps-3-mech-bde-1-16-tk-t-34",
+    "soviet-3-mech-corps-3-mech-bde-2-16-tk-t-34",
+    "soviet-3-mech-corps-10-mech-bde-1-17-tk-t-34",
+    "soviet-3-mech-corps-10-mech-bde-2-17-tk-t-34"
+   ],
+   "n_members": 12,
+   "uncertain": []
+  },
+  "su_t34_5": {
+   "category": "vehicle",
+   "weapon_label": "T-34",
+   "move": {
+    "ma": 30,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 4,
+    "color": "y",
+    "target_class": "Point",
+    "label": "P-4"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "red box printed on counter (vehicle count)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 30y | FS 3y R 4k | DEF 4y | steps 5",
+   "key": "su_t34_5",
+   "members": [
+    "soviet-3-mech-corps-1-mech-bde-1-14-tk-t-34-5",
+    "soviet-3-mech-corps-1-mech-bde-2-14-tk-t-34-5"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "su_t70_4": {
+   "category": "vehicle",
+   "weapon_label": "T-70",
+   "move": {
+    "ma": 15,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 3,
+    "color": "y",
+    "target_class": "Point",
+    "label": "P-3"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 4,
+   "steps_source": "red box printed on counter (vehicle count)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 15y | FS 2y R 4k | DEF 3y | steps 4",
+   "key": "su_t70_4",
+   "members": [
+    "soviet-3-mech-corps-1-mech-bde-3-14-tk-t-70-4",
+    "soviet-3-mech-corps-3-mech-bde-3-16-tk-t-70-4",
+    "soviet-3-mech-corps-10-mech-bde-3-17-tk-t-70"
+   ],
+   "n_members": 3,
+   "uncertain": []
+  },
+  "su_t70_5": {
+   "category": "vehicle",
+   "weapon_label": "T-70",
+   "move": {
+    "ma": 15,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 3,
+    "color": "y",
+    "target_class": "Point",
+    "label": "P-3"
+   },
+   "fire": {
+    "strength": 2,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "red box printed on counter (vehicle count)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 15y | FS 2y R 4k | DEF 3y | steps 5",
+   "key": "su_t70_5",
+   "members": [
+    "soviet-39-tank-reg-39-tk-reg-3-39-tk-t-70",
+    "soviet-3-mech-corps-1-mech-bde-3-14-tk-t-70-5",
+    "soviet-3-mech-corps-3-mech-bde-3-16-tk-t-70-5"
+   ],
+   "n_members": 3,
+   "uncertain": []
+  },
+  "su_kv1s_5": {
+   "category": "vehicle",
+   "weapon_label": "KV-1S",
+   "move": {
+    "ma": 15,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 5,
+    "color": "y",
+    "target_class": "Point",
+    "label": "P-5"
+   },
+   "fire": {
+    "strength": 3,
+    "strength_color": "y",
+    "range": 4,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 5,
+   "steps_source": "red box printed on counter (vehicle count)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 15y | FS 3y R 4k | DEF 5y | steps 5",
+   "key": "su_kv1s_5",
+   "members": [
+    "soviet-39-tank-reg-39-tk-reg-1-39-tk-kv-1s",
+    "soviet-39-tank-reg-39-tk-reg-2-39-tk-kv-1s"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "su_t60_3": {
+   "category": "vehicle",
+   "weapon_label": "T-60",
+   "move": {
+    "ma": 15,
+    "ma_color": "y",
+    "move_class": "tracked"
+   },
+   "defense": {
+    "value": 1,
+    "color": "y",
+    "target_class": "Point",
+    "label": "P-1"
+   },
+   "fire": {
+    "strength": 1,
+    "strength_color": "y",
+    "range": 3,
+    "range_color": "k",
+    "firer_class": "P",
+    "trajectory": "low"
+   },
+   "steps": 3,
+   "steps_source": "red box printed on counter (vehicle count)",
+   "icon": null,
+   "extra": {},
+   "tow_only": false,
+   "printed": "MA 15y | FS 1y R 3k | DEF 1y | steps 3",
+   "key": "su_t60_3",
+   "members": [
+    "soviet-3-mech-corps-1-gd-tank-bde-rec-253-tk-t-60",
+    "soviet-3-mech-corps-49-tk-bde-rec-49-tk-t-60"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "su_bty_76": {
+   "category": "offmap_artillery_battalion_marker",
+   "weapon_label": "Battalion 76mm",
+   "caliber": "76mm",
+   "strength_bad_side": 5,
+   "strength_good_side": 11,
+   "side_images": "images[0]=Bad/Bn Bad, images[1]=Good",
+   "key": "su_bty_76",
+   "members": [
+    "soviet-185-rifle-div-695-art-reg-i-695-art-bn-good",
+    "soviet-3-mech-corps-1-mech-bde-461-art-bn-good",
+    "soviet-3-mech-corps-3-mech-bde-463-art-bn-good",
+    "soviet-3-mech-corps-10-mech-bde-464-art-bn-good"
+   ],
+   "n_members": 4,
+   "uncertain": []
+  },
+  "su_bn_122": {
+   "category": "offmap_artillery_battalion_marker",
+   "weapon_label": "Battalion 122mm",
+   "caliber": "122mm",
+   "strength_bad_side": 9,
+   "strength_good_side": 20,
+   "side_images": "images[0]=Bad/Bn Bad, images[1]=Good",
+   "key": "su_bn_122",
+   "members": [
+    "soviet-376-how-reg-376-how-reg-1-376-how-bn-good",
+    "soviet-376-how-reg-376-how-reg-2-376-how-bn-good"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "su_bm13": {
+   "category": "offmap_rocket_marker",
+   "weapon_label": "BM-13",
+   "radius": 5,
+   "strength_rocket": 16,
+   "side_images": "images[0]=Radius side (5), images[1]=Rocket side (16)",
+   "key": "su_bm13",
+   "members": [
+    "soviet-3-mech-corps-405-gd-mortar-bn-1-405-gd-mot-rocket",
+    "soviet-3-mech-corps-405-gd-mortar-bn-2-405-gd-mot-rocket"
+   ],
+   "n_members": 2,
+   "uncertain": []
+  },
+  "su_il2": {
+   "category": "aircraft",
+   "weapon_label": "IL-2",
+   "point_kill_number": 11,
+   "area_fire": 9,
+   "note": "images[0]: yellow 11+ ; images[1]: white 9",
+   "key": "su_il2",
+   "members": [
+    "soviet-air-air-il-2"
+   ],
+   "n_members": 1,
+   "uncertain": [
+    "which side is Move/Fire for aircraft; meaning of yellow N+ (Point Kill number, 25.1c) and white N (Area Fire) inferred from rules 25.1b"
+   ]
+  }
+ }
+}

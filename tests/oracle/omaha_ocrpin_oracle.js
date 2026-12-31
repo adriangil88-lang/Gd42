@@ -1,0 +1,17 @@
+// Ronda 131 — counter_ocr.json de Omaha (mutación: 60/60 vivos). Es una lectura OCR INTERMEDIA de contadores (diagnóstico: txt, red, minsim) que ningún motor lee; los valores de unidad definitivos
+// necesitan la tabla de valores por nombre que debe aportar el usuario (bloqueo de Omaha). Aquí: estructura, dominio y huella fijada (LEDGER) + contraste con counter_truth.json a ojo.
+const fs = require('fs'), cr = require('crypto'), path = require('path'); const f = path.join(__dirname, '../../data_games/omaha/counter_ocr.json'), O = JSON.parse(fs.readFileSync(f, 'utf8')), T = require('../../data_games/omaha/counter_truth.json');
+let n = 0, bad = 0; const chk = (w, c) => { n++; if (!c) { bad++; console.log('VIOLACIÓN', w); } };
+chk('709 contadores', Object.keys(O).length === 709); for (const [k, v] of Object.entries(O)) { chk(k + ' formato', /^(G|US)-\d+b?( \(\d+\))?\.PNG$/.test(k)); chk(k + ' campos', typeof v.txt === 'string' && typeof v.red === 'string' && v.minsim >= 0 && v.minsim <= 1); }
+for (const [id, tr] of Object.entries(T.muestras)) { const p = tr.split('|'); chk(id + ' verdad con 3 campos', p.length === 3); chk(id + ' existe en el OCR', (id + '.PNG') in O || (id.replace(/^(G|US)-(\d+)/, '$1-$2') + '.PNG') in O); }
+chk('huella fijada del OCR (LEDGER, no es verdad terreno)', cr.createHash('sha256').update(fs.readFileSync(f)).digest('hex').slice(0, 16) === 'ef5b59fac157b4e9');
+// vsav_campaign.json (mutación: 59/60 vivos, las x/y de piezas): posiciones CRUDAS del .vsav en coordenadas de zona del módulo; ningún motor las usa todavía (sin motor Omaha)
+{ const V = JSON.parse(fs.readFileSync(path.join(__dirname, '../../data_games/omaha/vsav_campaign.json'), 'utf8')), IM = '/home/claude/games_src/omaha/images/'; chk('1179 piezas del .vsav', V.length === 1179); chk('ids únicos', new Set(V.map(x => x.id)).size === 1179);
+  for (const x of V) { chk(x.id + ' imagen existe en el módulo', fs.existsSync(IM + x.front) || /^\w/.test(x.front)); chk(x.id + ' zona ∈ {A,C,D,"",null}', ['A', 'C', 'D', '', null].includes(x.zone)); chk(x.id + ' x,y numéricas o nulas a la vez', (x.x === null) === (x.y === null)); }
+  chk('huella fijada de vsav_campaign (LEDGER)', cr.createHash('sha256').update(fs.readFileSync(path.join(__dirname, '../../data_games/omaha/vsav_campaign.json'))).digest('hex').slice(0, 16) === '5c1f2d9f95cd2153'); }
+// counter_truth.json (mutación R134: 5/5 vivos): lecturas A OJO FP|centro|último; formato y huella fijados (LEDGER: referencia humana, sin fuente impresa independiente)
+{ const CT = JSON.parse(fs.readFileSync(path.join(__dirname, '../../data_games/omaha/counter_truth.json'), 'utf8')); const ks = Object.keys(CT.muestras); chk('counter_truth: muestras no vacías', ks.length >= 5);
+  for (const k of ks) { chk(k + ' id', /^(US|G)-\d+$/.test(k)); chk(k + ' formato FP|centro|último', /^(\d+|-)\|(\d+|-)\|(\d+|-)$/.test(CT.muestras[k])); }
+  chk('huella fijada de counter_truth (LEDGER)', cr.createHash('sha256').update(fs.readFileSync(path.join(__dirname, '../../data_games/omaha/counter_truth.json'))).digest('hex').slice(0, 16) === '88c42dc8434cfa56'); }
+console.log('LEDGER OM-OCR: counter_ocr.json es diagnóstico sin consumidor; su calidad (p. ej. «5?613») NO es fiable y no se usa para valores de unidad; los valores reales esperan la tabla del usuario.');
+console.log('omaha_ocrpin_oracle: ' + n + ' comprobaciones, ' + bad + ' violaciones'); process.exit(bad ? 1 : 0);

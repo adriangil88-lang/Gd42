@@ -1,0 +1,242 @@
+[
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T1_armor_fight.turns",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T1_armor_fight.turns",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T1_armor_fight.turns",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T1_armor_fight.turns",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T1_armor_fight.turns",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T2_infantry_fight.turns",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T2_infantry_fight.turns",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T2_infantry_fight.turns",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T2_infantry_fight.turns",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T2_infantry_fight.turns",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T3_armor_overrun.turns",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T3_armor_overrun.turns",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T3_armor_overrun.turns",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T3_armor_overrun.turns",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T3_armor_overrun.turns",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T4_forward_observer.turns",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T4_forward_observer.turns",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T4_forward_observer.turns",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T4_forward_observer.turns",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T4_forward_observer.turns",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T5_minefield_assault.turns",
+  "from": 13,
+  "to": 14,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T5_minefield_assault.turns",
+  "from": 13,
+  "to": 14,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T5_minefield_assault.turns",
+  "from": 13,
+  "to": 14,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T5_minefield_assault.turns",
+  "from": 13,
+  "to": 14,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T5_minefield_assault.turns",
+  "from": 13,
+  "to": 14,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T6_jabos.turns",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T6_jabos.turns",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T6_jabos.turns",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T6_jabos.turns",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_teaching.json",
+  "path": "T6_jabos.turns",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ }
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "file": "gd42_data.json",
+  "path": "special_rules.command.sovietOpSheetLimits.maxImplemented",
+  "from": 6,
+  "to": 7,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.soviet.ammo.105mm.Smk",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.german.ammo.88mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.1.soviet.ammo.105mm.Smk",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.1.german.ammo.88mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.2.soviet.ammo.105mm.HE",
+  "from": 55,
+  "to": 56,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.2.german.ammo.88mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.2.german.ammo.150mm.HE",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.3.soviet.ammo.105mm.Smk",
+  "from": 20,
+  "to": 21,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.3.german.ammo.105mm.HE",
+  "from": 30,
+  "to": 31,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.3.german.ammo.150mm.Smk",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.4.soviet.ammo.105mm.Ill",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.4.german.ammo.105mm.Smk",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.4.german.ammo.150mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.5.german.ammo.88mm.HE",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.5.german.ammo.105mm.Ill",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.6.soviet.ammo.105mm.HE",
+  "from": 40,
+  "to": 41,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.6.german.ammo.88mm.Smk",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.7.soviet.ammo.105mm.HE",
+  "from": 40,
+  "to": 41,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.7.german.ammo.88mm.Smk",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.7.german.ammo.105mm.Ill",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.8.german.ammo.88mm.HE",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.8.german.ammo.150mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.9.german.ammo.88mm.HE",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.9.german.ammo.150mm.Smk",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.10.german.ammo.88mm.HE",
+  "from": 25,
+  "to": 26,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.10.german.ammo.105mm.Smk",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.11.soviet.ammo.105mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.11.german.ammo.105mm.Smk",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.12.soviet.arrival.ammo.105mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.12.german.ammo.105mm.HE",
+  "from": 25,
+  "to": 26,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.13.soviet.arrival.ammo.105mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.13.german.ammo.105mm.HE",
+  "from": 25,
+  "to": 26,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.14.soviet.ammo.105mm.Smk",
+  "from": 30,
+  "to": 31,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.14.german.ammo.105mm.HE",
+  "from": 40,
+  "to": 41,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.15.soviet.ammo.105mm.Smk",
+  "from": 30,
+  "to": 31,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.15.german.ammo.88mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_ammo_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "errata.ammo.4.2.german.105mm.HE",
+  "from": 30,
+  "to": 31,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "errata.ammo.4.7.german.105mm.HE",
+  "from": 100,
+  "to": 101,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "errata.turns.4.1",
+  "from": 25,
+  "to": 26,
+  "killed": false,
+  "by": null
+ }
+]

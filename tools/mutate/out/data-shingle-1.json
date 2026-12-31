@@ -1,0 +1,98 @@
+[
+ {
+  "file": "shingle.json",
+  "path": "segmentos.0.x_min",
+  "from": 108,
+  "to": 109,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.1.x_min",
+  "from": 961,
+  "to": 962,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.2.x_min",
+  "from": 2017,
+  "to": 2018,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.3.x_min",
+  "from": 3154,
+  "to": 3155,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.4.x_min",
+  "from": 4372,
+  "to": 4373,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.5.x_min",
+  "from": 5062,
+  "to": 5063,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.6.x_min",
+  "from": 5914,
+  "to": 5915,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.7.x_min",
+  "from": 6321,
+  "to": 6322,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "huecos_brecha.0.x_centro",
+  "from": 920,
+  "to": 921,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "huecos_brecha.2.x_centro",
+  "from": 3113,
+  "to": 3114,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "huecos_brecha.4.x_centro",
+  "from": 5022,
+  "to": 5023,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "huecos_brecha.6.x_centro",
+  "from": 6280,
+  "to": 6281,
+  "killed": false,
+  "by": null
+ }
+]

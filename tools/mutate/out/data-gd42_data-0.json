@@ -1,0 +1,122 @@
+[
+ {
+  "file": "gd42_data.json",
+  "path": "special_rules.command.germanPrep",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "special_rules.command.sovietPrepAttackMove",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "special_rules.command.sovietOpSheetLimits.maxImplemented",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "special_rules.command.sovietOpSheetLimits.maxUnimplemented",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "special_rules.setupCodes.moraleStart",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.german.ammo.140mm.Smk",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.german.ammo.140mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.german.ammo.127mm.Smk",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.german.ammo.127mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.1.soviet.ammo.105mm.Smk",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.1.soviet.ammo.105mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.3.german.ammo.140mm.Smk",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.3.german.ammo.140mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.3.german.ammo.127mm.Smk",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.3.german.ammo.127mm.Ill",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_ammo_text_oracle.js"
+ }
+]

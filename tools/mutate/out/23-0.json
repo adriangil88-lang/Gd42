@@ -1,0 +1,74 @@
+[
+ {
+  "file": "web/src/engine/opsheet.js",
+  "line": 33,
+  "from": "49",
+  "to": "50",
+  "killed": false,
+  "by": null,
+  "code": "return { ok: false, why: 'GD\\'42 1.4g(1): una Op Sheet soviética sólo reúne UNA formación (1 Gd Tk/49 Tk admite UN Mot Bn y UN batallón de tanques de 1, 3 o 10 "
+ },
+ {
+  "file": "web/src/engine/deploy.js",
+  "line": 34,
+  "from": "330",
+  "to": "331",
+  "killed": false,
+  "by": null,
+  "code": "let sx = 0, sy = 0, k = 0; for (const m of M) if ((m[0] - best[0]) ** 2 + (m[1] - best[1]) ** 2 <= 330 * 330) { sx += m[0]; sy += m[1]; k++; } const mx = sx / k"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 56,
+  "from": "3",
+  "to": "4",
+  "killed": false,
+  "by": null,
+  "code": "const b = i + n >= 3 ? ma - i * ma / 3 : n === 1 ? ma / 3 : A.impCum(ma, i + n) - A.impCum(ma, i); return Math.max(0, Math.min(rem, b)); };"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 273,
+  "from": "===",
+  "to": "!==",
+  "killed": true,
+  "by": "sov34_oracle.js",
+  "code": "if (u.side === 'soviet' && u.category === 'vehicle') u.status.impKind = 'move'; const path = []; for (let h = hex; h && h !== u.hex; h = prev[h]) path.unshift(h"
+ },
+ {
+  "file": "web/src/engine/movement.js",
+  "line": 20,
+  "from": "!==",
+  "to": "===",
+  "killed": true,
+  "by": "sentence8_oracle.js",
+  "code": "if (cls !== 'foot' && solidContours > 1) return { cost: Infinity, why: 'contours' };"
+ },
+ {
+  "file": "web/src/engine/state.js",
+  "line": 69,
+  "from": "===",
+  "to": "!==",
+  "killed": false,
+  "by": null,
+  "code": "G.live = (st, side) => Object.values(st.units).filter(u => u.side === side && u.steps > 0 && !u.isMarker);"
+ },
+ {
+  "file": "web/src/engine/state.js",
+  "line": 44,
+  "from": "1",
+  "to": "2",
+  "killed": false,
+  "by": null,
+  "code": "let n = l[0]; const pool = kept.map(id => all[id]).filter(u => u.group === l[1] || u.weapon === l[1]);"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 626,
+  "from": "&&",
+  "to": "||",
+  "killed": false,
+  "by": null,
+  "code": "if (ch.fire) for (const u of S.stackAt(st, hex, sd)) if (u.mode === 'move' && !u.mounted && u.ty && u.ty.fire && A.setMode(st, u.uid, 'fire')) did.push(['fire',"
+ }
+]

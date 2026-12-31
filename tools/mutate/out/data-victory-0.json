@@ -1,0 +1,322 @@
+[
+ {
+  "file": "victory.json",
+  "path": "towns.0.vp",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "towns.0.vp",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "towns.1.vp",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "towns.1.vp",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "towns.2.vp",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "towns.2.vp",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "map_area.5.1.minCol",
+  "from": 27,
+  "to": 28,
+  "killed": true,
+  "by": "cc_area_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "map_area.5.1.minCol",
+  "from": 27,
+  "to": 28,
+  "killed": true,
+  "by": "cc_area_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "map_area.5.3.maxCol",
+  "from": 22,
+  "to": 23,
+  "killed": true,
+  "by": "cc_area_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "map_area.5.3.maxCol",
+  "from": 22,
+  "to": 23,
+  "killed": true,
+  "by": "cc_area_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "map_area.5.4.minCol",
+  "from": 22,
+  "to": 23,
+  "killed": true,
+  "by": "cc_area_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "map_area.5.5.minCol",
+  "from": 31,
+  "to": 32,
+  "killed": true,
+  "by": "cc_area_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "map_area.5.5.minCol",
+  "from": 31,
+  "to": 32,
+  "killed": true,
+  "by": "cc_area_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "map_area.5.6.minCol",
+  "from": 22,
+  "to": 23,
+  "killed": true,
+  "by": "cc_area_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "map_area.5.6.minCol",
+  "from": 22,
+  "to": 23,
+  "killed": true,
+  "by": "cc_area_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.1.0.n",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_mines_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.1.0.n",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_mines_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.1.0.r",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.1.0.r",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.2.0.n",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_mines_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.4.0.n",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.4.0.n",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.4.0.r",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.4.0.r",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.5.0.n",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.5.0.n",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.5.0.r",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.5.0.r",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.7.0.n",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_mines_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.7.0.n",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_mines_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.7.0.r",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.7.1.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_mines_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.7.1.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_mines_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.7.2.n",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_mines_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.7.2.n",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_mines_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.1 (Hist.).0.n",
+  "from": 3,
+  "to": 4,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.1 (Hist.).0.n",
+  "from": 3,
+  "to": 4,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.1 (Hist.).0.r",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.1 (Hist.).0.r",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "victory.json",
+  "path": "mines.5.6.0.n",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "cc_mines_oracle.js"
+ }
+]

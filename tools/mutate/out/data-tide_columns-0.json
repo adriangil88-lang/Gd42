@@ -1,0 +1,482 @@
+[
+ {
+  "file": "tide_columns.json",
+  "path": "A09.hex_por_linea.0",
+  "from": "A09.35",
+  "to": "A09.35~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A10.hex_por_linea.3",
+  "from": "A10.32",
+  "to": "A10.32~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A12.hex_por_linea.0",
+  "from": "A12.33",
+  "to": "A12.33~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A13.hex_por_linea.4",
+  "from": "A13.31",
+  "to": "A13.31~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A15.hex_por_linea.1",
+  "from": "A15.32",
+  "to": "A15.32~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A16.hex_por_linea.5",
+  "from": "A16.29",
+  "to": "A16.29~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A18.hex_por_linea.2",
+  "from": "A18.31",
+  "to": "A18.31~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A19.hex_por_linea.5",
+  "from": "A19.29",
+  "to": "A19.29~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A21.hex_por_linea.2",
+  "from": "A21.31",
+  "to": "A21.31~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A22.hex_por_linea.6",
+  "from": "A22.27",
+  "to": "A22.27~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A24.hex_por_linea.3",
+  "from": "A24.29",
+  "to": "A24.29~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A26.hex_por_linea.0",
+  "from": "A26.30",
+  "to": "A26.30~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A27.hex_por_linea.4",
+  "from": "A27.28",
+  "to": "A27.28~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A29.hex_por_linea.1",
+  "from": "A29.29",
+  "to": "A29.29~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A30.hex_por_linea.4",
+  "from": "A30.27",
+  "to": "A30.27~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A32.hex_por_linea.1",
+  "from": "A32.28",
+  "to": "A32.28~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A33.hex_por_linea.5",
+  "from": "A33.26",
+  "to": "A33.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A35.hex_por_linea.2",
+  "from": "A35.27",
+  "to": "A35.27~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A36.hex_por_linea.6",
+  "from": "A36.24",
+  "to": "A36.24~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A38.hex_por_linea.3",
+  "from": "A38.26",
+  "to": "A38.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A40.hex_por_linea.0",
+  "from": "A40.27",
+  "to": "A40.27~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A41.hex_por_linea.3",
+  "from": "A41.26",
+  "to": "A41.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A43.hex_por_linea.0",
+  "from": "A43.27",
+  "to": "A43.27~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A44.hex_por_linea.4",
+  "from": "A44.24",
+  "to": "A44.24~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A46.hex_por_linea.1",
+  "from": "A46.26",
+  "to": "A46.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A47.hex_por_linea.5",
+  "from": "A47.24",
+  "to": "A47.24~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A49.hex_por_linea.2",
+  "from": "A49.26",
+  "to": "A49.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A50.hex_por_linea.5",
+  "from": "A50.23",
+  "to": "A50.23~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B02.hex_por_linea.2",
+  "from": "B02.26",
+  "to": "B02.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B03.hex_por_linea.6",
+  "from": "B03.24",
+  "to": "B03.24~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B05.hex_por_linea.3",
+  "from": "B05.26",
+  "to": "B05.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B07.hex_por_linea.0",
+  "from": "B07.28",
+  "to": "B07.28~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B08.hex_por_linea.4",
+  "from": "B08.25",
+  "to": "B08.25~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B10.hex_por_linea.1",
+  "from": "B10.27",
+  "to": "B10.27~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B11.hex_por_linea.4",
+  "from": "B11.26",
+  "to": "B11.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B13.hex_por_linea.1",
+  "from": "B13.27",
+  "to": "B13.27~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B14.hex_por_linea.5",
+  "from": "B14.24",
+  "to": "B14.24~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B16.hex_por_linea.2",
+  "from": "B16.26",
+  "to": "B16.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B17.hex_por_linea.6",
+  "from": "B17.24",
+  "to": "B17.24~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B19.hex_por_linea.3",
+  "from": "B19.26",
+  "to": "B19.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B21.hex_por_linea.0",
+  "from": "B21.28",
+  "to": "B21.28~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B22.hex_por_linea.3",
+  "from": "B22.25",
+  "to": "B22.25~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B24.hex_por_linea.0",
+  "from": "B24.27",
+  "to": "B24.27~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B25.hex_por_linea.4",
+  "from": "B25.25",
+  "to": "B25.25~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B27.hex_por_linea.1",
+  "from": "B27.26",
+  "to": "B27.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B28.hex_por_linea.5",
+  "from": "B28.24",
+  "to": "B28.24~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B30.hex_por_linea.2",
+  "from": "B30.25",
+  "to": "B30.25~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B31.hex_por_linea.5",
+  "from": "B31.24",
+  "to": "B31.24~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B33.hex_por_linea.2",
+  "from": "B33.25",
+  "to": "B33.25~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B34.hex_por_linea.6",
+  "from": "B34.23",
+  "to": "B34.23~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B36.hex_por_linea.3",
+  "from": "B36.25",
+  "to": "B36.25~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B38.hex_por_linea.0",
+  "from": "B38.26",
+  "to": "B38.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B39.hex_por_linea.4",
+  "from": "B39.25",
+  "to": "B39.25~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B41.hex_por_linea.1",
+  "from": "B41.27",
+  "to": "B41.27~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B42.hex_por_linea.4",
+  "from": "B42.25",
+  "to": "B42.25~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B44.hex_por_linea.1",
+  "from": "B44.26",
+  "to": "B44.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B45.hex_por_linea.5",
+  "from": "B45.25",
+  "to": "B45.25~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B47.hex_por_linea.2",
+  "from": "B47.27",
+  "to": "B47.27~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B48.hex_por_linea.6",
+  "from": "B48.24",
+  "to": "B48.24~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B50.hex_por_linea.3",
+  "from": "B50.26",
+  "to": "B50.26~",
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ }
+]

@@ -1,0 +1,3811 @@
+[
+{
+"name": "Illum",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1336,
+"protos": [
+"marker"
+],
+"png": [
+"art-flare.png"
+]
+},
+{
+"name": "CW Mortar flare",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1330,
+"protos": [
+"marker"
+],
+"png": [
+"misc_mortar-flare_b_cw.png"
+]
+},
+{
+"name": "Ger Mortar flare",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1340,
+"protos": [
+"marker"
+],
+"png": [
+"misc_mortar-flare_b_ger.png"
+]
+},
+{
+"name": "Smoke 2",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 151,
+"protos": [
+"marker"
+],
+"png": [
+"Ariete-B_401.png"
+]
+},
+{
+"name": "Smoke 1",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 910,
+"protos": [
+"marker"
+],
+"png": [
+"Ariete-F_412.png"
+]
+},
+{
+"name": "CW Mortar smoke",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 545,
+"protos": [
+"marker"
+],
+"png": [
+"mortar-smoke-cw.png"
+]
+},
+{
+"name": "Ger Mortar smoke",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1338,
+"protos": [
+"marker"
+],
+"png": [
+"mortar-smoke.png"
+]
+},
+{
+"name": "Minefield",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1332,
+"protos": [
+"marker"
+],
+"png": [
+"Moved-Marker-3.png",
+"misc_mine-breached_b.png",
+"minefield.png"
+]
+},
+{
+"name": "Dug In",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 141,
+"protos": [
+"marker"
+],
+"png": [
+"Ariete-B_324.png",
+"Ariete-F_290.png"
+]
+},
+{
+"name": "Impulse",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 143,
+"protos": [
+"marker"
+],
+"png": [
+"Ariete-F_389.png",
+"Ariete-B_387.png"
+]
+},
+{
+"name": "Step Loss Mrkrs",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 144,
+"protos": [
+"marker"
+],
+"png": [
+"Ariete-B_198.png",
+"Ariete-F_161.png",
+"Ariete-B_259.png",
+"Ariete-F_272.png"
+]
+},
+{
+"name": "Suppressed/Paralyzed",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 155,
+"protos": [
+"marker"
+],
+"png": [
+"para.png",
+"suppressed.png"
+]
+},
+{
+"name": "Can Fire",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1333,
+"protos": [
+"marker"
+],
+"png": [
+"canadafired.png",
+"canadafiring.png"
+]
+},
+{
+"name": "Ger Fire",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1334,
+"protos": [
+"marker"
+],
+"png": [
+"germ_fired.png",
+"germ_firing.png"
+]
+},
+{
+"name": "Target Hex",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 156,
+"protos": [
+"marker"
+],
+"png": [
+"target-hex.png"
+]
+},
+{
+"name": "KTX",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 160,
+"protos": [
+"marker"
+],
+"png": [
+"red_KTX75.png",
+"black_KTX75.png",
+"blue_KTX75.png",
+"brown_KTX75.png",
+"gray_KTX75.png",
+"green_KTX75.png",
+"pink_KTX75.png",
+"purple_KTX75.png",
+"yellow_KTX75.png"
+]
+},
+{
+"name": "KTX + Turn Label",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1373,
+"protos": [
+"marker"
+],
+"png": [
+"red_KTX75.png",
+"black_KTX75.png",
+"blue_KTX75.png",
+"brown_KTX75.png",
+"gray_KTX75.png",
+"green_KTX75.png",
+"pink_KTX75.png",
+"purple_KTX75.png",
+"yellow_KTX75.png"
+]
+},
+{
+"name": "Small Marker",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 549,
+"protos": [
+"marker"
+],
+"png": [
+"black20x20.png",
+"blue20x20.png",
+"brown20x20.png",
+"green20x20.png",
+"purple20x20.png",
+"red20x20.png",
+"white20x20.png",
+"yellow20x20.png"
+]
+},
+{
+"name": "Game Turn",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 999,
+"protos": [
+"marker"
+],
+"png": [
+"Ariete-F_419.png"
+]
+},
+{
+"name": "Game Day",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1331,
+"protos": [
+"marker"
+],
+"png": [
+"day.png"
+]
+},
+{
+"name": "blank 2-line",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1016,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "blank 3-line",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1017,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "HE Ammo",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1041,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "Bn/Vehicle Morale",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1344,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "VPs",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1066,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "VPs",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1068,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "Boundary Line",
+"path": [
+"Game Pieces",
+"Misc."
+],
+"gpid": 1335,
+"protos": [],
+"png": [
+"Boundary.png"
+]
+},
+{
+"name": "A-CHLO MG",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Cameron Highlanders of Ottawa"
+],
+"gpid": 1244,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"Achlomgm.png",
+"Achlomg.png"
+]
+},
+{
+"name": "B-CHLO MG",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Cameron Highlanders of Ottawa"
+],
+"gpid": 1245,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"Bchlomgm.png",
+"Bchlomg.png"
+]
+},
+{
+"name": "D-CHLO Mtr",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Cameron Highlanders of Ottawa"
+],
+"gpid": 1246,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"Dchlo42m.png",
+"Dchlo42.png"
+]
+},
+{
+"name": "A-CS-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Canadian Scottish"
+],
+"gpid": 1262,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"ACS7m.png",
+"Acs7.png"
+]
+},
+{
+"name": "B-CS-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Canadian Scottish"
+],
+"gpid": 1263,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"BCS7m.png",
+"BCS7.png"
+]
+},
+{
+"name": "C-CS-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Canadian Scottish"
+],
+"gpid": 1264,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"CCS7m.png",
+"CCS7.png"
+]
+},
+{
+"name": "D-CS-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Canadian Scottish"
+],
+"gpid": 1265,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"DCS7m.png",
+"DCS7.png"
+]
+},
+{
+"name": "SPT-CS-7 Bren",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Canadian Scottish"
+],
+"gpid": 1266,
+"protos": [
+"2-stepMtr",
+"unit"
+],
+"png": [
+"SptCS7Bren2m.png",
+"SptCS7Bren.png"
+]
+},
+{
+"name": "SPT-CS-7 6pdr",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Canadian Scottish"
+],
+"gpid": 1267,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"SptCS76m.png",
+"SptCS76.png"
+]
+},
+{
+"name": "SPT-CS-7 3inch",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Canadian Scottish"
+],
+"gpid": 1268,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"SptCS73im.png",
+"SptCS73i.png"
+]
+},
+{
+"name": "SPT-CS-7 Eng",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Canadian Scottish"
+],
+"gpid": 1269,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"SptCS7Pm.png",
+"SptCS7Pio.png"
+]
+},
+{
+"name": "A-RR-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Regina Rifles"
+],
+"gpid": 1270,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"ARR7m.png",
+"Arr7.png"
+]
+},
+{
+"name": "B-RR-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Regina Rifles"
+],
+"gpid": 1271,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"BRR7m.png",
+"Brr7.png"
+]
+},
+{
+"name": "C-RR-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Regina Rifles"
+],
+"gpid": 1272,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"CRR7m.png",
+"Crr7.png"
+]
+},
+{
+"name": "D-RR-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Regina Rifles"
+],
+"gpid": 1273,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"DRR7m.png",
+"Drr7.png"
+]
+},
+{
+"name": "SPT-RR-7 Bren",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Regina Rifles"
+],
+"gpid": 1274,
+"protos": [
+"2-stepMtr",
+"unit"
+],
+"png": [
+"SptRR7Brenm.png",
+"Sptrr7Bren.png"
+]
+},
+{
+"name": "SPT-RR-7 6pdr",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Regina Rifles"
+],
+"gpid": 1275,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"SptRR76m.png",
+"SptRR76.png"
+]
+},
+{
+"name": "SPT-RR-7 3inch",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Regina Rifles"
+],
+"gpid": 1276,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"SptRR73im.png",
+"SptRR73i.png"
+]
+},
+{
+"name": "SPT-RR-7 Eng",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Regina Rifles"
+],
+"gpid": 1277,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"SptRR7Pm.png",
+"Sptrr7Pio.png"
+]
+},
+{
+"name": "A-RWR-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Royal Winnipeg Rifles"
+],
+"gpid": 1278,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"ARWR7m.png",
+"ARwr7.png"
+]
+},
+{
+"name": "B-RWR-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Royal Winnipeg Rifles"
+],
+"gpid": 1279,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"BRWR7m.png",
+"BRwr7.png"
+]
+},
+{
+"name": "C-RWR-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Royal Winnipeg Rifles"
+],
+"gpid": 1280,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"CRWR7m.png",
+"CRwr7.png"
+]
+},
+{
+"name": "D-RWR-7 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Royal Winnipeg Rifles"
+],
+"gpid": 1281,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"DRWR7m.png",
+"DRwr7.png"
+]
+},
+{
+"name": "SPT-RWR-7 Bren",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Royal Winnipeg Rifles"
+],
+"gpid": 1282,
+"protos": [
+"2-stepMtr",
+"unit"
+],
+"png": [
+"SptRWR7Brenm.png",
+"SptRwr7Bren.png"
+]
+},
+{
+"name": "SPT-RWR-7 6pdr",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Royal Winnipeg Rifles"
+],
+"gpid": 1283,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"SptRWR76m.png",
+"SptRwr76.png"
+]
+},
+{
+"name": "SPT-RWR-7 3inch",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Royal Winnipeg Rifles"
+],
+"gpid": 1284,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"SptRWR73im.png",
+"SptRwr73i.png"
+]
+},
+{
+"name": "SPT-RWR-7 Eng",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Royal Winnipeg Rifles"
+],
+"gpid": 1285,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"SptRWR7Pm.png",
+"SptRwr7.png"
+]
+},
+{
+"name": "A-QOR-8 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Queen Own Rifles"
+],
+"gpid": 1286,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"AQOR8m.png",
+"AQor8.png"
+]
+},
+{
+"name": "B-QOR-8 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Queen Own Rifles"
+],
+"gpid": 1287,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"BQOR8m.png",
+"BQor8.png"
+]
+},
+{
+"name": "C-QOR-8 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Queen Own Rifles"
+],
+"gpid": 1288,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"CQor8m.png",
+"Cqor8.png"
+]
+},
+{
+"name": "D-QOR-8 Inf",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Queen Own Rifles"
+],
+"gpid": 1289,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"DQor8m.png",
+"DQor8.png"
+]
+},
+{
+"name": "SPT-QOR-8 Bren",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Queen Own Rifles"
+],
+"gpid": 1290,
+"protos": [
+"2-stepMtr",
+"unit"
+],
+"png": [
+"SptQor8Brenm.png",
+"SptQor8Bren.png"
+]
+},
+{
+"name": "SPT-QOR-8 6pdr",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Queen Own Rifles"
+],
+"gpid": 1291,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"SptQor86m.png",
+"SptQor86.png"
+]
+},
+{
+"name": "SPT-QOR-8 3inch",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Queen Own Rifles"
+],
+"gpid": 1292,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"SptQor83im.png",
+"SptQor83i.png"
+]
+},
+{
+"name": "SPT-QOR-8 Eng",
+"path": [
+"Game Pieces",
+"Canadian",
+"Infantry",
+"Queen Own Rifles"
+],
+"gpid": 1293,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"SptQor8Pm.png",
+"SptQor8Pio.png"
+]
+},
+{
+"name": "A-1 Hus HQ Sherman",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"1 Hussar"
+],
+"gpid": 1294,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"A1HusHqm.png",
+"A1HusHQ.png"
+]
+},
+{
+"name": "A-1 Hus Sherman",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"1 Hussar"
+],
+"gpid": 1295,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"A1HusS3m.png",
+"A1HusS3.png"
+]
+},
+{
+"name": "B-1 Hus HQ Sherman",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"1 Hussar"
+],
+"gpid": 1297,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"B1HusHQm.png",
+"B1HusHQ.png"
+]
+},
+{
+"name": "B-1 Hus Sherman",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"1 Hussar"
+],
+"gpid": 1298,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"B1HusS3m.png",
+"B1HusS3.png"
+]
+},
+{
+"name": "C-1 Hus HQ Sherman",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"1 Hussar"
+],
+"gpid": 1299,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"C1HusHQm.png",
+"C1HusHQ.png"
+]
+},
+{
+"name": "C-1 Hus Sherman",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"1 Hussar"
+],
+"gpid": 1300,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"C1HusS2m.png",
+"C1HusS2.png"
+]
+},
+{
+"name": "C-1 Hus Firefly",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"1 Hussar"
+],
+"gpid": 1301,
+"protos": [
+"",
+"armor"
+],
+"png": [
+"C1HusF1m.png",
+"C1HusF.png"
+]
+},
+{
+"name": "REC-1 Hus HQ Stuart",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"1 Hussar"
+],
+"gpid": 1302,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"Rec1HusHQm.png",
+"Rec1HusHQ.png"
+]
+},
+{
+"name": "REC-1 Hus Stuart",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"1 Hussar"
+],
+"gpid": 1303,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"Rec1HusS3m.png",
+"Rec1Hus3.png"
+]
+},
+{
+"name": "FGH HQ Sherman",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Fort Garry Horse"
+],
+"gpid": 1304,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"FGHHQm.png",
+"FGHHQ.png"
+]
+},
+{
+"name": "FGH Sherman",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Fort Garry Horse"
+],
+"gpid": 1305,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"FGHS2m.png",
+"FGHS2.png"
+]
+},
+{
+"name": "FGH Firefly",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Fort Garry Horse"
+],
+"gpid": 1306,
+"protos": [
+"",
+"armor"
+],
+"png": [
+"FGHF1m.png",
+"FGHf1.png"
+]
+},
+{
+"name": "G-94AT-3AT 6pdr",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Anti Tank"
+],
+"gpid": 1307,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"G94AT3AT6m.png",
+"G94AT3AT6.png"
+]
+},
+{
+"name": "H-94AT-3AT 6pdr",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Anti Tank"
+],
+"gpid": 1308,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"H94AT3AT6m.png",
+"H94AT3AT6.png"
+]
+},
+{
+"name": "J-94AT-3AT 6pdr",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Anti Tank"
+],
+"gpid": 1309,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"J94AT3AT6m.png",
+"J94AT3AT6.png"
+]
+},
+{
+"name": "I-105AT-3 M10",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Anti Tank"
+],
+"gpid": 1314,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"I105AT3M102m.png",
+"I105AT3M102.png"
+]
+},
+{
+"name": "L-105AT-3 M10",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Anti Tank"
+],
+"gpid": 1315,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"L105AT3M102m.png",
+"L105AT3M102.png"
+]
+},
+{
+"name": "D-246AT-62 17pdr",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Anti Tank"
+],
+"gpid": 1310,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"D246AT6217m.png",
+"D246AT6217.png"
+]
+},
+{
+"name": "E-246AT-62 17pdr",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Anti Tank"
+],
+"gpid": 1311,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"E246AT6217m.png",
+"E246AT6217.png"
+]
+},
+{
+"name": "J-248AT-62 M10",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Anti Tank"
+],
+"gpid": 1312,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"J248A62M102m.png",
+"J248AT62M102.png"
+]
+},
+{
+"name": "K-248AT-62 M10",
+"path": [
+"Game Pieces",
+"Canadian",
+"Armor and AT",
+"Anti Tank"
+],
+"gpid": 1313,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"K248AT62M102m.png",
+"K248AT62M102.png"
+]
+},
+{
+"name": "Typhoon",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"Air and Naval"
+],
+"gpid": 1316,
+"protos": [
+"marker"
+],
+"png": [
+"Typhoonm.png",
+"Typhoonf.png"
+]
+},
+{
+"name": "HMS Rodney",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"Air and Naval"
+],
+"gpid": 1317,
+"protos": [
+"Naval Artillery",
+"marker"
+],
+"png": [
+"HMSRodneyb.png",
+"HMSRodney.png"
+]
+},
+{
+"name": "11-12 Fld Bty",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"12 Field Art"
+],
+"gpid": 1318,
+"protos": [
+"CW 12FA Battery Artillery",
+"marker"
+],
+"png": [
+"1112Fldb.png",
+"1112Fldg.png"
+]
+},
+{
+"name": "16-12 Fld Bty",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"12 Field Art"
+],
+"gpid": 1319,
+"protos": [
+"CW 12FA Battery Artillery",
+"marker"
+],
+"png": [
+"1612Fldb.png",
+"1612Fldg.png"
+]
+},
+{
+"name": "43-12 Fld Bty",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"12 Field Art"
+],
+"gpid": 1320,
+"protos": [
+"CW 12FA Battery Artillery",
+"marker"
+],
+"png": [
+"4312Fldb.png",
+"4312Fldg.png"
+]
+},
+{
+"name": "12 Fld Bn",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"12 Field Art"
+],
+"gpid": 1321,
+"protos": [
+"CW Bn Artillery",
+"marker"
+],
+"png": [
+"12Fldb.png",
+"12Fldg.png"
+]
+},
+{
+"name": "22-13 Fld Bty",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"13 Field Art"
+],
+"gpid": 1322,
+"protos": [
+"CW 13FA Battery Artillery",
+"marker"
+],
+"png": [
+"2213Fldb.png",
+"2213Fldg.png"
+]
+},
+{
+"name": "44-13 Fld Bty",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"13 Field Art"
+],
+"gpid": 1323,
+"protos": [
+"CW 13FA Battery Artillery",
+"marker"
+],
+"png": [
+"4413Fldb.png",
+"4413Fldg.png"
+]
+},
+{
+"name": "78-13 Fld Bty",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"13 Field Art"
+],
+"gpid": 1324,
+"protos": [
+"CW 13FA Battery Artillery",
+"marker"
+],
+"png": [
+"7813Fldb.png",
+"7813Fldg.png"
+]
+},
+{
+"name": "13 Fld Bn",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"13 Field Art"
+],
+"gpid": 1325,
+"protos": [
+"CW Bn Artillery",
+"marker"
+],
+"png": [
+"13Fldb.png",
+"13Fldg.png"
+]
+},
+{
+"name": "14 Fld Bn",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"Other Arty"
+],
+"gpid": 1326,
+"protos": [
+"CW Pre Bn Artillery",
+"marker"
+],
+"png": [
+"14Fldb.png",
+"14Fldg.png"
+]
+},
+{
+"name": "19 Fld Bn",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"Other Arty"
+],
+"gpid": 1327,
+"protos": [
+"CW Pre Bn Artillery",
+"marker"
+],
+"png": [
+"19Fldb.png",
+"19Fldg.png"
+]
+},
+{
+"name": "108-79 Med Bty",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"Other Arty"
+],
+"gpid": 1328,
+"protos": [
+"CW 79FA Battery Artillery",
+"marker"
+],
+"png": [
+"10879Medb.png",
+"10879Medg.png"
+]
+},
+{
+"name": "109-79 Med Bty",
+"path": [
+"Game Pieces",
+"Canadian",
+"Arty,Air and Naval",
+"Other Arty"
+],
+"gpid": 1329,
+"protos": [
+"CW 79FA Battery Artillery",
+"marker"
+],
+"png": [
+"10979Medb.png",
+"10979Medg.png"
+]
+},
+{
+"name": "1-I-12Pz Panther HQ(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1156,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"1I12PzHQm.png",
+"1I12PzHQ.png"
+]
+},
+{
+"name": "1-I-12Pz Panther(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1157,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"1I12PzP2m.png",
+"1I12PzP2.png"
+]
+},
+{
+"name": "1-I-12Pz Panther(3)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1158,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"1I12PzP3m.png",
+"1I12PzP3.png"
+]
+},
+{
+"name": "2-I-12Pz Panther HQ(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1159,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"2I12PzHQm.png",
+"2I12PzHQ.png"
+]
+},
+{
+"name": "2-I-12Pz Panther(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1160,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"2I12PzP2m.png",
+"2I12PzP2.png"
+]
+},
+{
+"name": "2-I-12Pz Panther(3)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1161,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"2I12PzP3m.png",
+"2I12PzP3.png"
+]
+},
+{
+"name": "3-I-12Pz Panther HQ(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1162,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"3I12PzHQm.png",
+"3I12PzHQ.png"
+]
+},
+{
+"name": "3-I-12Pz Panther(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1163,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"3I12PzP2m.png",
+"3I12PzP2.png"
+]
+},
+{
+"name": "3-I-12Pz Panther(3)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1164,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"3I12PzP3m.png",
+"3I12PzP3.png"
+]
+},
+{
+"name": "4-I-12Pz Panther HQ(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1165,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"4I12PzHQm.png",
+"4I12PzHQ.png"
+]
+},
+{
+"name": "4-I-12Pz Panther(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1166,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"4I12PzP2m.png",
+"4I12PzP2.png"
+]
+},
+{
+"name": "4-I-12Pz Panther(3)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/12SS Pz"
+],
+"gpid": 1167,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"4I12PzP3m.png",
+"4I12PzP3.png"
+]
+},
+{
+"name": "5-II-12Pz Mk.IV HQ(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/12SS Pz"
+],
+"gpid": 1180,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"5II12PzHQm.png",
+"5II12PzHQ.png"
+]
+},
+{
+"name": "5-II-12Pz Mk.IV(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/12SS Pz"
+],
+"gpid": 1181,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"5II12PzIV2xm.png",
+"5II12PzIV2.png"
+]
+},
+{
+"name": "5-II-12Pz Mk.IV(3)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/12SS Pz"
+],
+"gpid": 1182,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"5II12PzIV3m.png",
+"5II12PzIV3.png"
+]
+},
+{
+"name": "7-II-12Pz Mk.IV HQ(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/12SS Pz"
+],
+"gpid": 1183,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"7II12PzHQm.png",
+"7II12PzHQ.png"
+]
+},
+{
+"name": "7-II-12Pz Mk.IV(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/12SS Pz"
+],
+"gpid": 1184,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"7II12PzIV2m.png",
+"7II12PzIV2.png"
+]
+},
+{
+"name": "7-II-12Pz Mk.IV(3)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/12SS Pz"
+],
+"gpid": 1185,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"7II12PzIV3m.png",
+"7II12PzIV3.png"
+]
+},
+{
+"name": "8-II-12Pz Mk.IV HQ(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/12SS Pz"
+],
+"gpid": 1186,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"8II12PzHQm.png",
+"8II12PzHQ2.png"
+]
+},
+{
+"name": "8-II-12Pz Mk.IV(2)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/12SS Pz"
+],
+"gpid": 1187,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"8II12PzIV2m.png",
+"8II12PzIV2.png"
+]
+},
+{
+"name": "8-II-12Pz Mk.IV(3)",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/12SS Pz"
+],
+"gpid": 1188,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"8II12PzIV3m.png",
+"8II12PzIV3.png"
+]
+},
+{
+"name": "1-I-26PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1075,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"1I26PGm.png",
+"1I26PG.png"
+]
+},
+{
+"name": "1-I-26PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1077,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"1I26PGmgm.png",
+"1I26PGmg.png"
+]
+},
+{
+"name": "1-I-26PG 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1078,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"1I26PG81m.png",
+"1I26PG81.png"
+]
+},
+{
+"name": "2-I-26PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1079,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"2I26PGm.png",
+"2I26PG.png"
+]
+},
+{
+"name": "2-I-26PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1080,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"2I26PGmgm.png",
+"2I26PGmg.png"
+]
+},
+{
+"name": "2-I-26PG 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1081,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"2I26PG81m.png",
+"2I26PG81.png"
+]
+},
+{
+"name": "3-I-26PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1082,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"3I26PGm.png",
+"3I26PG.png"
+]
+},
+{
+"name": "3-I-26PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1083,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"3I26PGmgm.png",
+"3I26PGmg.png"
+]
+},
+{
+"name": "3-I-26PG 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1084,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"3I26PG81m.png",
+"3I26PG81.png"
+]
+},
+{
+"name": "4-I-26PG 75mm AT",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1085,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"4I26PG75m.png",
+"4I26PG75.png"
+]
+},
+{
+"name": "4-I-26PG 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1086,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"4I2681m.png",
+"4I26PG81.png"
+]
+},
+{
+"name": "4-I-26PG 75mm IG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1087,
+"protos": [
+"",
+"unit"
+],
+"png": [
+"4I26PGIGm.png",
+"4I26PGIG.png"
+]
+},
+{
+"name": "4-I-26PG Pio",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"I/26 SS PG"
+],
+"gpid": 1088,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"4I26PGPm.png",
+"4I26PGPio.png"
+]
+},
+{
+"name": "5-II-26PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1089,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"5II26PGm.png",
+"5II26PG.png"
+]
+},
+{
+"name": "5-II-26PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1090,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"5II26PGmgm.png",
+"5II26PGmg.png"
+]
+},
+{
+"name": "5-II-26PG 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1091,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"5II26PG81m.png",
+"5II26PG81.png"
+]
+},
+{
+"name": "6-II-26PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1092,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"6II26PGm.png",
+"6II26PG.png"
+]
+},
+{
+"name": "6-II-26PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1093,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"6II26PGmgm.png",
+"6II26PGmg.png"
+]
+},
+{
+"name": "6-II-26PG 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1094,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"6II26PG81m.png",
+"6II26PG81.png"
+]
+},
+{
+"name": "7-II-26PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1095,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"7II26PGm.png",
+"7II26PG.png"
+]
+},
+{
+"name": "7-II-26PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1096,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"7II26PGmgm.png",
+"7II26PGmg.png"
+]
+},
+{
+"name": "7-II-26PG 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1097,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"7II26PG81m.png",
+"7II26PG81.png"
+]
+},
+{
+"name": "8-II-26PG 75mm AT",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1098,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"8II26PG75m.png",
+"8II26PG75.png"
+]
+},
+{
+"name": "8-II-26PG 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1099,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"8II26PG81m.png",
+"8II26PG81.png"
+]
+},
+{
+"name": "8-II-26PG 76.2mm IG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1100,
+"protos": [
+"",
+"unit"
+],
+"png": [
+"8II26PGIGm.png",
+"8II26PGIG.png"
+]
+},
+{
+"name": "8-II-26PG Pio",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"II/26 SS PG"
+],
+"gpid": 1101,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"8II26PGPm.png",
+"8II26PGPio.png"
+]
+},
+{
+"name": "10-III-26PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"III/26 SS PG"
+],
+"gpid": 1102,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"10III26PGm.png",
+"10III26PG.png"
+]
+},
+{
+"name": "10-III-26PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"III/26 SS PG"
+],
+"gpid": 1103,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"10III26PGmgm.png",
+"10III26PGmg.png"
+]
+},
+{
+"name": "10-III-26PG Sdkfz 251/9",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"III/26 SS PG"
+],
+"gpid": 1104,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"10III26PgSdkfzm.png",
+"10III26PGSkdfz.png"
+]
+},
+{
+"name": "11-III-26PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"III/26 SS PG"
+],
+"gpid": 1105,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"11III26PGm.png",
+"11IIIPG.png"
+]
+},
+{
+"name": "11-III-26PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"III/26 SS PG"
+],
+"gpid": 1106,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"11III26PGmgm.png",
+"11III26PGmg.png"
+]
+},
+{
+"name": "11-III-26PG Sdkfz 251/9",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"III/26 SS PG"
+],
+"gpid": 1107,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"11III26PSdkfzm.png",
+"11III26PGSkdfz.png"
+]
+},
+{
+"name": "12-III-26PG 75mm AT",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"III/26 SS PG"
+],
+"gpid": 1111,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"12III26PG75m.png",
+"12III26PG75.png"
+]
+},
+{
+"name": "12-III-26PG 75mm IG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"III/26 SS PG"
+],
+"gpid": 1113,
+"protos": [
+"",
+"unit"
+],
+"png": [
+"12III26PGIGm.png",
+"12III26PGIG.png"
+]
+},
+{
+"name": "13-26PG 150mm IG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"26 SS PG"
+],
+"gpid": 1126,
+"protos": [
+"",
+"unit"
+],
+"png": [
+"1326PGIGm.png",
+"1326PGIG.png"
+]
+},
+{
+"name": "15-26PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"26 SS PG"
+],
+"gpid": 1115,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"1526PGm.png",
+"1526PG.png"
+]
+},
+{
+"name": "15-26PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"26 SS PG"
+],
+"gpid": 1116,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"1526PGmgm.png",
+"1526PGmg.png"
+]
+},
+{
+"name": "15-26PG 75mm AT",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"26 SS PG"
+],
+"gpid": 1124,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"1526PG75m.png",
+"1526PG75.png"
+]
+},
+{
+"name": "16-26PG Pio",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"26 SS PG"
+],
+"gpid": 1118,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"1626PGPm.png",
+"1626PGPio.png"
+]
+},
+{
+"name": "16-26PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"26 SS PG"
+],
+"gpid": 1119,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"1626PGmgm.png",
+"1626PGmng.png"
+]
+},
+{
+"name": "16-26PG 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"26 SS PG"
+],
+"gpid": 1120,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"1626PG81m.png",
+"1626PG81.png"
+]
+},
+{
+"name": "9-III-25PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"25 SS PG"
+],
+"gpid": 1128,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"9III25PGm.png",
+"9III25PG.png"
+]
+},
+{
+"name": "9-III-25PG MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"25 SS PG"
+],
+"gpid": 1129,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"9III25PGmgm.png",
+"9III25PGmg.png"
+]
+},
+{
+"name": "9-III-25PG 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"25 SS PG"
+],
+"gpid": 1130,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"9III25PG81m.png",
+"9III25PG81.png"
+]
+},
+{
+"name": "14-25PG 20mm AA",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"25 SS PG"
+],
+"gpid": 1139,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"1425PgAAm.png",
+"1425PGAA.png"
+]
+},
+{
+"name": "15-25PG 75mm AT",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"25 SS PG"
+],
+"gpid": 1137,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"1525PG75m.png",
+"1525PG75.png"
+]
+},
+{
+"name": "15-25PG Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"25 SS PG"
+],
+"gpid": 1131,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"1525PGm.png",
+"1525PG.png"
+]
+},
+{
+"name": "1-12Pio",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Pio"
+],
+"gpid": 1141,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"112Piom.png",
+"112PioPio.png"
+]
+},
+{
+"name": "1-12Pio MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Pio"
+],
+"gpid": 1142,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"112Piomgm.png",
+"112Piomg.png"
+]
+},
+{
+"name": "1-12Pio 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Pio"
+],
+"gpid": 1143,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"112Pio81m.png",
+"112Pio81.png"
+]
+},
+{
+"name": "1-12Pio Halftrack",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Pio"
+],
+"gpid": 1154,
+"protos": [
+"2-stepMtr",
+"unit"
+],
+"png": [
+"112PioHTm.png",
+"112PioHt.png"
+]
+},
+{
+"name": "2-12Pio Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Pio"
+],
+"gpid": 1144,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"212Piom.png",
+"212PioPio.png"
+]
+},
+{
+"name": "2-12Pio MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Pio"
+],
+"gpid": 1145,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"212Piomgm.png",
+"212Piomg.png"
+]
+},
+{
+"name": "2-12Pio 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Pio"
+],
+"gpid": 1146,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"212Pio81m.png",
+"212Pio81.png"
+]
+},
+{
+"name": "3-12Pio Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Pio"
+],
+"gpid": 1147,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"312Piom.png",
+"312PioPio.png"
+]
+},
+{
+"name": "3-12Pio MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Pio"
+],
+"gpid": 1148,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"312Piomgm.png",
+"312Piomg.png"
+]
+},
+{
+"name": "3-12Pio 81mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Pio"
+],
+"gpid": 1149,
+"protos": [
+"2-stepMtr",
+"mortar"
+],
+"png": [
+"312Pio81m.png",
+"312Pio81.png"
+]
+},
+{
+"name": "Begleit Inf",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"Begleit"
+],
+"gpid": 1192,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"Begl12m.png",
+"Begl12.png"
+]
+},
+{
+"name": "Begleit MG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"Begleit"
+],
+"gpid": 1193,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"Belg12mgm.png",
+"Begl12mg.png"
+]
+},
+{
+"name": "Begleit 75mm IG",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"Begleit"
+],
+"gpid": 1203,
+"protos": [
+"",
+"unit"
+],
+"png": [
+"Begl12IGm.png",
+"Begl12IG.png"
+]
+},
+{
+"name": "1-I-12Art Bty",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1205,
+"protos": [
+"I-12 Battery Artillery",
+"marker"
+],
+"png": [
+"1I12Ab.png",
+"1I12Artg.png"
+]
+},
+{
+"name": "2-I-12Art Bty",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1206,
+"protos": [
+"I-12 Battery Artillery",
+"marker"
+],
+"png": [
+"2I12Ab.png",
+"2I12Artg.png"
+]
+},
+{
+"name": "2-I-12Art Wespe",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1207,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"2I12AWm.png",
+"2I12ArtWespe.png"
+]
+},
+{
+"name": "3-I-12Art Bty",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1210,
+"protos": [
+"I-12 Battery Artillery",
+"marker"
+],
+"png": [
+"3I12Ab.png",
+"3I12Artg.png"
+]
+},
+{
+"name": "I-12Art Bn",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1219,
+"protos": [
+"Bn Artillery",
+"marker"
+],
+"png": [
+"I12Ab.png",
+"I12Artg.png"
+]
+},
+{
+"name": "4-II-12Art Bty",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1211,
+"protos": [
+"II-12 Battery Artillery",
+"marker"
+],
+"png": [
+"4II12Ab.png",
+"4II12Artg.png"
+]
+},
+{
+"name": "5-II-12Art Bty",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1212,
+"protos": [
+"II-12 Battery Artillery",
+"marker"
+],
+"png": [
+"5II12Ab.png",
+"5II12Artg.png"
+]
+},
+{
+"name": "6-II-12Art Bty",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1213,
+"protos": [
+"II-12 Battery Artillery",
+"marker"
+],
+"png": [
+"6II12Ab.png",
+"6II12Artg.png"
+]
+},
+{
+"name": "II-12Art Bn",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1220,
+"protos": [
+"Bn Artillery",
+"marker"
+],
+"png": [
+"II12Ab.png",
+"II12Ag.png"
+]
+},
+{
+"name": "7-III-12Art Bty",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1214,
+"protos": [
+"III-12 Battery Artillery",
+"marker"
+],
+"png": [
+"7III12Ab.png",
+"7III12Artg.png"
+]
+},
+{
+"name": "8-III-12Art Bty",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1215,
+"protos": [
+"III-12 Battery Artillery",
+"marker"
+],
+"png": [
+"8III12Ab.png",
+"8III12Artg.png"
+]
+},
+{
+"name": "9-III-12Art Bty",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1216,
+"protos": [
+"III-12 Battery Artillery",
+"marker"
+],
+"png": [
+"9III12Ab.png",
+"9III12Artg.png"
+]
+},
+{
+"name": "10-III-12Art Bty",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1217,
+"protos": [
+"III-12 Battery Artillery",
+"marker"
+],
+"png": [
+"10III12Ab.png",
+"10III12Artg.png"
+]
+},
+{
+"name": "III-12Art Bn",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1221,
+"protos": [
+"Bn Artillery",
+"marker"
+],
+"png": [
+"III12Ab.png",
+"III12Artg.png"
+]
+},
+{
+"name": "112 Rocket",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Art"
+],
+"gpid": 1218,
+"protos": [
+"Rocket",
+"marker"
+],
+"png": [
+"112Werfg.png"
+]
+},
+{
+"name": "2-12Flak 88mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Flak"
+],
+"gpid": 1222,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"212Fl88m.png",
+"212Fl88.png"
+]
+},
+{
+"name": "3-12Flak 88mm",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Flak"
+],
+"gpid": 1223,
+"protos": [
+"",
+"AT"
+],
+"png": [
+"312Fl88m.png",
+"312Fl88.png"
+]
+},
+{
+"name": "2-12Flak",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Flak"
+],
+"gpid": 1224,
+"protos": [
+"88mm Battery Artillery",
+"marker"
+],
+"png": [
+"212Flb.png",
+"212Flg.png"
+]
+},
+{
+"name": "3-12Flak",
+"path": [
+"Game Pieces",
+"German",
+"12SS",
+"12SS Flak"
+],
+"gpid": 1225,
+"protos": [
+"88mm Battery Artillery",
+"marker"
+],
+"png": [
+"312Flb.png",
+"312Flg.png"
+]
+},
+{
+"name": "716 MG",
+"path": [
+"Game Pieces",
+"German",
+"716 Inf Div"
+],
+"gpid": 1226,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"716IDmgm.png",
+"716IDmg.png"
+]
+},
+{
+"name": "902 PG Lehr",
+"path": [
+"Game Pieces",
+"German",
+"902 PG Lehr"
+],
+"gpid": 1228,
+"protos": [
+"5steps",
+"unit"
+],
+"png": [
+"902PGLm.png",
+"902PGL.png"
+]
+},
+{
+"name": "902 PG Lehr MG",
+"path": [
+"Game Pieces",
+"German",
+"902 PG Lehr"
+],
+"gpid": 1227,
+"protos": [
+"2-stepper",
+"unit"
+],
+"png": [
+"902PGLmgm.png",
+"902PGLmg.png"
+]
+},
+{
+"name": "101 Pz Tiger I(2)",
+"path": [
+"Game Pieces",
+"German",
+"101 SS Pz Bn"
+],
+"gpid": 1230,
+"protos": [
+"2-stepMtr",
+"armor"
+],
+"png": [
+"101PzTg2m.png",
+"101PzTg2.png"
+]
+},
+{
+"name": "101 Pz Tiger I(3)",
+"path": [
+"Game Pieces",
+"German",
+"101 SS Pz Bn"
+],
+"gpid": 1231,
+"protos": [
+"threesome",
+"armor"
+],
+"png": [
+"101PzTgm.png",
+"101PzTg3.png"
+]
+},
+{
+"name": "Ger 88mm Arti Depot",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1347,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "Ger I Arti Depot",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1361,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "Ger II Arti Depot",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1363,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "Ger III Arti Depot",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1365,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "Ger Bn Arti Depot",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1369,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "Ger Rocket",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1367,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "CW 12FA Arti Depot",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1351,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "CW 13FA Arti Depot",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1355,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "CW 79FA Arti Depot",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1357,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "CW Arti Bn Depot",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1349,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "CW Pre-Plotted Arti Bn",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1359,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "CW Naval Arti Depot",
+"path": [
+"Game Pieces",
+"Arty Depot"
+],
+"gpid": 1353,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "Overlay left",
+"path": [
+"Overlays"
+],
+"gpid": 1018,
+"protos": [],
+"png": []
+},
+{
+"name": "Overlay right",
+"path": [
+"Overlays"
+],
+"gpid": 1019,
+"protos": [],
+"png": []
+},
+{
+"name": "Overlay top",
+"path": [
+"Overlays"
+],
+"gpid": 1040,
+"protos": [],
+"png": []
+},
+{
+"name": "messgerät",
+"path": [
+"Overlays"
+],
+"gpid": 1058,
+"protos": [],
+"png": []
+},
+{
+"name": "102 RHA 2 pdr non-p",
+"path": [
+"Overlays"
+],
+"gpid": 1061,
+"protos": [
+"armor"
+],
+"png": [
+"Ariete-102RHA_nonportee_b.png",
+"Ariete-102RHA_nonportee.png"
+]
+},
+{
+"name": "HE Ammo",
+"path": [
+"Overlays"
+],
+"gpid": 1069,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "HE Ammo",
+"path": [
+"Overlays"
+],
+"gpid": 1070,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "HE Ammo",
+"path": [
+"Overlays"
+],
+"gpid": 1071,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "HE Ammo",
+"path": [
+"Overlays"
+],
+"gpid": 1072,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "HE Ammo",
+"path": [
+"Overlays"
+],
+"gpid": 1073,
+"protos": [],
+"png": [
+"blank.png"
+]
+},
+{
+"name": "diceTray",
+"path": [],
+"gpid": 1345,
+"protos": [],
+"png": [
+"D6-1-red.png",
+"D6-2-red.png",
+"D6-3-red.png",
+"D6-4-red.png",
+"D6-5-red.png",
+"D6-6-red.png",
+"D6-1-white.png",
+"D6-2-white.png",
+"D6-3-white.png",
+"D6-4-white.png",
+"D6-5-white.png",
+"D6-6-white.png"
+]
+}
+]

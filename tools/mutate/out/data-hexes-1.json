@@ -1,0 +1,322 @@
+[
+ {
+  "file": "hexes.json",
+  "path": "1.27.1",
+  "from": 802.3,
+  "to": 803.3,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "3.12.0",
+  "from": 244,
+  "to": 245,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "4.30.1",
+  "from": 473.8,
+  "to": 474.8,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "6.15.0",
+  "from": 487.9,
+  "to": 488.9,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "7.34.1",
+  "from": 145.3,
+  "to": 146.3,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "9.19.0",
+  "from": 731.9,
+  "to": 732.9,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "11.03.1",
+  "from": 3054.9,
+  "to": 3055.9,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "12.22.0",
+  "from": 975.8,
+  "to": 976.8,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "14.06.1",
+  "from": 2726.4,
+  "to": 2727.4,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "15.26.0",
+  "from": 1219.8,
+  "to": 1220.8,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "17.10.0",
+  "from": 1382.4,
+  "to": 1383.4,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "18.28.1",
+  "from": 661.5,
+  "to": 662.5,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "20.13.0",
+  "from": 1626.4,
+  "to": 1627.4,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "21.32.1",
+  "from": 333,
+  "to": 334,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "23.17.0",
+  "from": 1870.4,
+  "to": 1871.4,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "25.01.1",
+  "from": 3242.7,
+  "to": 3243.7,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "26.20.0",
+  "from": 2114.3,
+  "to": 2115.3,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "28.04.1",
+  "from": 2914.2,
+  "to": 2915.2,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "29.24.0",
+  "from": 2358.3,
+  "to": 2359.3,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "31.08.1",
+  "from": 2585.7,
+  "to": 2586.7,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "32.27.0",
+  "from": 2602.2,
+  "to": 2603.2,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "34.11.1",
+  "from": 2257.1,
+  "to": 2258.1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "35.31.0",
+  "from": 2846.2,
+  "to": 2847.2,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "37.15.1",
+  "from": 1928.6,
+  "to": 1929.6,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "38.34.0",
+  "from": 3090.2,
+  "to": 3091.2,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "40.18.1",
+  "from": 1600.1,
+  "to": 1601.1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "42.03.0",
+  "from": 3415.4,
+  "to": 3416.4,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "43.22.1",
+  "from": 1271.6,
+  "to": 1272.6,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "45.07.0",
+  "from": 3659.4,
+  "to": 3660.4,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "46.25.1",
+  "from": 943.1,
+  "to": 944.1,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "48.09.1",
+  "from": 2444.9,
+  "to": 2445.9,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "49.29.0",
+  "from": 3984.7,
+  "to": 3985.7,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "51.13.1",
+  "from": 2116.3,
+  "to": 2117.3,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "52.32.0",
+  "from": 4228.6,
+  "to": 4229.6,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "54.16.1",
+  "from": 1787.8,
+  "to": 1788.8,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "56.01.0",
+  "from": 4553.9,
+  "to": 4554.9,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "57.20.1",
+  "from": 1459.3,
+  "to": 1460.3,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "59.05.0",
+  "from": 4797.9,
+  "to": 4798.9,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "60.23.1",
+  "from": 1130.8,
+  "to": 1131.8,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ },
+ {
+  "file": "hexes.json",
+  "path": "62.08.0",
+  "from": 5041.8,
+  "to": 5042.8,
+  "killed": true,
+  "by": "cc_hexmap_oracle.js"
+ }
+]

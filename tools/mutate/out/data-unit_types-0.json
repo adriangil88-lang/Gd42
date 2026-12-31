@@ -1,0 +1,642 @@
+[
+ {
+  "file": "unit_types.json",
+  "path": "n_types",
+  "from": 27,
+  "to": 28,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp5_m2.move.ma",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp5_m2.fire.strength",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp5_m2.steps",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp5_m2.n_members",
+  "from": 11,
+  "to": 12,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_mg_fp3_m2.defense.value",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_mg_fp3_m2.fire.range",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_mg_fp3_m2.n_members",
+  "from": 14,
+  "to": 15,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_at37_fp2_m0.move.ma",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_at37_fp2_m0.fire.strength",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_at37_fp2_m0.steps",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_ig70_fp4_m0.move.ma",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_ig70_fp4_m0.defense.value",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_ig70_fp4_m0.fire.range",
+  "from": 14,
+  "to": 15,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_ig70_fp4_m0.n_members",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp5_m4.defense.value",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp5_m4.fire.strength",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp5_m4.steps",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp2_m5.move.ma",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp2_m5.fire.strength",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp2_m5.fire.range",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp2_m5.n_members",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp4_m1.defense.value",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp4_m1.fire.strength",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp4_m1.steps",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m1.move.ma",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m1.fire.strength",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m1.fire.range",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m1.n_members",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp3_m3.defense.value",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp3_m3.fire.range",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp3_m3.steps",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m3.move.ma",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m3.fire.strength",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m3.steps",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m3.n_members",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_m60_fp3_m1.defense.value",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_m60_fp3_m1.fire.range",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_m60_fp3_m1.n_members",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp4_m4.move.ma",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp4_m4.fire.strength",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp4_m4.steps",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_plt_fp4_m4.n_members",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_mg_fp2_m4.defense.value",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_mg_fp2_m4.fire.range",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_mg_fp2_m4.n_members",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp5_m1.move.ma",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp5_m1.fire.strength",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp5_m1.steps",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_m60_fp3_m2.move.ma",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_m60_fp3_m2.defense.value",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_m60_fp3_m2.fire.range",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_m60_fp3_m2.n_members",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp5_m2.defense.value",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp5_m2.fire.strength",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_plt_fp5_m2.steps",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp3_m2.move.ma",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp3_m2.fire.strength",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp3_m2.fire.range",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp3_m2.n_members",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_m81_fp4_m2.defense.value",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_m81_fp4_m2.fire.strength",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_m81_fp4_m2.steps",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_m81_fp4_m3.move.ma",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_m81_fp4_m3.fire.strength",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_m81_fp4_m3.fire.range",
+  "from": 20,
+  "to": 21,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.jp_m81_fp4_m3.n_members",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_art105_fp6_m0.defense.value",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_art105_fp6_m0.fire.range",
+  "from": 40,
+  "to": 41,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_art105_fp6_m0.steps",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_aa20_fp4_m0.move.ma",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_aa20_fp4_m0.fire.strength",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_aa20_fp4_m0.steps",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_aa20_fp4_m0.n_members",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m2.defense.value",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m2.fire.range",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_mg_fp2_m2.n_members",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_p400.point_kill_number",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "br_air_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_p400.n_members",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "br_units_ocr_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.us_f4f.area_fire",
+  "from": 18,
+  "to": 19,
+  "killed": true,
+  "by": "br_air_oracle.js"
+ }
+]

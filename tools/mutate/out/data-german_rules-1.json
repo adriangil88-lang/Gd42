@@ -1,0 +1,42 @@
+[
+ {
+  "file": "german_rules.json",
+  "path": "baterias.tabla.1.baterias",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "baterias.tabla.3.baterias",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_150.Smoke",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_155_francesa.Smoke",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.105mm_adiciones.cada_vez.HE",
+  "from": 50,
+  "to": 51,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ }
+]

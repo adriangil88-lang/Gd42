@@ -1,0 +1,242 @@
+[
+ {
+  "file": "vsav_campaign.json",
+  "path": "37.x",
+  "from": 838,
+  "to": 839,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "75.x",
+  "from": 352,
+  "to": 353,
+  "killed": true,
+  "by": "omaha_module_oracle.js"
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "113.y",
+  "from": 415,
+  "to": 416,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "152.x",
+  "from": 8066,
+  "to": 8067,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "190.x",
+  "from": 424,
+  "to": 425,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "228.y",
+  "from": 818,
+  "to": 819,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "266.y",
+  "from": 661,
+  "to": 662,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "305.x",
+  "from": 250,
+  "to": 251,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "343.y",
+  "from": 288,
+  "to": 289,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "389.y",
+  "from": 288,
+  "to": 289,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "428.x",
+  "from": 511,
+  "to": 512,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "466.x",
+  "from": 81,
+  "to": 82,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "504.y",
+  "from": 535,
+  "to": 536,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "543.x",
+  "from": 736,
+  "to": 737,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "585.x",
+  "from": 593,
+  "to": 594,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "623.y",
+  "from": 1037,
+  "to": 1038,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "661.y",
+  "from": 529,
+  "to": 530,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "700.x",
+  "from": 558,
+  "to": 559,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "738.y",
+  "from": 381,
+  "to": 382,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "776.y",
+  "from": 637,
+  "to": 638,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "815.x",
+  "from": 193,
+  "to": 194,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "853.x",
+  "from": 708,
+  "to": 709,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "891.y",
+  "from": 823,
+  "to": 824,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "930.x",
+  "from": 642,
+  "to": 643,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "968.x",
+  "from": 781,
+  "to": 782,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "1006.y",
+  "from": 1052,
+  "to": 1053,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "1044.y",
+  "from": 849,
+  "to": 850,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "1083.x",
+  "from": 629,
+  "to": 630,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "1121.y",
+  "from": 288,
+  "to": 289,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "vsav_campaign.json",
+  "path": "1159.y",
+  "from": 80,
+  "to": 81,
+  "killed": false,
+  "by": null
+ }
+]

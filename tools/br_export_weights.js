@@ -1,0 +1,7 @@
+// Exporta los pesos aprendidos (localStorage del contexto de entrenamiento) a web/assets/games/br/ai_weights.json con pesos POR BANDO (nivel 3). Uso: node tools/br_export_weights.js [/tmp/br_train_ctx/learn_state.json]
+const fs = require('fs'), path = require('path'); const f = process.argv[2] || '/tmp/br_train_ctx/learn_state.json';
+const o = JSON.parse(fs.readFileSync(f, 'utf8')); const r6 = x => +x.toFixed(4); const sides = {}, meta = {};
+for (const sd of ['german', 'soviet']) { const s = o.sets[sd + ':3']; if (!s) throw new Error('sin conjunto ' + sd + ':3'); sides[sd] = Object.fromEntries(Object.entries(s.w).map(([k, v]) => [k, r6(v)])); meta[sd] = { partidas: s.n, victorias: s.wins, base: r6(s.b) }; }
+const keys = Object.keys(sides.german), weights = Object.fromEntries(keys.map(k => [k, r6((sides.german[k] + sides.soviet[k]) / 2)]));
+const out = { weights, sides, trained_on: 'BR 5.2–5.4 IA(3) vs IA(3) en Chromium (tools/br_train.js); autoaprendizaje (1+1)-ES de learn.js', games: o.games, meta, note: 'El japonés (german) no gana ninguna partida de 5.2–5.4 con el reglamento exacto (victoria histórica EE.UU.): su pesos se optimizan por recompensa (daño/progreso), no por victoria.' };
+fs.writeFileSync(path.join(__dirname, '..', 'web/assets/games/br/ai_weights.json'), JSON.stringify(out)); console.log(JSON.stringify({ games: o.games, meta, mort70: [sides.german.mort70, sides.soviet.mort70], navAim: [sides.german.navAim, sides.soviet.navAim], recap: [sides.german.recap, sides.soviet.recap] }));

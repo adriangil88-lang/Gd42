@@ -1,0 +1,482 @@
+[
+ {
+  "file": "markers.json",
+  "path": "markers.0.name",
+  "from": "Artillery Flare",
+  "to": "Artillery Flare~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.0.images.0",
+  "from": "art-flare.png",
+  "to": "art-flare.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.1.images.0",
+  "from": "misc_mortar-flare_b.png",
+  "to": "misc_mortar-flare_b.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.2.images.0",
+  "from": "misc_Artsmoke_b.png",
+  "to": "misc_Artsmoke_b.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.3.function",
+  "from": "smoke",
+  "to": "smoke~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.4.function",
+  "from": "status",
+  "to": "status~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.5.group",
+  "from": "MISC",
+  "to": "MISC~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.5.images.1",
+  "from": "impulse-1.png",
+  "to": "impulse-1.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.6.images.0",
+  "from": "misc_mine-breached_b.png",
+  "to": "misc_mine-breached_b.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.7.function",
+  "from": "terrain",
+  "to": "terrain~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.8.group",
+  "from": "MISC",
+  "to": "MISC~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.8.images.1",
+  "from": "smoke-2.png",
+  "to": "smoke-2.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.9.images.0",
+  "from": "misc_steploss-1.png",
+  "to": "misc_steploss-1.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.10.name",
+  "from": "Suppressed",
+  "to": "Suppressed~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.10.images.0",
+  "from": "misc_paralized_b.png",
+  "to": "misc_paralized_b.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.11.function",
+  "from": "aid",
+  "to": "aid~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.12.function",
+  "from": "turn_track",
+  "to": "turn_track~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.13.group",
+  "from": "MISC",
+  "to": "MISC~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.14.group",
+  "from": "MISC",
+  "to": "MISC~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.15.group",
+  "from": "MISC",
+  "to": "MISC~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.15.images.2",
+  "from": "brown_KTX75.png",
+  "to": "brown_KTX75.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.15.images.5",
+  "from": "pink_KTX75.png",
+  "to": "pink_KTX75.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.16.name",
+  "from": "Small Marker",
+  "to": "Small Marker~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.16.images.1",
+  "from": "blue20x20.png",
+  "to": "blue20x20.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.16.images.4",
+  "from": "purple20x20.png",
+  "to": "purple20x20.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.17.name",
+  "from": "German Fire",
+  "to": "German Fire~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.17.images.1",
+  "from": "germ_firing.png",
+  "to": "germ_firing.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.18.function",
+  "from": "fire_status",
+  "to": "fire_status~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.19.group",
+  "from": "Referee",
+  "to": "Referee~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.20.group",
+  "from": "Referee",
+  "to": "Referee~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.21.group",
+  "from": "Referee",
+  "to": "Referee~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.22.name",
+  "from": "German 75mm AT",
+  "to": "German 75mm AT~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.23.name",
+  "from": "German 75mm IG",
+  "to": "German 75mm IG~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.24.name",
+  "from": "German 76.2mm AT",
+  "to": "German 76.2mm AT~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.24.images.0",
+  "from": "germ_76-2mmAT.png",
+  "to": "germ_76-2mmAT.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.25.images.0",
+  "from": "germ_81mm.png",
+  "to": "germ_81mm.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.26.images.0",
+  "from": "germ_88mmAA.png",
+  "to": "germ_88mmAA.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.27.function",
+  "from": "unit_type_silhouette",
+  "to": "unit_type_silhouette~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.28.function",
+  "from": "unit_type_silhouette",
+  "to": "unit_type_silhouette~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.29.function",
+  "from": "unit_type_silhouette",
+  "to": "unit_type_silhouette~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.30.function",
+  "from": "unit_type_silhouette",
+  "to": "unit_type_silhouette~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.31.group",
+  "from": "Referee",
+  "to": "Referee~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.32.group",
+  "from": "Referee",
+  "to": "Referee~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.33.group",
+  "from": "Referee",
+  "to": "Referee~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.34.name",
+  "from": "German Sdkfz 6/2",
+  "to": "German Sdkfz 6/2~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.35.name",
+  "from": "German Ski",
+  "to": "German Ski~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.36.name",
+  "from": "German StuG III",
+  "to": "German StuG III~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.36.images.0",
+  "from": "germ_Stug-III.png",
+  "to": "germ_Stug-III.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.37.images.0",
+  "from": "sov_45mmAT.png",
+  "to": "sov_45mmAT.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.38.images.0",
+  "from": "sov_76-2mm_IG.png",
+  "to": "sov_76-2mm_IG.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.39.images.0",
+  "from": "sov_76-2mmAT.png",
+  "to": "sov_76-2mmAT.png~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.40.function",
+  "from": "unit_type_silhouette",
+  "to": "unit_type_silhouette~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.41.function",
+  "from": "unit_type_silhouette",
+  "to": "unit_type_silhouette~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.42.function",
+  "from": "unit_type_silhouette",
+  "to": "unit_type_silhouette~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.43.group",
+  "from": "Referee",
+  "to": "Referee~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.44.group",
+  "from": "Referee",
+  "to": "Referee~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.45.group",
+  "from": "Referee",
+  "to": "Referee~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.46.name",
+  "from": "Soviet MG",
+  "to": "Soviet MG~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.47.name",
+  "from": "Soviet T-60",
+  "to": "Soviet T-60~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ },
+ {
+  "file": "markers.json",
+  "path": "markers.48.name",
+  "from": "Soviet T-70",
+  "to": "Soviet T-70~",
+  "killed": true,
+  "by": "vmod_pieces_oracle.js"
+ }
+]

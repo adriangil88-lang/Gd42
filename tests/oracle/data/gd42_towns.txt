@@ -1,0 +1,58 @@
+Town List
+The following list gives the location of all towns
+Points for victory towns are also given, with the date of
+capture.
+Village Location VPs Captured
+Aleksandrovka N57.16 3
+Anosovo W8.30
+Belikovo W28.51 1 12/2
+Boevka W36.45
+Bogdashkino S46.07
+Bogoroditskoe W37.35
+Bolshie Merkushi S13.29 2 12/1
+Bolshoe Boryantino S34.01
+Dunino W3.44 2 12/3
+Galichkina S25.08 1 12/1
+Glukhovo N51.11
+Goncharova W24.07 1 11/29
+Gordeevo N47.07 2
+Gorovatka S24.26 2 12/1
+Gusevo N57.31 3
+Karskaya W5.07 2 11/29
+Khoroshevo N56.19
+Khudulikha S60.19 2
+Korenevka S27.12
+Kotenitsi N22.08
+Krivusha S58.33
+Kutsovlevo N35.05
+Ladishino W10.16
+Lapkovo N5.12
+Lomov N12.23		
+Malenkie Merkushi S16.31
+Martinovo S34.31
+Misyulkin S26.34
+Motkino N23.27
+Nikolskoe W30.22
+Novaya Boyarshchina S49.14 1 12/2
+Noviki W29.18 1 11/29
+Nyui S46.30
+Osinovka S6.01
+Pelyukhovka S52.21
+Pochinok W1.32
+Prudyanka S20.33
+Pustoshka N28.07
+Rubtsovo W8.25
+Rusino S35.06
+Shernosekovo S29.27
+Smolkovo (N) S11.17 1 11/30
+Smolkovo (S) S10.11
+Sosnovatka N19.31
+Starukhi W15.27 1 11/28
+Tarkhovo W25.31
+Titov W39.08
+Travino W12.32 2 12/1
+Vasil'tsova W34.38 2 12/1
+Vaskovo N35.19 2
+Vereista N24.04 2 12/3
+Voronino W27.42
+Yamishche N14.22

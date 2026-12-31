@@ -1,0 +1,202 @@
+[
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Mist",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Mist",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Mist",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Mist",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Clear",
+  "from": 75,
+  "to": 76,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Clear",
+  "from": 75,
+  "to": 76,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Clear",
+  "from": 75,
+  "to": 76,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Clear",
+  "from": 75,
+  "to": 76,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Lt. Rain",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Lt. Rain",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Lt. Rain",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Hvy Rain",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Hvy Rain",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Hvy Rain",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.3.visibilidad.Hvy Rain",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.misma playa, sector equivocado (solo con op sheets)",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.misma playa, sector equivocado (solo con op sheets)",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.misma playa, sector equivocado (solo con op sheets)",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.playa adyacente a la correcta",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.playa adyacente a la correcta",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.playa adyacente a la correcta",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.playa adyacente a la correcta",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.dos o más playas de la correcta",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.dos o más playas de la correcta",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ },
+ {
+  "file": "general_rules.json",
+  "path": "4.8.retrasos.dos o más playas de la correcta",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_general_oracle.js"
+ }
+]

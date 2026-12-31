@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14171a"><link rel="icon" href="icons/icon.svg" type="image/svg+xml"><meta name="apple-mobile-web-app-capable" content="yes"><title>Großdeutschland '42</title>
+<style>
+:root{--bg:#14171a;--panel:#1d2227;--ink:#e6e8ea;--mut:#98a2ab;--acc:#d6a84a;--ger:#8b97a6;--sov:#c4553f}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px system-ui,sans-serif;overflow:hidden}
+#top{position:fixed;inset:0 0 auto 0;height:44px;display:flex;gap:8px;align-items:center;padding:0 12px;background:var(--panel);z-index:3;border-bottom:1px solid #000}
+#top b{color:var(--acc)}button,select{background:#2a3138;color:var(--ink);border:1px solid #3a444d;border-radius:6px;padding:6px 10px;font:inherit}
+button.on{border-color:var(--acc);color:var(--acc)}
+#map{position:fixed;left:0;top:44px;width:100vw;height:calc(100vh - 44px);touch-action:none;cursor:grab}
+#info{position:fixed;left:8px;bottom:8px;background:#000a;padding:6px 10px;border-radius:6px;z-index:3;max-width:70vw}
+</style>
+</head>
+<body>
+<div id="top"><b>GD'42</b><span id="stat">cargando…</span><span style="flex:1"></span>
+<button id="bGrid" class="on">Rejilla</button><button id="bTer">Terreno</button></div>
+<canvas id="map"></canvas><div id="info">—</div>
+<script src="src/hex.js"></script>
+<script src="src/viewer.js"></script>
+</body>
+</html>

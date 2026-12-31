@@ -1,0 +1,252 @@
+{
+"_source": "BR: datos de PLAN 3z5/3z6/3z15 (BR_Rules.pdf). Munición de artillería y refuerzos con horario: LÍMITE, aún sin mecánica (ver PLAN)",
+"game": {
+"name": "Bloody Ridge",
+"series": "TCS #14 (reglas TCS 3.1 + cambios 4.0)",
+"hexScaleNote": "",
+"maps": []
+},
+"special_rules": {
+"snow": {
+"ref": "",
+"roll": "",
+"effects": []
+},
+"consolidation": {
+"ref": "",
+"when": "",
+"text": ""
+},
+"command": {
+"germanPrep": 2,
+"sovietPrepAttackMove": 7,
+"sovietPrepDefAndReserveActivation": "",
+"sovietNoSizeStaff": true,
+"nightAttackRestriction": {
+"ref": "",
+"from": "",
+"roll": "",
+"failure": ""
+},
+"sovietOpSheetLimits": {
+"maxImplemented": 6,
+"maxUnimplemented": 6,
+"sheets": [],
+"footnote": "",
+"restrictions": []
+},
+"germanHigherIntent": "",
+"sovietHigherIntent": ""
+},
+"setupCodes": {
+"ref": "",
+"losses": "",
+"subunits": "",
+"moraleStart": 0,
+"stepLossesFreeChoice": true
+},
+"setupOrder": {
+"ref": "",
+"text": ""
+},
+"reinforcements": {
+"ref": "",
+"text": ""
+},
+"artilleryAmmo": {
+"ref": "",
+"text": ""
+},
+"minefields": {
+"ref": "",
+"text": ""
+},
+"german": {
+"artilleryBatteries": [],
+"TRP": "",
+"onMapArtillery": "",
+"airPower": "",
+"movementRestrictions": "",
+"replacements": "",
+"radioIntercept": ""
+},
+"soviet": {
+"artillery": [],
+"battalionFires": "",
+"fastFire": "",
+"katyusha": "",
+"spotters": "",
+"preplanned": "",
+"mortars": "",
+"air": "",
+"tankRestrictions": {
+"3.4a": "",
+"3.4b": ""
+},
+"tanksAsCarriers": "",
+"commissars": "",
+"southernFlank": "",
+"replacements": ""
+}
+},
+"victory": {
+"scenarioShifts": {
+"germanOneLevelFor": [],
+"note": ""
+},
+"villageLimits": "",
+"holdingTerrain": "",
+"mapLimits": "",
+"campaignLevels": {
+"columns": [],
+"rows": {
+"29 Nov": [],
+"30 Nov": [],
+"1 Dec": [],
+"2 Dec": [],
+"3 Dec": [],
+"4 Dec": []
+},
+"evaluatedAt": ""
+}
+},
+"bridges": {
+"ref": "",
+"rules": []
+},
+"scenarios": [
+{
+"id": "5.2",
+"soviet": {
+"ammo": {}
+},
+"german": {
+"ammo": {
+"140mm": {
+"HE": 1,
+"Smk": 0,
+"Ill": 0
+},
+"127mm": {
+"HE": 3,
+"Smk": 0,
+"Ill": 0
+}
+}
+}
+},
+{
+"id": "5.3",
+"soviet": {
+"ammo": {
+"105mm": {
+"HE": 5,
+"Smk": 0,
+"Ill": 0
+}
+}
+},
+"german": {
+"ammo": {}
+}
+},
+{
+"id": "5.4",
+"soviet": {
+"ammo": {
+"105mm": {
+"HE": 100,
+"Smk": 2,
+"Ill": 5
+}
+}
+},
+"german": {
+"ammo": {}
+}
+},
+{
+"id": "5.5",
+"soviet": {
+"ammo": {}
+},
+"german": {
+"ammo": {
+"140mm": {
+"HE": 1,
+"Smk": 0,
+"Ill": 0
+},
+"127mm": {
+"HE": 3,
+"Smk": 0,
+"Ill": 0
+}
+}
+}
+}
+],
+"scenarioNotes": "",
+"townList": [],
+"townListNote": "",
+"orderOfBattle": {
+"german": {
+"KG Hoernlein": {
+"Großdeutschland ID (part)": [],
+"86th ID (part)": [],
+"95th ID (part)": [],
+"110th ID (part)": [],
+"253rd ID (part)": [],
+"2nd Pz Div (part)": [],
+"XXIII Korps and AOK.9": []
+}
+},
+"soviet": {
+"22nd Army (part)": {
+"185th Rifle Division (part)": [],
+"114th Rifle Brigade": [],
+"39th Separate Tank Rgt": "",
+"376th Howitzer Rgt": "",
+"3rd Mechanized Corps": {
+"1st Guard Tank Bde": [],
+"49th Tank Bde": [],
+"1st Mechanized Bde": [],
+"3rd Mechanized Bde": [],
+"10th Mechanized Bde": []
+},
+"35th Anti-Tank Rgt": [],
+"405th Guard Mortar Bn": ""
+}
+}
+},
+"germanOrderOfArrival": [],
+"germanOrderOfArrivalNote": "",
+"sovietOrderOfArrival": [],
+"sovietArtilleryAmmoTable": {
+"columns": [],
+"rows": {
+"4.1, 4.2": [],
+"4.3, 4.4, 4.7": [],
+"4.5": [],
+"4.6, 4.9": [],
+"4.8": [],
+"Reinf (0300*)": []
+},
+"note": ""
+},
+"errata": {
+"_source": "",
+"ammo": {}
+},
+"batteryFrom": {
+"5.4": {
+"N-5-11 Battery": "13 Sep 2100",
+"P-5-11 Battery": "13 Sep 2100"
+},
+"5.5": {
+"N-5-11 Battery": "13 Sep 2100",
+"P-5-11 Battery": "13 Sep 2100"
+}
+},
+"brNavalTurn": "2100"
+}

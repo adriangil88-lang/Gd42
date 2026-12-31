@@ -1,0 +1,322 @@
+[
+ {
+  "file": "roster.json",
+  "path": "units.16.steps_max",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.51.steps_max",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.85.steps_max",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.120.steps_max",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.155.steps_max",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.189.steps_max",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.224.steps_max",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.259.steps_max",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.293.steps_max",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.328.steps_max",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.363.steps_max",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.398.steps_max",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.432.steps_max",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.467.steps_max",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.502.steps_max",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.536.steps_max",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.571.steps_max",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.606.steps_max",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.640.steps_max",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.675.steps_max",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.710.steps_max",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.745.steps_max",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.779.steps_max",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.814.steps_max",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.849.steps_max",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.883.steps_max",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.918.steps_max",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.953.steps_max",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.987.steps_max",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.1 (Hist.).soviet.units.0.n_units",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.1.soviet.units.4.n_units",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.2 (Hist.).soviet.units.2.losses.0.0",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.2.german.units.5.n_units",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.2.soviet.units.10.n_units",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.3.soviet.units.6.n_units",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.4.soviet.units.7.steps",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.6.german.units.2.losses.0.0",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.7.soviet.units.3.n_units",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.7.soviet.units.19.n_units",
+  "from": 18,
+  "to": 19,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "scenarios.5.8.german.units.9.n_units",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ }
+]

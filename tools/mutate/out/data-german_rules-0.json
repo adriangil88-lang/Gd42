@@ -1,0 +1,202 @@
+[
+ {
+  "file": "german_rules.json",
+  "path": "max_op_sheets",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "omaha_german_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "max_op_sheets",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "omaha_german_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "rocket_pits.cantidad",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_german_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "rocket_pits.cantidad",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_german_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "baterias.tabla.0.baterias",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "baterias.tabla.1.baterias",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "baterias.tabla.1.baterias",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "baterias.tabla.2.baterias",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "baterias.tabla.3.baterias",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "baterias.tabla.3.baterias",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "baterias.tabla.4.baterias",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_150.HE",
+  "from": 50,
+  "to": 51,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_150.HE",
+  "from": 50,
+  "to": 51,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_150.Smoke",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_150.Smoke",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_150.Illum",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_155_francesa.HE",
+  "from": 60,
+  "to": 61,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_155_francesa.HE",
+  "from": 60,
+  "to": 61,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_155_francesa.Smoke",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_155_francesa.Illum",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.por_bateria_155_francesa.Illum",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.105mm_adiciones.cada_vez.HE",
+  "from": 50,
+  "to": 51,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.105mm_adiciones.cada_vez.Smoke",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.105mm_adiciones.cada_vez.Smoke",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "german_rules.json",
+  "path": "municion.105mm_adiciones.cada_vez.Illum",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ }
+]

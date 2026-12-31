@@ -1,0 +1,144 @@
+{
+ "fuente": "OMH_Rules 3.1–3.4 (alemanas; Omaha Lives 3.3 modifica pillboxes)",
+ "release": {
+  "estados": "Released (se mueven y combaten normal) / Unreleased (solo tras liberarse con la tirada en la Variable Reinforcement Table del escenario, hecha en la Command Planning Phase)",
+  "tirada": "cada turno 1 o 2 dados según la tabla; si sale liberación de compañía o batería se libera una unidad terrestre en mapa o una batería fuera de mapa a elección; baterías según el Battery Composition Chart; se libera por batería, no por batallón; en escenarios de un mapa no hay unidades en mapa que liberar (tabla menor; la compañía entra como refuerzo); con «Variable Reinforcement» se trata como liberación o se tira en la 2.ª tabla; si la unidad ya está en juego, la liberación se pierde",
+  "entrada": "todos los refuerzos alemanes entran por cualquier punto del borde sur de los mapas en juego",
+  "automatica": "cualquier compañía alemana no liberada se libera si una unidad terrestre US mueve a ≤5 hexes de cualquiera de sus componentes; solo compañías individuales (no el batallón)",
+  "op_sheets": "refuerzos con op sheet implementada solo si se redactó antes de jugar; si no, pueden mover dos turnos y luego deben detenerse e implementar op sheets; las unidades en mapa sin liberar se consideran con op sheet y en reserva, preparadas antes"
+ },
+ "max_op_sheets": 6,
+ "pillbox": {
+  "tipo": "unidades de pill box (batallón del 726.º Inf); no son búnkeres de hormigón estereotipados",
+  "fuegos": "dos habilidades: puntual (como cañón AT) y de área (ametralladoras, mayor alcance y potencia); pueden disparar como dos unidades (blancos distintos, mismo blanco combinado, overwatch y marca de overwatch independientes)",
+  "restricciones": "nunca se mueven; sin moral; un paso; afectados por posiciones mejoradas",
+  "como_blanco": "blancos puntuales con defensa; solo se destruyen por (1) fuego de armas puntuales, (2) AT Rolls hechos dentro del hex del pill box, (3) Point Fire de artillería y morteros (solo rondas de artillería, nunca morteros); AT Rolls a alcance 1 o 2 sin efecto; las dos habilidades no se pueden atacar por separado; usan el modificador de posición mejorada; nunca dug in (libro) y siempre en modo fuego; nunca destruidos por aviación",
+  "lives_cambios": "Lives 3.3: se consideran dug in; defensa 6 (se ignora la de 4); AT roll desde hexes adyacentes (ya no hace falta estar en el hex)",
+  "conversion_voluntaria": "al comienzo de cualquier Mode Determination Phase el alemán puede convertir pill boxes en escuadras «PB Sqd» de infantería de 2 pasos (irreversible); se colocan en cualquier modo en el mismo hex",
+  "conversion_forzosa_d6": {
+   "1-2": "escuadra a fuerza completa",
+   "3-4": "escuadra menos un paso",
+   "5-6": "sin conversión (destruida o se rinde)"
+  },
+  "conversion_forzosa_notas": "solo para destrucción por fuego, no para la voluntaria; la escuadra aparece suppressed, no vuelve a ser atacada por los mismos fuegos ni por otras unidades US esa fase; la conversión no provoca overwatch",
+  "despliegue": "posiciones históricas solo de referencia; libre con restricciones: ningún pill box al lado del mar de la línea de hexes de obstáculo (todos al sur; variante: al sur de la marea más alta); ninguno a más de 5 hexes tierra adentro de esa línea",
+  "contadores_leidos": {
+   "Pill Box 75mm": "área 6 [12]; puntual 5 [7] 6",
+   "PB Sqd 726 Inf Rgt": "2 [6] 7"
+  }
+ },
+ "rocket_pits": {
+  "cantidad": 10,
+  "despliegue": "a ≤10 hexes tierra adentro de un hex de obstáculo de playa",
+  "mecanica": "un solo uso; disparan como morteros con sus habilidades y restricciones, sujetos a la tirada de puntería, nunca humo, eliminados al disparar (acierten o no); inmóviles, un paso, blanco puntual, siempre fuego; modificador de fuego de mortero en la Morale Table",
+  "targeting_d6": {
+   "1-3": "acierta el blanco previsto (puede combinarse con otros fuegos)",
+   "4-6": "falla: se resuelve el combate original y luego 1 dado de dirección y 1 de distancia (como ronda designadora) desde el hex original para ver dónde caen"
+  },
+  "contadores_leidos": {
+   "Rocket Pit": "10 [10]"
+  },
+  "destruccion": "nunca por fuego directo (área o puntual) ni morteros regulares (área); solo overrun, assault o Artillery and Mortar Point Fire Table; también por AT Rolls; el ataque errático no se combina con otros fuegos ni «gasta» al blanco"
+ },
+ "r88": {
+  "regla": "los 88 mm Flak usan los efectos de alcance como los cañones de carro, no «x1/2 a todos los alcances» de los AT normales; también los Pill Box 88"
+ },
+ "hummels": {
+  "fuego": "funcionan como morteros (indirecto con observador en el Direct Fire Segment; humo y overwatch; varios en el mismo ataque; no gastan munición), ignorando las reglas de artillería en mapa TCS 3.7e salvo fuego puntual directo",
+  "puntual": "pueden hacer fuego puntual directo como artillería en mapa (TCS 3.7e); el indirecto va por la Artillery and Mortar Point Fire Table contando como artillería"
+ },
+ "inf_guns": {
+  "tipo": "blancos Both (como cañones AT); solo fuego directo y solo efectivos en la Area Fire Table; moral como los AT; mueven y disparan como otras unidades",
+  "contador": "Inf Gun 4 [14] 0"
+ },
+ "bicicletas": {
+  "regla": "en hexes de carretera primaria y secundaria, moviéndose por carretera, pagan 1/2 del coste de infantería a pie (1/4 en primarias y secundarias, según el texto); solo si están a 6 o más hexes de cualquier unidad enemiga"
+ },
+ "baterias": {
+  "tabla": [
+   {
+    "bateria": "4/352 Bn",
+    "canones": "12x 150mm",
+    "baterias": 3
+   },
+   {
+    "bateria": "10/1716",
+    "canones": "4x 155mm (franceses)",
+    "baterias": 1
+   },
+   {
+    "bateria": "1/1352 Bn",
+    "canones": "12x 105mm",
+    "baterias": 3
+   },
+   {
+    "bateria": "3/1352 Bn",
+    "canones": "12x 105mm",
+    "baterias": 3
+   },
+   {
+    "bateria": "1/130 Arty/Lehr (solo escenario 9)",
+    "canones": "12x 150mm",
+    "baterias": 3
+   }
+  ],
+  "called_fire_delay": "2 para todos los 4/352 y 10/1716; el resto sin retraso",
+  "trp": "asignables antes de empezar; ninguno al lado del mar del Shingle"
+ },
+ "municion": {
+  "por_bateria_150": {
+   "HE": 50,
+   "Smoke": 7,
+   "Illum": 2
+  },
+  "por_bateria_155_francesa": {
+   "HE": 60,
+   "Smoke": 7,
+   "Illum": 2
+  },
+  "regla": "se añade al pool general cada vez que se libera otra batería del tipo",
+  "105mm_adiciones": {
+   "momentos": [
+    "1300 6 Jun",
+    "0700 7 Jun",
+    "1300 7 Jun"
+   ],
+   "cada_vez": {
+    "HE": 50,
+    "Smoke": 10,
+    "Illum": 3
+   },
+   "cuando": "al comienzo de la turn indicada, en los escenarios que la abarcan"
+  }
+ },
+ "llegada_historica": {
+  "uso": "solo en partida estrictamente histórica; se tira normal la liberación de compañía/batería; las compañías del 2/916 tiran retirada fuera de mapa al liberarse (escenario 1); se ignora el 11 o 12 (refuerzo variable) y no sirve para liberar más",
+  "llegadas": [
+   [
+    "1020 6 Jun",
+    "1/352 Panzer Jager"
+   ],
+   [
+    "1100 6 Jun",
+    "1/915, 2x AT de 14/915, 2x Inf Gun de 13/915, 2x Truck/915"
+   ],
+   [
+    "1700 6 Jun",
+    "Ersatz Bn/352"
+   ],
+   [
+    "2300 6 Jun",
+    "3/352 Panzer Jager"
+   ],
+   [
+    "1700 7 Jun",
+    "513/30 Mobile Bde"
+   ]
+  ]
+ },
+ "variante_lehr": {
+  "cuando": "tras 1800 6 Jun, con un refuerzo variable logrado (no liberación) el alemán puede sustituir por todo el 1/901/Lehr",
+  "entrada": "una compañía en la turn de la tirada y una más cada turn horaria (tropas de batallón cuentan como compañía) hasta entrar todo o acabar el escenario; no en el escenario 9",
+  "coste": "al final se desplaza un nivel de victoria a favor de EE. UU. además de otros desplazamientos"
+ }
+}

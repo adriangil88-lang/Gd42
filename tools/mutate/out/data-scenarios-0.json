@@ -1,0 +1,322 @@
+[
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.1 Fortress Norrey(Historical Set Up).0.xy.0",
+  "from": 2506,
+  "to": 2507,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.1 Fortress Norrey(Historical Set Up).19.xy.1",
+  "from": 1086,
+  "to": 1087,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.1 Fortress Norrey(Historical Set Up).39.xy.1",
+  "from": 1246,
+  "to": 1247,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.1 Fortress Norrey.3.xy.1",
+  "from": 1087,
+  "to": 1088,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.1 Fortress Norrey.23.xy.1",
+  "from": 1272,
+  "to": 1273,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.1 Fortress Norrey.43.xy.1",
+  "from": 1084,
+  "to": 1085,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.2 The Little Black Devils(Historical Set Up).7.xy.0",
+  "from": 1378,
+  "to": 1379,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.2 The Little Black Devils(Historical Set Up).27.xy.0",
+  "from": 1613,
+  "to": 1614,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.2 The Little Black Devils(Historical Set Up).47.xy.0",
+  "from": 2929,
+  "to": 2930,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.2 The Little Black Devils(Historical Set Up).67.xy.0",
+  "from": 448,
+  "to": 449,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.2 The Little Black Devils.13.xy.0",
+  "from": 1613,
+  "to": 1614,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.2 The Little Black Devils.32.xy.1",
+  "from": 1095,
+  "to": 1096,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.2 The Little Black Devils.52.xy.1",
+  "from": 1279,
+  "to": 1280,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.2 The Little Black Devils.72.xy.1",
+  "from": 1335,
+  "to": 1336,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.3 The Canadian Scots Counterattack.17.xy.1",
+  "from": 1313,
+  "to": 1314,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.3 The Canadian Scots Counterattack.37.xy.1",
+  "from": 1246,
+  "to": 1247,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.3 The Canadian Scots Counterattack.57.xy.0",
+  "from": 2835,
+  "to": 2836,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.4 Kampfgruppe Meyer.0.xy.0",
+  "from": 1472,
+  "to": 1473,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.4 Kampfgruppe Meyer.20.xy.0",
+  "from": 1143,
+  "to": 1144,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.4 Kampfgruppe Meyer.40.xy.0",
+  "from": 1143,
+  "to": 1144,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.4 Kampfgruppe Meyer.60.xy.0",
+  "from": 1895,
+  "to": 1896,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.5 Panzergruppe  Attack on Norrey.1.xy.1",
+  "from": 1081,
+  "to": 1082,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.5 Panzergruppe  Attack on Norrey.21.xy.1",
+  "from": 1272,
+  "to": 1273,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.5 Panzergruppe  Attack on Norrey.41.xy.1",
+  "from": 160,
+  "to": 161,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.6 Third Attack on Norrey.13.xy.1",
+  "from": 1147,
+  "to": 1148,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.6 Third Attack on Norrey.33.xy.0",
+  "from": 3023,
+  "to": 3024,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.6 Third Attack on Norrey.53.xy.0",
+  "from": 2412,
+  "to": 2413,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.7 Canadian Crucible  (Campaign Game).8.xy.0",
+  "from": 3590,
+  "to": 3591,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.7 Canadian Crucible  (Campaign Game).28.xy.0",
+  "from": 3631,
+  "to": 3632,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.7 Canadian Crucible  (Campaign Game).48.xy.0",
+  "from": 3577,
+  "to": 3578,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.7 Canadian Crucible  (Campaign Game).68.xy.0",
+  "from": 1707,
+  "to": 1708,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.7 Canadian Crucible  (Campaign Game).87.xy.1",
+  "from": 1275,
+  "to": 1276,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.7 Canadian Crucible  (Campaign Game).107.xy.1",
+  "from": 1332,
+  "to": 1333,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.7 Canadian Crucible  (Campaign Game).127.xy.1",
+  "from": 1244,
+  "to": 1245,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.7 Canadian Crucible  (Campaign Game).147.xy.1",
+  "from": 1309,
+  "to": 1310,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.8 Assault on Le Mesnil-Patry.12.xy.1",
+  "from": 1142,
+  "to": 1143,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.8 Assault on Le Mesnil-Patry.32.xy.0",
+  "from": 2130,
+  "to": 2131,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.8 Assault on Le Mesnil-Patry.52.xy.0",
+  "from": 2929,
+  "to": 2930,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.8 Assault on Le Mesnil-Patry.72.xy.0",
+  "from": 1284,
+  "to": 1285,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "scenarios.json",
+  "path": "scenarios.5.8 Assault on Le Mesnil-Patry.92.xy.0",
+  "from": 485,
+  "to": 486,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ }
+]

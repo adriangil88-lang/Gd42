@@ -1,0 +1,1840 @@
+{
+  "_source": "GD42_Rules.pdf pp.1-16 (transcrito a mano). Pendiente: expandir 'setup' a fichas concretas con el OB.",
+  "game": {
+    "name": "Großdeutschland '42",
+    "series": "TCS 4.02",
+    "hexScaleNote": "10 m contour interval (GD42 1.2b)",
+    "maps": [
+      "W",
+      "N",
+      "S"
+    ]
+  },
+  "special_rules": {
+    "snow": {
+      "ref": "1.1",
+      "roll": "2 dados en Command Phase de cada hora completa; comparar con el número de nieve del Day Record Track; >= => turno de nieve",
+      "effects": [
+        "usar coste de movimiento entre paréntesis del Terrain Effects Chart",
+        "visibilidad máxima 3 hexes",
+        "-2 desplazamiento de columna en Artillery Adjustment Table"
+      ]
+    },
+    "consolidation": {
+      "ref": "1.3",
+      "when": "Command Phase de cualquier turno nocturno",
+      "text": "Pelotones, MG y vehículos multipaso apilados o adyacentes, mismo batallón y tipo, no Suppressed/Paralyzed, pueden quitar pasos a una unidad y añadirlos a otra; sin asignar a batallón no pueden consolidar; las unidades eliminadas así NO cuentan para la moral de batallón"
+    },
+    "command": {
+      "germanPrep": 2,
+      "sovietPrepAttackMove": 7,
+      "sovietPrepDefAndReserveActivation": "ver 1.4b: 7 o 5 para Attack y Movement Op Sheets según formación (1.4g); 3 para cualquier tipo defensivo; 5 para activación de Reserva",
+      "sovietNoSizeStaff": true,
+      "nightAttackRestriction": {
+        "ref": "1.4f",
+        "from": "1700",
+        "roll": "1 dado en Command Phase vs halt number de la Turn Record Chart",
+        "failure": "todas las Attack Op Sheets activas del bando fallan; vehículos pasan a Unassigned y ejecutan Failure Instructions; resto implementa Hasty Defense (creándola si hace falta) o Failure Instructions a elección; Op Sheets nuevas respetan 1.4g; no se puede tirar para implementar Attack antes del turno 0300 pero las weighted turns se acumulan"
+      },
+      "sovietOpSheetLimits": {
+        "maxImplemented": 6,
+        "maxUnimplemented": 6,
+        "sheets": [
+          {
+            "n": 1,
+            "prep": 7,
+            "mustInclude": "1319 Rifle"
+          },
+          {
+            "n": 2,
+            "prep": 7,
+            "mustInclude": "114 Rifle"
+          },
+          {
+            "n": 3,
+            "prep": 5,
+            "mustInclude": "1 Gd Tk/49 Tk*"
+          },
+          {
+            "n": 4,
+            "prep": 5,
+            "mustInclude": "1 Mech"
+          },
+          {
+            "n": 5,
+            "prep": 5,
+            "mustInclude": "3 Mech"
+          },
+          {
+            "n": 6,
+            "prep": 5,
+            "mustInclude": "10 Mech"
+          }
+        ],
+        "footnote": "*Un batallón motorizado puede unirse a 1 Gd Tk/49 Tk desde 1, 3 o 10 Mech. Unidades del 39 Tk y 35 AT Regt pueden adjuntarse libremente a cualquier Op Sheet.",
+        "restrictions": [
+          "no Preliminary Instructions ni Alternates (TCS 6.14a, 6.14c), sí Reserves",
+          "no acumular weighted turns para un Attack Op Sheet ni implementarlo si alguna unidad está en otra Attack Op Sheet implementada",
+          "para ganar weighted turns o tirar implementación, todas las unidades en una Op Sheet no implementada deben estar fuera de mapa o poder trazar línea de <=5 hexes a un camino primario/secundario hacia el borde oeste libre de enemigos o a <=1 hex de enemigo y camino en todos los puntos",
+          "al implementar, las Attack Op Sheets soviéticas deben incluir la captura de UN (y solo un) VP Village alemán; reservas solo para ese fin"
+        ]
+      },
+      "germanHigherIntent": "detener el ataque soviético en el valle del Luchessa",
+      "sovietHigherIntent": "romper líneas alemanas y cortar la carretera Olenino-Smolensk"
+    },
+    "setupCodes": {
+      "ref": "1.5b",
+      "losses": "(#) pérdidas: pasos del tipo indicado, retirables como se quiera; Infantry incluye SMG pero no MG; eliminados no cuentan para moral de batallón/vehículo",
+      "subunits": "[#] solo parte de la unidad",
+      "moraleStart": 0,
+      "stepLossesFreeChoice": true
+    },
+    "setupOrder": {
+      "ref": "1.5a",
+      "text": "Soviético coloca primero y debe elaborar sus Op Sheets y Barrages pre-planeados antes de que el alemán coloque; el alemán coloca y elabora Op Sheets tras ver el despliegue soviético. El soviético tiene iniciativa en la primera Action Phase."
+    },
+    "reinforcements": {
+      "ref": "1.5c",
+      "text": "Campaña: ambos reciben refuerzos según su Order of Arrival; pueden entrar ese turno o cualquiera posterior por el área de entrada indicada; pueden retrasarse pero no cambiar de área. Unidades soviéticas entrando por SW entran con solo 1/3 de sus MPs (o 1 Vehicle impulse)."
+    },
+    "artilleryAmmo": {
+      "ref": "1.5d",
+      "text": "Cada escenario lista la munición; ambos bandos reciben munición al inicio del turno 0300 de cada día (ver Order of Arrival)."
+    },
+    "minefields": {
+      "ref": "1.5e",
+      "text": "Solo alemán; no en hexes de puente; soviético puede retirar minefields a su elección en su Action Phase si no están a <=10 hexes de unidad alemana; escenario: colocación a <=3 hexes de la unidad a la que se asignan, no en hexes donde no se puede colocar enemigo; máx 15 marcadores en mapa; alemán puede retirar los que quiera en Command Phase."
+    },
+    "german": {
+      "artilleryBatteries": [
+        [
+          "4-II-GD",
+          105
+        ],
+        [
+          "5-II-GD",
+          105
+        ],
+        [
+          "6-II-GD",
+          150
+        ],
+        [
+          "7-III-GD",
+          150
+        ],
+        [
+          "8-III-GD",
+          150
+        ],
+        [
+          "9-III-GD",
+          105
+        ],
+        [
+          "12-III-186",
+          150
+        ],
+        [
+          "4-II-120",
+          105
+        ],
+        [
+          "5-II-120",
+          105
+        ],
+        [
+          "6-II-120",
+          105
+        ],
+        [
+          "3-II-253",
+          105
+        ],
+        [
+          "7-II-253",
+          105
+        ],
+        [
+          "2-I-74",
+          105
+        ]
+      ],
+      "TRP": "2.1a: puede sustituir TRP a la distancia observador-objetivo en Artillery Adjustment Table; sigue necesitando observador con LOS al objetivo y los hexes TRP",
+      "onMapArtillery": "2.1b: empieza en mapa; puede mover a mapa y colocarse en hex de entrada; Off-map: NE y SE, en cajas del German Morale Chart; sale por bordes NE/SE y siguiente turno disponible; para Battalion Fire con on-map todas dentro de 5 hexes de hex común elegido",
+      "airPower": "2.2: 1 dado = nº de salidas por tipo; máx 1 por turno en turnos posteriores claros/diurnos; salidas sin usar se pierden al llegar nieve o Dusk",
+      "movementRestrictions": "2.3: Pio.632 y Bau.22 deben permanecer a <=20 hexes del área de entrada SE hasta que alguno sea atacado en la Fire Table; luego libres",
+      "replacements": "2.4: cada 0300 el alemán tira 2 dados = pasos de reemplazo a añadir a cualquier unidad Infantry o MG GD; además 1 dado, dividido a la mitad redondeando arriba, = pasos de vehículo que vuelven del dead pile; colocar a <=5 hexes de una unidad Vehicle, no a <=8 de enemigo; sin vehículos restantes no hay reemplazo",
+      "radioIntercept": "2.5: cada vez que se implementa una Op Sheet soviética Attack (incluso pre-juego) el soviético informa al alemán del nombre del VP Village objetivo; no revela unidades ni rutas"
+    },
+    "soviet": {
+      "artillery": [
+        [
+          "1-695 Art",
+          "76mm",
+          "1319 Regt"
+        ],
+        [
+          "1-376 How",
+          "122mm",
+          null
+        ],
+        [
+          "2-376 How",
+          "122mm",
+          null
+        ],
+        [
+          "461 Art",
+          "76mm",
+          "1 Mech Bde"
+        ],
+        [
+          "463 Art",
+          "76mm",
+          "3 Mech Bde"
+        ],
+        [
+          "464 Art",
+          "76mm",
+          "10 Mech Bde"
+        ],
+        [
+          "1-405 Gd",
+          "BM-13",
+          null
+        ],
+        [
+          "2-405 Gd",
+          "BM-13",
+          null
+        ]
+      ],
+      "battalionFires": "3.1a: toda artillería soviética dispara como Battalion Fire; cada punto de munición = un Battalion Fire; Smoke y Illum generan un marcador Level 2 Smoke / un Illum por misión",
+      "fastFire": "3.1b: solo mediante barrages pre-planeados (3.1e)",
+      "katyusha": "3.1c: dos baterías (405 Gd Mortar Bn), factor de fuego 16, radio de ataque 5 hexes; -1 contra Point Targets; solo barrages pre-planeados; no Continuous ni Fast Fire (TCS 18.6c)",
+      "spotters": "3.1d: Brigada/Regimiento deben usar observadores de la unidad a la que están adjuntas (excepción: 1 Gd Tank Bde y 49 Tank Bde pueden observar para 461, 463 y 464 Art); 376 How Regt y 405 Gd Mortar Bn solo disparan pre-planeados",
+      "preplanned": "3.1e: se anotan al inicio del escenario para cualquier turno; misiones nuevas no programadas hasta >=6 horas tras la última ejecución; sin otra misión posible con una pre-planeada pendiente; duración 1-3 turnos fijada al planear; no cancelables; permitido sin munición (se pierde al conducir); HE, Smoke o Continuous; ejecución en Air & Artillery phase; no necesita observador pero scatter: 1 dado dirección + 1 dado distancia (1: 0; 2-3: 1 hex; 4-5: 2 hexes; 6: 3 hexes); ajuste: otro dado 1-3 Good Shoot, 4-6 Bad Shoot; cohetes scatter TCS 18.6c",
+      "mortars": "3.2: solo disparan a objetivos que ellos mismos observan o que se pueden observar desde hexes adyacentes",
+      "air": "3.3: igual que alemán",
+      "tankRestrictions": {
+        "3.4a": "vehículos soviéticos no pueden combinarse en un solo SFA o PFA salvo apilados en el mismo hex",
+        "3.4b": "no pueden ejecutar Fire Impulses y Movement Impulses en la misma Action Phase; solo un tipo de impulso por turno"
+      },
+      "tanksAsCarriers": "3.5: 1319 Rifle Regt y 114 Rifle Bde no pueden usar vehículos como Carriers (TCS 24.1e)",
+      "commissars": "3.6: Infantry/MG soviéticas con resultado Suppression pueden perder un paso (uno por stack) e ignorar la supresión; solo una vez en una sola fase para un stack dado",
+      "southernFlank": "3.7: 3 Mech Bde debe mantenerse al sur del Luchessa siempre; 10 Mech Bde no puede cruzar el río al oeste de N33.01",
+      "replacements": "3.8: cada 0300 el soviético tira 3 dados = pasos a añadir a Infantry/MG; y 1 dado = pasos de vehículo recuperados que pueden añadirse a contadores de vehículo con pérdidas de paso"
+    }
+  },
+  "victory": {
+    "scenarioShifts": {
+      "germanOneLevelFor": [
+        "75+ pasos de vehículo soviéticos eliminados (los reemplazados no cuentan)",
+        "cada unidad/stack que salga del borde NE/SE con >=25 pasos de infantería restantes (a favor del soviético)"
+      ],
+      "note": "texto original: 'Shift one in favor of the Germans for 75+ vehicle steps eliminated'; 'Shift one in favor of the Soviets for each brigade or regiment exited off NE/SE map edge that has at least 25 Infantry steps remaining.'"
+    },
+    "villageLimits": "Pueblos nombrados = todos los hexes adyacentes con símbolo Protective Terrain Village (borde blanco)",
+    "holdingTerrain": "Para 'mantener/controlar' un rasgo hay que limpiarlo completamente de enemigos y haber movido por alguna parte. Para control soviético, también debe existir conexión por carretera (principal o secundaria) hasta una zona de entrada soviética libre de enemigos o a <=1 hex del camino. Estado de puente no afecta la conexión.",
+    "mapLimits": "Todas las referencias a mapa son inclusivas",
+    "campaignLevels": {
+      "columns": [
+        "Germ Mjr",
+        "Germ Mnr",
+        "Draw",
+        "Sov Mnr",
+        "Sov Mjr"
+      ],
+      "rows": {
+        "29 Nov": [
+          "0-2",
+          "3-4",
+          "5",
+          "6-7",
+          "8+"
+        ],
+        "30 Nov": [
+          "0-4",
+          "5-6",
+          "7",
+          "8-10",
+          "11+"
+        ],
+        "1 Dec": [
+          "0-10",
+          "11-14",
+          "15",
+          "16-19",
+          "20+"
+        ],
+        "2 Dec": [
+          "0-13",
+          "14-17",
+          "18",
+          "19-22",
+          "23+"
+        ],
+        "3 Dec": [
+          "0-15",
+          "16-19",
+          "20",
+          "21-24",
+          "25+"
+        ],
+        "4 Dec": [
+          "0-15",
+          "16-19",
+          "20",
+          "21-26",
+          "27+"
+        ]
+      },
+      "evaluatedAt": "turno 1600; el soviético suma VP de pueblos controlados en el mapa y compara"
+    }
+  },
+  "bridges": {
+    "ref": "1.2c",
+    "rules": [
+      "Vehículos/no infantería solo cruzan el Luchessa por puentes y vados",
+      "Alemán: cada Action Phase puede destruir un puente (no destruido aún) que haya mantenido desde el inicio; marcar con marcador de puente. Un jugador controla un puente ocupando ambos hexes con una unidad; sigue bajo su control hasta que el oponente cumpla las mismas condiciones",
+      "Soviético: puede reparar puentes pero solo acumular 'Bridge Repair Time' (BRT) en un puente a la vez: unidades Infantry en ambos hexes que conectan el puente, que gasten toda su Action Phase allí sin ser atacadas en la Fire Table en la columna 1 o mayor; al final de la Action Phase soviética si se acumulan 8 horas el puente se repara; si acumula BRT en otro, o infantería alemana ocupa cualquier hex del puente, el BRT del puente se pone a 0"
+    ]
+  },
+  "scenarios": [
+    {
+      "id": "4.1",
+      "name": "The Center Gives Ground",
+      "first": "0700 29 Nov",
+      "last": "1500 29 Nov",
+      "turns": 23,
+      "map": "West Map north of xx.16",
+      "soviet": {
+        "setup": [
+          "on or west of line W15.24–W15.28: 1Gd TB",
+          "on or west of W09.xx, south of the Luchessa River: 49 TB",
+          "3 MB [2 Co, 16 TR + 452 Mot]"
+        ],
+        "artillery": [
+          "463 Art (no pre-plot)",
+          "1-405 Rkt (w/barrage pre-plot)",
+          "1-376 How (w/barrage pre-plot)"
+        ],
+        "ammo": {
+          "76mm": {
+            "HE": 15,
+            "Smk": 5,
+            "Ill": 1
+          },
+          "122mm": {
+            "HE": 3
+          },
+          "Katyusha": {
+            "Barrages": 3
+          }
+        },
+        "orders": [
+          "Take Vasil'tsova."
+        ]
+      },
+      "german": {
+        "setup": [
+          "on or north/east of line W16.29–W20.27 (south of Luchessa): II Bn, Gr.R.GD",
+          "16 Co, Gr.R.GD [2x20mm]",
+          "18 Co, Gr.R.GD [2xMarder]",
+          "19 Co, Gr.R.GD",
+          "1Co, Pz Jg GD",
+          "4 Minefields",
+          "on or east of line W20.23–W20.17: 1 Co, Pio GD",
+          "3 Co, Pz Jg GD [3x50mm]",
+          "2 Minefields",
+          "w/i 4 of W32.26: 2 Co, Pi.GD",
+          "on or N/E of the line W25.41–W38.34: 3 Co, Pz Jg GD [3x50mm]",
+          "1 Co, Flak GD"
+        ],
+        "reinforcements": [
+          "enter at W40.40 on 1200 turn: 1 Co, Gr.R.GD",
+          "4 Co, Gr.R.GD [2xMG, 1xMtr]"
+        ],
+        "bridgesBlown": [
+          "Travino"
+        ],
+        "artillery": [
+          "7-III-GD",
+          "8-III-GD",
+          "9-III-GD",
+          "4-II-120",
+          "6-II-120"
+        ],
+        "ammo": {
+          "105mm": {
+            "HE": 15,
+            "Smk": 5,
+            "Ill": 1
+          },
+          "150mm": {
+            "HE": 10,
+            "Smk": 5
+          }
+        },
+        "orders": [
+          "Prepared Defense"
+        ]
+      },
+      "victory": "El jugador con unidades en ambos hexes del Bogoroditskoe Bridge gana. [Historical draw]"
+    },
+    {
+      "id": "4.2",
+      "name": "Attack in the South",
+      "first": "0700 29 Nov",
+      "last": "1200 29 Nov",
+      "turns": 16,
+      "map": "West Map south of xx.17",
+      "soviet": {
+        "setup": [
+          "w/i 2 of W02.14: 3 MB [1 Co, 16 TR + 451 Mot]",
+          "entering per Reinforcement Table: 3 MB [3 Co, 16 TR + 453 Mot] (sólo 1/3 de movimiento normal el turno de entrada; vehículos solo 1 Vehicle Impulse)"
+        ],
+        "artillery": [
+          "463 Art (no pre-plot)",
+          "2-405 Rkt (w/ barrage pre-plot)",
+          "2-376 How (w/ barrage pre-plot)"
+        ],
+        "ammo": {
+          "76mm": {
+            "HE": 15,
+            "Smk": 5,
+            "Ill": 1
+          },
+          "122mm": {
+            "HE": 3
+          },
+          "Katyusha": {
+            "Barrages": 3
+          }
+        },
+        "orders": [
+          "Take Karskaya."
+        ]
+      },
+      "german": {
+        "setup": [
+          "on or southeast of line W09.15–W02.04, w/i 10 of Karskaya: III Bn, GrR.216",
+          "S.A.186",
+          "3 Co, Pio.186",
+          "4 Minefields",
+          "on or east of line W20.16–W20.05: II Bn, GrR.252"
+        ],
+        "artillery": [
+          "5-II-120",
+          "12-III-186"
+        ],
+        "ammo": {
+          "105mm": {
+            "HE": 15,
+            "Smk": 5,
+            "Ill": 1
+          },
+          "150mm": {
+            "HE": 10,
+            "Smk": 5
+          }
+        },
+        "orders": [
+          "Prepared Defense"
+        ]
+      },
+      "victory": "Para ganar el soviético debe mantener todos los hexes de Karskaya. El alemán gana manteniendo al menos 4 hexes de Karskaya. [Historical draw]"
+    },
+    {
+      "id": "4.3",
+      "name": "First Assault",
+      "first": "0700 29 Nov",
+      "last": "1600 29 Nov",
+      "turns": 24,
+      "map": "West Map",
+      "setup": "combina 4.1 y 4.2",
+      "soviet": {
+        "reinforcements": "como 4.1 y 4.2",
+        "artillery": [
+          "463 Art (no pre-plot)",
+          "1-405 Rkt",
+          "2-405 Rkt",
+          "1-376 How",
+          "2-376 How (todos con barrage pre-plot)"
+        ],
+        "ammo": {
+          "76mm": {
+            "HE": 30,
+            "Smk": 10,
+            "Ill": 2
+          },
+          "122mm": {
+            "HE": 6
+          },
+          "Katyusha": {
+            "Barrages": 6
+          }
+        },
+        "orders": [
+          "Take Vasil'tsova and Karskaya."
+        ]
+      },
+      "german": {
+        "setup": "como 4.1 y 4.2",
+        "artillery": [
+          "7-III-GD",
+          "8-III-GD",
+          "9-III-GD",
+          "4-II-120",
+          "5-II-120",
+          "6-II-120",
+          "12-III-186"
+        ],
+        "ammo": {
+          "105mm": {
+            "HE": 30,
+            "Smk": 10,
+            "Ill": 2
+          },
+          "150mm": {
+            "HE": 20,
+            "Smk": 10
+          }
+        },
+        "orders": [
+          "Prepared Defense"
+        ]
+      },
+      "victory": "Como 4.0 (29 Nov) Victory Level Table. Además el alemán recibe 3 VP adicionales si controla ambos lados del Bogoroditskoe Bridge. [Historical draw]"
+    },
+    {
+      "id": "4.4",
+      "name": "Campaign Start - 29 November",
+      "first": "0700 29 Nov",
+      "last": "variable",
+      "map": "All",
+      "soviet": {
+        "setup": "combina 4.1 y 4.2",
+        "reinforcements": "según Order of Arrival (ignorar refuerzos de escenario de 4.1 y 4.2)"
+      },
+      "german": {
+        "setup": [
+          "combina 4.1 y 4.2 y añade:",
+          "north of River, west of W18.xx: Jagd.Bn 110 + 4 Minefields",
+          "w/i Belikovo [W28.51]: 2 Co, Pio.186",
+          "w/i 5 of N10.11: 1 Bn, Gr.R.GD; 17 Co, Gr.R.GD; 18 Co, Gr.R.GD [2xMarder]",
+          "w/i Vaskovo [N35.39]: 16 Co, Gr.R.GD [1x20mm]"
+        ],
+        "artillery": [
+          "7-III-GD: N13.14",
+          "8-III-GD: N57.28",
+          "9-III-GD: N11.14",
+          "12-III-186: S04.01",
+          "4-II-120: W12.37",
+          "5-II-120: W32.03",
+          "6-II-120: W35.43"
+        ],
+        "ammo": {
+          "105mm": {
+            "HE": 30,
+            "Smk": 10,
+            "Ill": 2
+          },
+          "150mm": {
+            "HE": 20,
+            "Smk": 10
+          }
+        },
+        "orders": [
+          "Prepared Defense"
+        ]
+      },
+      "victory": "per 4.0"
+    },
+    {
+      "id": "4.5",
+      "name": "The River Line Holds",
+      "first": "0700 30 Nov",
+      "last": "1100 30 Nov",
+      "turns": 13,
+      "map": "West Map north of xx.30",
+      "soviet": {
+        "setup": [
+          "south of the Luchessa River: 1Gd TB (-9xT-34s, -12xInf)",
+          "49 TB (-9xT-34s, -8xInf)",
+          "1 MB [1 Co, 14 TR + 445 Mot]",
+          "1 Bn, 35AT"
+        ],
+        "artillery": [
+          "461 Art (w/ barrage pre-plot)",
+          "1-405 Rkt (w/barrage pre-plot)",
+          "1-376 How (w/barrage pre-plot)"
+        ],
+        "ammo": {
+          "76mm": {
+            "HE": 10,
+            "Smk": 5,
+            "Ill": 1
+          },
+          "122mm": {
+            "HE": 3
+          },
+          "Katyusha": {
+            "Barrages": 3
+          }
+        },
+        "orders": [
+          "Take Vasil'tsova/Bogoroditskoe."
+        ]
+      },
+      "german": {
+        "setup": [
+          "north of Luchessa River from W18.32–W31.38: II Bn, Gr.R.GD less 10 Co (-24xInf, -6xMG)",
+          "north/east of River from W32.37–W37.31: Pio.GD (-6xInf)",
+          "3 Co, Pz.Jg.GD [2x50mm]",
+          "19 Co, Gr.R.GD",
+          "1 Co, Fla.GD [2x20mm]"
+        ],
+        "bridgesBlown": [
+          "Bogoroditskoe"
+        ],
+        "artillery": [
+          "7-III-GD",
+          "8-III-GD",
+          "9-III-GD",
+          "4-II-120",
+          "6-II-120"
+        ],
+        "ammo": {
+          "105mm": {
+            "HE": 40,
+            "Smk": 10,
+            "Ill": 1
+          },
+          "150mm": {
+            "HE": 10
+          }
+        },
+        "orders": [
+          "Prepared Defense"
+        ]
+      },
+      "victory": "El jugador que mantiene tanto Bogoroditskoe como el puente gana. [Historical draw]"
+    },
+    {
+      "id": "4.6",
+      "name": "Southern Flank is Turned",
+      "first": "0700 30 Nov",
+      "last": "1500 30 Nov",
+      "turns": 25,
+      "map": "West Map south of xx.30 and South Map (all)",
+      "soviet": {
+        "setup": [
+          "w/i 3 of W22.22: 3 MB [2 Co, 16 TR + 452 Mot] (-4xT-34s, -18xInf, -2xMG)",
+          "w/i 5 of Goncharova: 3 MB [1 & 3 Co, 16 TR + 451 & 453 Mot] (-4xT-34, -6xT-70, -27xInf, -2xMG)",
+          "2 Bn, 35AT"
+        ],
+        "artillery": [
+          "463 Art (w/ barrage pre-plot)",
+          "2-405 Rkt (w/ barrage pre-plot)",
+          "2-376 How (w/ barrage pre-plot)"
+        ],
+        "ammo": {
+          "76mm": {
+            "HE": 20,
+            "Smk": 5,
+            "Ill": 1
+          },
+          "122mm": {
+            "HE": 3
+          },
+          "Katyusha": {
+            "Barrages": 3
+          }
+        },
+        "orders": [
+          "Take Smolkovo (N and S)"
+        ]
+      },
+      "german": {
+        "setup": [
+          "north of Luchessa River from W38.30–S04.26: II Bn, Gr.R.252 (-3xInf)",
+          "w/i 1 of S08.26: 17 Co, Gr.R.GD",
+          "3 Co, Pz.Jg.GD [1x50mm]",
+          "on or east of the line S08.08–S08.25: I Bn, Gr.R.GD (-3xInf)",
+          "18 Co, Gr.R.GD [2xMarder]",
+          "1 Co, Fla.GD [2x88mm]",
+          "on or east of the line S06.00–S06.08: III Bn, Gr.R.216 (-12xInf, -2xMG)",
+          "3 Co, Pio.186 (-4xInf)"
+        ],
+        "reinforcements": "30 Nov German and Soviet air reinforcements as well as German SE reinforcements are available for this scenario.",
+        "artillery": [
+          "7-III-GD",
+          "8-III-GD",
+          "9-III-GD"
+        ],
+        "ammo": {
+          "105mm": {
+            "HE": 30,
+            "Smk": 10,
+            "Ill": 1
+          },
+          "150mm": {
+            "HE": 10
+          }
+        },
+        "orders": [
+          "Prepared Defense"
+        ]
+      },
+      "victory": "El soviético debe mantener Osinovka y Smolkovo (N y S) y tener una unidad en Gorovatka. El alemán debe mantener Gorovatka y que no haya tanques soviéticos al este del arroyo Korenevka (salida de mapa en S28.00). [Historical German Victory]"
+    },
+    {
+      "id": "4.7",
+      "name": "Campaign Start - 30 November",
+      "first": "0700 30 Nov",
+      "last": "variable",
+      "map": "All",
+      "soviet": {
+        "setup": [
+          "combina 4.5 y 4.6 y añade:",
+          "w/i 2 of Starukhi and/or Anosovo: 185 Rifle",
+          "Bogoroditskoe Bridge: 5 hours have been accumulated."
+        ],
+        "artillery": [
+          "461 Art",
+          "463 Art",
+          "1-405 Rkt",
+          "2-405 Rkt",
+          "1-376 How",
+          "2-376 How (todos con barrage pre-plot)"
+        ],
+        "ammo": {
+          "76mm": {
+            "HE": 30,
+            "Smk": 10,
+            "Ill": 2
+          },
+          "122mm": {
+            "HE": 6
+          },
+          "Katyusha": {
+            "Barrages": 6
+          }
+        },
+        "orders": [
+          "185 Rifle - Hasty Defense"
+        ]
+      },
+      "german": {
+        "setup": [
+          "combina 4.5 y 4.6 y añade:",
+          "north of River, west of W18.32: Jagd.110 (-6xInf)",
+          "2 Co, Pio.186 (-3xInf)",
+          "w/i Belikovo: 1 Co, Pio.110",
+          "w/i 5 of Vaskovo: 16 Co, Gr.R.GD [1x20mm]",
+          "w/i 15 of entry area SE: Pio.632 and Bau.22"
+        ],
+        "artillery": [
+          "7-III-GD: N13.14",
+          "8-III-GD: N57.28",
+          "9-III-GD: N11.14",
+          "4-II-120: W12.37",
+          "6-II-120: W35.43"
+        ],
+        "bridgesBlown": [
+          "Travino"
+        ],
+        "orders": [
+          "Hasty Defense."
+        ]
+      },
+      "victory": "per 4.0"
+    },
+    {
+      "id": "4.8",
+      "name": "Storm Across the Luchessa",
+      "first": "0700 1 Dec",
+      "last": "1600 1 Dec",
+      "turns": 26,
+      "map": "All - except the area on the South Map south of the Luchessa River and east of S11.xx",
+      "soviet": {
+        "setup": [
+          "south of Luchessa River west of W23.xx or on road west of Starukhi: 185 Rifle (-18xInf, -3xMG)",
+          "south of Luchessa River west of S06.xx: 1Gd TB (-12xT-34s, -18xInf)",
+          "49 TB (-12xT-34s, -12xInf)",
+          "1 MB [1 & 2 Co, 14 TR + 445 & 446 Mot] (-6xT-34, -30xInf, -4xMG)",
+          "1 Bn, 35AT (-3xAT)"
+        ],
+        "bridgesRepaired": [
+          "Bogoroditskoe"
+        ],
+        "artillery": [
+          "1-695 Art (w/ barrage pre-plot)",
+          "461 Art (w/ barrage pre-plot)",
+          "1-405 Rkt (w/ barrage pre-plot)",
+          "1-376 How (w/ barrage pre-plot)"
+        ],
+        "ammo": {
+          "76mm": {
+            "HE": 24,
+            "Smk": 6,
+            "Ill": 1
+          },
+          "122mm": {
+            "HE": 6
+          },
+          "Katyusha": {
+            "Barrages": 3
+          }
+        },
+        "orders": [
+          "185 Rifle - take Travino",
+          "1Gd TB/49 TB/1 MB - take Vasil'tsova."
+        ]
+      },
+      "german": {
+        "setup": [
+          "north of Luchessa River west of W18.xx: Jagd.110 (-15xInf)",
+          "2 Co, Pio.186 (-6xInf)",
+          "1 Co, Pio.110 (-2xInf)",
+          "north of Luchessa River from W18.xx–W31.xx: II Bn, Gr.R.GD less 10 Co (-30xInf, -10xMG)",
+          "north of Luchessa River from W32.xx–W37.xx: Pio.GD (-12xInf)",
+          "19 Co, Gr.R.GD",
+          "1 Co, Fla.GD [2x20mm]",
+          "7 Co, Fla.49 [2x88mm]",
+          "north of Luchessa River from W38.30–S04.26: II Bn, Gr.R.252 (-6xInf, -2xMG)",
+          "3 Co, Pz.Jg.GD [2x50mm]",
+          "w/i 1 of S08.26: 17 Co, Gr.R.GD",
+          "3 Co, Pz.Jg.GD [1x50mm]",
+          "w/i 5 of S06.29: 7 Co, Fla.49 [2x88mm]",
+          "at N06.06: 16 Co, Gr.R.GD [1x20mm]"
+        ],
+        "reinforcements": "NE reinforcements for 1 Dec 1200 and 1420 are received.",
+        "bridgesBlown": [
+          "Travino",
+          "Smolkovo"
+        ],
+        "artillery": [
+          "7-III-GD",
+          "8-III-GD",
+          "9-III-GD",
+          "4-II-120",
+          "6-II-120"
+        ],
+        "ammo": {
+          "105mm": {
+            "HE": 120,
+            "Smk": 25,
+            "Ill": 10
+          },
+          "150mm": {
+            "HE": 50,
+            "Smk": 10
+          }
+        },
+        "orders": [
+          "Prepared Defense."
+        ]
+      },
+      "victory": "El soviético debe mantener Travino, Voronino, Boevka, Lapkovo, Bolshie Merkushi y el bosque alrededor de N08.05. [Historical Soviet Victory]"
+    },
+    {
+      "id": "4.9",
+      "name": "Halted in the South",
+      "first": "0700 1 Dec",
+      "last": "1600 1 Dec",
+      "turns": 26,
+      "map": "South Map south of the Luchessa River",
+      "soviet": {
+        "setup": [
+          "w/i 3 of S14.20: 10 MB [1 Co, 17 TR + 454 Mot]",
+          "39 TR",
+          "w/i 3 of S14.05: 3 MB [all] (-10xT-34, -8xT-70, -81xInf, -9xMG)",
+          "2 Bn, 35AT (-3xAT)"
+        ],
+        "artillery": [
+          "463 Art (w/barrage pre-plot)",
+          "2-405 Rkt (w/barrage pre-plot)",
+          "2-376 How (w/barrage pre-plot)"
+        ],
+        "ammo": {
+          "76mm": {
+            "HE": 20,
+            "Smk": 5,
+            "Ill": 1
+          },
+          "122mm": {
+            "HE": 3
+          },
+          "Katyusha": {
+            "Barrages": 3
+          }
+        },
+        "orders": [
+          "take Gorovatka and Shernosekovo"
+        ]
+      },
+      "german": {
+        "setup": [
+          "w/i 3 of Gorovatka and/or Shernosekovo: I Bn, Gr.R.GD less 5 Co (-18xInf, -6xMG)",
+          "18 Co, Gr.R.GD [2xMarders]",
+          "4 Co, Fla.GD [4xSdKfz.6/2]",
+          "w/i 3 of Korenevka: III Bn, Gr.R.216 (-18xInf, -3xMG)",
+          "4 Co, Fla.GD [2xSdKfz.6/2]",
+          "w/i Bols. Boryantino and/or Galichkina: MP.GD",
+          "w/i forest at S39.10: I Bn, Gr.R.252",
+          "w/i 2 of Khudulikha: 4 Co, S.A.253",
+          "5 Co, Fla.GD"
+        ],
+        "reinforcements": "All SE and air reinforcements for 1 Dec 1200 - 1320 are received.",
+        "artillery": [
+          "4-II-GD",
+          "5-II-GD",
+          "6-II-GD",
+          "7-III-253"
+        ],
+        "ammo": {
+          "105mm": {
+            "HE": 120,
+            "Smk": 25,
+            "Ill": 10
+          },
+          "150mm": {
+            "HE": 50,
+            "Smk": 10
+          }
+        },
+        "orders": [
+          "Prepared Defense"
+        ]
+      },
+      "victory": "El soviético debe mantener Gorovatka, Shernosekovo, Novaia Boyarshchina, Martinovo y Korenevka. [Historical German Victory]"
+    },
+    {
+      "id": "4.10",
+      "name": "Campaign Start – 1 December",
+      "first": "0700 1 Dec",
+      "last": "variable",
+      "map": "All",
+      "soviet": {
+        "setup": "combina 4.8 y 4.9"
+      },
+      "german": {
+        "setup": [
+          "combina 4.8 y 4.9 y añade:",
+          "w/i Gordeevo, Krivusha, and Aleksandrovka: Pio.632/Bau.22"
+        ],
+        "artillery": [
+          "4-II-GD: w/i Khudulikha",
+          "5-II-GD: N15.13",
+          "6-II-GD: w/i Khudulikha",
+          "7-III-GD: N15.11",
+          "8-III-GD: N57.28",
+          "9-III-GD: N14.16",
+          "4-II-120: W18.42",
+          "6-II-120: W35.43",
+          "7-III-253: N42.15"
+        ]
+      },
+      "victory": "per 4.0"
+    }
+  ],
+  "scenarioNotes": "Los textos de 4.8 y 4.9 se transcribieron de las páginas 7; hay que revisar contra el PDF (ver pendiente en MAP: pág. 7 columnas 2-3) antes de usarlos en el motor.",
+  "townList": [
+    [
+      "Aleksandrovka",
+      "N57.16",
+      3,
+      null
+    ],
+    [
+      "Anosovo",
+      "W8.30",
+      0,
+      null
+    ],
+    [
+      "Belikovo",
+      "W28.51",
+      1,
+      "12/2"
+    ],
+    [
+      "Boevka",
+      "W36.45",
+      0,
+      null
+    ],
+    [
+      "Bogdashkino",
+      "S46.07",
+      0,
+      null
+    ],
+    [
+      "Bogoroditskoe",
+      "W37.35",
+      0,
+      null
+    ],
+    [
+      "Bolshie Merkushi",
+      "S13.29",
+      2,
+      "12/1"
+    ],
+    [
+      "Bolshoe Boryantino",
+      "S34.01",
+      0,
+      null
+    ],
+    [
+      "Dunino",
+      "W3.44",
+      2,
+      "12/3"
+    ],
+    [
+      "Galichkina",
+      "S25.08",
+      1,
+      "12/1"
+    ],
+    [
+      "Glukhovo",
+      "N51.11",
+      0,
+      null
+    ],
+    [
+      "Goncharova",
+      "W24.07",
+      1,
+      "11/29"
+    ],
+    [
+      "Gordeevo",
+      "N47.07",
+      2,
+      null
+    ],
+    [
+      "Gorovatka",
+      "S24.26",
+      2,
+      "12/1"
+    ],
+    [
+      "Gusevo",
+      "N57.31",
+      3,
+      null
+    ],
+    [
+      "Karskaya",
+      "W5.07",
+      2,
+      "11/29"
+    ],
+    [
+      "Khoroshevo",
+      "N56.19",
+      0,
+      null
+    ],
+    [
+      "Khudulikha",
+      "S60.19",
+      2,
+      null
+    ],
+    [
+      "Korenevka",
+      "S27.12",
+      0,
+      null
+    ],
+    [
+      "Kotenitsi",
+      "N22.08",
+      0,
+      null
+    ],
+    [
+      "Krivusha",
+      "S58.33",
+      0,
+      null
+    ],
+    [
+      "Kutsovlevo",
+      "N35.05",
+      0,
+      null
+    ],
+    [
+      "Ladishino",
+      "W10.16",
+      0,
+      null
+    ],
+    [
+      "Lapkovo",
+      "N5.12",
+      0,
+      null
+    ],
+    [
+      "Lomov",
+      "N12.23",
+      0,
+      null
+    ],
+    [
+      "Malenkie Merkushi",
+      "S16.31",
+      0,
+      null
+    ],
+    [
+      "Martinovo",
+      "S34.31",
+      0,
+      null
+    ],
+    [
+      "Misyulkin",
+      "S26.34",
+      0,
+      null
+    ],
+    [
+      "Motkino",
+      "N23.27",
+      0,
+      null
+    ],
+    [
+      "Nikolskoe",
+      "W30.22",
+      0,
+      null
+    ],
+    [
+      "Novaya Boyarshchina",
+      "S49.14",
+      1,
+      "12/2"
+    ],
+    [
+      "Noviki",
+      "W29.18",
+      1,
+      "11/29"
+    ],
+    [
+      "Nyui",
+      "S46.30",
+      0,
+      null
+    ],
+    [
+      "Osinovka",
+      "S6.01",
+      0,
+      null
+    ],
+    [
+      "Pelyukhovka",
+      "S52.21",
+      0,
+      null
+    ],
+    [
+      "Pochinok",
+      "W1.32",
+      0,
+      null
+    ],
+    [
+      "Prudyanka",
+      "S20.33",
+      0,
+      null
+    ],
+    [
+      "Pustoshka",
+      "N28.07",
+      0,
+      null
+    ],
+    [
+      "Rubtsovo",
+      "W8.25",
+      0,
+      null
+    ],
+    [
+      "Rusino",
+      "S35.06",
+      0,
+      null
+    ],
+    [
+      "Shernosekovo",
+      "S29.27",
+      0,
+      null
+    ],
+    [
+      "Smolkovo (N)",
+      "S11.17",
+      1,
+      "11/30"
+    ],
+    [
+      "Smolkovo (S)",
+      "S10.11",
+      0,
+      null
+    ],
+    [
+      "Sosnovatka",
+      "N19.31",
+      0,
+      null
+    ],
+    [
+      "Starukhi",
+      "W15.27",
+      1,
+      "11/28"
+    ],
+    [
+      "Tarkhovo",
+      "W25.31",
+      0,
+      null
+    ],
+    [
+      "Titov",
+      "W39.08",
+      0,
+      null
+    ],
+    [
+      "Travino",
+      "W12.32",
+      2,
+      "12/1"
+    ],
+    [
+      "Vasil'tsova",
+      "W34.38",
+      2,
+      "12/1"
+    ],
+    [
+      "Vaskovo",
+      "N35.19",
+      2,
+      null
+    ],
+    [
+      "Vereista",
+      "N24.04",
+      2,
+      "12/3"
+    ],
+    [
+      "Voronino",
+      "W27.42",
+      0,
+      null
+    ],
+    [
+      "Yamishche",
+      "N14.22",
+      0,
+      null
+    ]
+  ],
+  "townListNote": "La columna VP/fecha de Noviki, Novaya Boyarshchina y Starukhi proviene de una lectura de columnas; verificar al implementar. Pueblos con 0 VP aparecen sin valor en el libro.",
+  "orderOfBattle": {
+    "german": {
+      "KG Hoernlein": {
+        "Großdeutschland ID (part)": [
+          "Gren.Rgt GD: I Bn (9xInf, 9xMG, 6xMtr, 2xIG, 2xAT); II Bn (9xInf, 9xMG, 6xMtr, 2xIG, 2xAT); IV Bn (1xInf, 3xAA, 4xMarder, 2xIG)",
+          "Pioneer Bn GD (6xInf)",
+          "StuG Bn GD (9xStuG-III)",
+          "Panzer Bn GD (4xPz-IVf2)",
+          "Panzerjäger Bn GD (6xMarder, 6xAT)",
+          "Ski Bn GD (1xSki.Inf)",
+          "Flak Bn GD (4xAA, 8xSd-kfz.6/2)",
+          "Alarm Units (8xInf)",
+          "Artillery Regt GD (6xBatteries)"
+        ],
+        "86th ID (part)": [
+          "Gren.Rgt 184: III Bn (9xInf, 5xMG, 3xMtr)",
+          "Gren.Rgt 216: III Bn (6xInf, 3xMG, 2xMtr)",
+          "Schnelle Bn 186 (2xAT)",
+          "Pioneer Bn 186 (5xInf)",
+          "Artillery Rgt 186 (1xBattery)"
+        ],
+        "95th ID (part)": [
+          "Gren.Rgt 278: III Bn (9xInf, 6xMG, 3xMtr, 4xAT)"
+        ],
+        "110th ID (part)": [
+          "Gren.Rgt 252: I Bn (9xInf, 5xMG, 2xMtr); II Bn (3xInf, 2xMG, 1xMtr); Regimental Troops (2xIG, 6xAT)",
+          "Partisan-Jagd Bn 110 (2xSki.Inf, 4xInf, 1xMtr, 1xAT)",
+          "Pioneer Bn 110 (1xInf)",
+          "Artillery Rgt 120 (3xBatteries)"
+        ],
+        "253rd ID (part)": [
+          "Gren.Rgt 473: II Bn (9xInf, 5xMG, 2xMtr); Regimental Troops (2xIG, 2xAT)",
+          "Schnelle Abt 253 (6xAT)",
+          "Ski Bn 253 (1xSki.Inf)",
+          "Alarm Units (3xInf)",
+          "Artillery Rgt 253 (2xBatteries)"
+        ],
+        "2nd Pz Div (part)": [
+          "Kradschützen Bn 2 (2xInf, 2xMG, 1xMtr, 4xAT)",
+          "Panzer Artillery Rgt 74 (1xBattery)"
+        ],
+        "XXIII Korps and AOK.9": [
+          "Alarm Units (2xInf, 5xAT)",
+          "Army Flak Bn 49 (4xAA)",
+          "Luftwaffe Flak Bn II/4 (10xAA)",
+          "Pioneer Bn 632 (9xInf, 2xAT)",
+          "POW Bau Bn 22 (1xInf)"
+        ]
+      }
+    },
+    "soviet": {
+      "22nd Army (part)": {
+        "185th Rifle Division (part)": [
+          "1319th Rifle Rgt: 1st Bn (6xInf, 3xMG); 2nd Bn (6xInf, 3xMG); 3rd Bn (6xInf, 3xMG); AT Co (3xAT); Cannon Co (3xIG); Mtr Co (4xMtr)",
+          "695th Artillery Rgt"
+        ],
+        "114th Rifle Brigade": [
+          "1st Bn (9xInf); 2nd Bn (9xInf); 3rd Bn (9xInf); MG Co (3xMG); Mtr Co (3xMtr); AT Bn (3xAT)"
+        ],
+        "39th Separate Tank Rgt": "(10xKV-1, 5xT-70)",
+        "376th Howitzer Rgt": "",
+        "3rd Mechanized Corps": {
+          "1st Guard Tank Bde": [
+            "253rd Tank Bn (21xT-34, 3xT-60)",
+            "9th Guard Motorized Bn (6xInf, 2xMtr, 2xAT)"
+          ],
+          "49th Tank Bde": [
+            "49th Tank Bn (21xT-34, 3xT-60)",
+            "49th Motorized Bn (4xInf, 2xMtr, 2xAT)"
+          ],
+          "1st Mechanized Bde": [
+            "14th Tank Rgt (18xT-34, 14xT-70)",
+            "445th/446th/447th Motorized Bn (9xInf, 3xMG, 1xMtr cada uno)",
+            "461st Artillery Bn"
+          ],
+          "3rd Mechanized Bde": [
+            "16th Tank Rgt (16xT-34, 13xT-70)",
+            "451st/452nd/453rd Motorized Bn (9xInf, 3xMG, 1xMtr cada uno)",
+            "463rd Artillery Bn"
+          ],
+          "10th Mechanized Bde": [
+            "17th Tank Rgt (16xT-34, 12xT-70)",
+            "454th/455th/456th Motorized Bn (9xInf, 3xMG, 1xMtr cada uno)",
+            "464th Artillery Bn"
+          ]
+        },
+        "35th Anti-Tank Rgt": [
+          "1st Bn (12xAT)",
+          "2nd Bn (12xAT)"
+        ],
+        "405th Guard Mortar Bn": ""
+      }
+    }
+  },
+  "germanOrderOfArrival": [
+    {
+      "date": "29 Nov",
+      "time": "Start",
+      "unit": "Ammo: 105mm (70 HE, 10 Smk, 2 Illum); 150mm (20 HE)"
+    },
+    {
+      "date": "29 Nov",
+      "time": "1300",
+      "unit": "Pio.632/Bau.22 (10xInf, 2xAT)",
+      "area": "SE"
+    },
+    {
+      "date": "29 Nov",
+      "time": "1500",
+      "unit": "1 Co, Pio.110 (1xInf)",
+      "area": "N"
+    },
+    {
+      "date": "30 Nov",
+      "time": "0300",
+      "unit": "Ammo: 105mm (100 HE, 20 Smk, 2 Illum); 150mm (40 HE)"
+    },
+    {
+      "date": "30 Nov",
+      "time": "1200",
+      "unit": "1D6 x Ju-87, 1D6 x Ju-88",
+      "area": "Air"
+    },
+    {
+      "date": "30 Nov",
+      "time": "1340",
+      "unit": "4 Co, 5 Co. Fla.GD (4xAA, 8xSdkfz.6/2)",
+      "area": "SE"
+    },
+    {
+      "date": "30 Nov",
+      "time": "1500",
+      "unit": "II-GD Arty (3xBty)",
+      "area": "NE"
+    },
+    {
+      "date": "30 Nov",
+      "time": "1600",
+      "unit": "49.Fla (2x88mm)",
+      "area": "NE"
+    },
+    {
+      "date": "30 Nov",
+      "time": "2200",
+      "unit": "S.A.253 (6xAT)",
+      "area": "SE"
+    },
+    {
+      "date": "30 Nov",
+      "time": "2300",
+      "unit": "MP.GD (3xAlarm)",
+      "area": "SE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "0100",
+      "unit": "49.Fla (2x88mm)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "0200",
+      "unit": "I Bn, Gr.R.252 (9xInf, 5xMG, 2xMtr)",
+      "area": "SE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "0300",
+      "unit": "Ammo: 105mm (250 HE, 40 Smk, 20 Illum); 150mm (100 HE, 20 Smk)"
+    },
+    {
+      "date": "1 Dec",
+      "time": "0500",
+      "unit": "7-II-253 Art",
+      "area": "SE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1200",
+      "unit": "1D6 x Ju-87",
+      "area": "Air"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1320",
+      "unit": "14 Co, Gr.R.252 (2x50mm)",
+      "area": "SE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1420",
+      "unit": "AOK.9 (5xAT)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1600",
+      "unit": "Supply.XXIII (1xInf)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1700",
+      "unit": "14 Co, Gr.R.252 (2x75mm)",
+      "area": "SE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1700",
+      "unit": "3-II-253 Art",
+      "area": "SE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1700",
+      "unit": "Ski.253 (1xInf)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1800",
+      "unit": "2 Co, StuG.GD (4xStuG III)",
+      "area": "SE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1800",
+      "unit": "HQ.XXIII (1xAlarm)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1900",
+      "unit": "HQ.GD (1xAlarm)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1900",
+      "unit": "Supply.GD (3xAlarm)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1900",
+      "unit": "PzJag.GD (1xAlarm)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "2000",
+      "unit": "II Bn, Gr.R.473 (7 Co and 1xMG of 8 Co)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "2000",
+      "unit": "13 Co, Gr.R.473 (2xIG)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "2000",
+      "unit": "14 Co, Gr.R.473 (2xAT)",
+      "area": "NE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "2200",
+      "unit": "13 Co, Gr.R.252 (2xIG)",
+      "area": "SE"
+    },
+    {
+      "date": "1 Dec",
+      "time": "2200",
+      "unit": "14 Co, Gr.R.252 (2x37mm AT)",
+      "area": "SE"
+    },
+    {
+      "date": "2 Dec",
+      "time": "0200",
+      "unit": "HQ.253 (3xAlarm)",
+      "area": "NE"
+    },
+    {
+      "date": "2 Dec",
+      "time": "0300",
+      "unit": "Ammo: 105mm (170 HE, 30 Smk, 10 Illum); 150mm (80 HE, 20 Smk)"
+    },
+    {
+      "date": "2 Dec",
+      "time": "0400",
+      "unit": "II Bn, Gr.R.473 (5, 6, rest of 8 Co: 6xInf, 4xMG, 2xMtr)",
+      "area": "NE"
+    },
+    {
+      "date": "2 Dec",
+      "time": "1100",
+      "unit": "II/Fla.4 (10xAA)",
+      "area": "NE"
+    },
+    {
+      "date": "2 Dec",
+      "time": "1600",
+      "unit": "Pz.GD (4xPzIV)",
+      "area": "NE"
+    },
+    {
+      "date": "2 Dec",
+      "time": "1800",
+      "unit": "3 Co, StuG.GD (5xStuG III)",
+      "area": "SE"
+    },
+    {
+      "date": "2 Dec",
+      "time": "2100",
+      "unit": "III Bn, Gr.R.184 (9xInf, 5xMG, 3xMtr)",
+      "area": "SE"
+    },
+    {
+      "date": "2 Dec",
+      "time": "2300",
+      "unit": "Gr.R.278 (9xInf, 6xMG, 3xMtr, 4xAT)",
+      "area": "NE"
+    },
+    {
+      "date": "3 Dec",
+      "time": "0300",
+      "unit": "Ammo: 105mm (40 HE, 5 Smk, 2 Illum); 150mm (20 HE)"
+    },
+    {
+      "date": "3 Dec",
+      "time": "0300",
+      "unit": "Ski.GD (1xInf)",
+      "area": "NE"
+    },
+    {
+      "date": "3 Dec",
+      "time": "1200",
+      "unit": "1D6 x Ju-87, 1D6 x Ju-88",
+      "area": "Air"
+    },
+    {
+      "date": "3 Dec",
+      "time": "1300",
+      "unit": "2-I-74 Pz Art (1xBtty)",
+      "area": "SE"
+    },
+    {
+      "date": "3 Dec",
+      "time": "1300",
+      "unit": "Krad.2 (2xInf, 2xMG, 1xMtr, 4xAT)",
+      "area": "SE"
+    },
+    {
+      "date": "4 Dec",
+      "time": "0300",
+      "unit": "Ammo: 105mm (40 HE, 5 Smk, 2 Illum); 150mm (20 HE)"
+    },
+    {
+      "date": "4 Dec",
+      "time": "0800",
+      "unit": "1D6 x Ju-87, 1D6 x Ju-88",
+      "area": "Air"
+    },
+    {
+      "date": "4 Dec",
+      "time": "1100",
+      "unit": "1D6 x Ju-87, 1D6 x Ju-88",
+      "area": "Air"
+    },
+    {
+      "date": "4 Dec",
+      "time": "1400",
+      "unit": "1D6 x Ju-87, 1D6 x Ju-88",
+      "area": "Air"
+    }
+  ],
+  "germanOrderOfArrivalNote": "Transcrito de la imagen p.14 con dos columnas mezcladas; dos entradas (el área de 30 Nov 1300 'Ski.GD' / 'Krad.2' y la ubicación exacta de 3 Dec) deben cotejarse con el PDF; ver nota de verificación.",
+  "sovietOrderOfArrival": [
+    {
+      "date": "29 Nov",
+      "time": "Start",
+      "unit": "Ammo: 76mm (30 HE, 10 Smk, 2 Illum); 122mm (6 HE); Rocket (6 HE)"
+    },
+    {
+      "date": "29 Nov",
+      "time": "0700",
+      "unit": "3 MB (2 Co, 16 TR + 452 Mot)",
+      "area": "NW"
+    },
+    {
+      "date": "29 Nov",
+      "time": "0700",
+      "unit": "3 MB (3 Co, 16 TR + 453 Mot)",
+      "area": "SW*"
+    },
+    {
+      "date": "29 Nov",
+      "time": "1500",
+      "unit": "1 MB (1 Co, 14 TR + 445 Mot)",
+      "area": "NW"
+    },
+    {
+      "date": "29 Nov",
+      "time": "1500",
+      "unit": "1 Bn 35 AT",
+      "area": "NW"
+    },
+    {
+      "date": "29 Nov",
+      "time": "1500",
+      "unit": "2 Bn 35 AT",
+      "area": "SW*"
+    },
+    {
+      "date": "29 Nov",
+      "time": "1600",
+      "unit": "185th Rifle",
+      "area": "NW"
+    },
+    {
+      "date": "30 Nov",
+      "time": "0300",
+      "unit": "Ammo: 76mm (40 HE, 10 Smk, 2 Illum); 122mm (10 HE); Rocket (8 HE)"
+    },
+    {
+      "date": "30 Nov",
+      "time": "1200",
+      "unit": "1D6 x IL-2",
+      "area": "Air"
+    },
+    {
+      "date": "30 Nov",
+      "time": "1900",
+      "unit": "10 MB (1 Co, 17 TR + 454 Mot)",
+      "area": "SW*"
+    },
+    {
+      "date": "30 Nov",
+      "time": "1900",
+      "unit": "39 Tk Regt",
+      "area": "NW"
+    },
+    {
+      "date": "1 Dec",
+      "time": "0100",
+      "unit": "1 MB (2 Co, 14 TR + 446 Mot)",
+      "area": "NW"
+    },
+    {
+      "date": "1 Dec",
+      "time": "0300",
+      "unit": "Ammo: 76mm (40 HE, 10 Smk, 2 Illum); 122mm (10 HE); Rocket (8 HE)"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1000",
+      "unit": "1 MB (3 Co, 14 TR + 447 Mot)",
+      "area": "NW"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1200",
+      "unit": "10 MB (2 Co, 17 TR + 455 Mot)",
+      "area": "SW*"
+    },
+    {
+      "date": "1 Dec",
+      "time": "1200",
+      "unit": "1D6 x IL-2",
+      "area": "Air"
+    },
+    {
+      "date": "2 Dec",
+      "time": "0300",
+      "unit": "Ammo: 76mm (40 HE, 10 Smk, 2 Illum); 122mm (10 HE); Rocket (8 HE)"
+    },
+    {
+      "date": "2 Dec",
+      "time": "0600",
+      "unit": "10 MB (3 Co, 17 TR + 456 Mot)",
+      "area": "SW*"
+    },
+    {
+      "date": "2 Dec",
+      "time": "1200",
+      "unit": "114 Rifle",
+      "area": "NW"
+    },
+    {
+      "date": "3 Dec",
+      "time": "0300",
+      "unit": "Ammo: 76mm (40 HE, 10 Smk, 2 Illum); 122mm (10 HE); Rocket (8 HE)"
+    },
+    {
+      "date": "3 Dec",
+      "time": "1200",
+      "unit": "1D6 x IL-2",
+      "area": "Air"
+    },
+    {
+      "date": "4 Dec",
+      "time": "0300",
+      "unit": "Ammo: 76mm (40 HE, 10 Smk, 2 Illum); 122mm (10 HE); Rocket (8 HE)"
+    },
+    {
+      "date": "4 Dec",
+      "time": "0800",
+      "unit": "1D6 x IL-2",
+      "area": "Air"
+    },
+    {
+      "date": "4 Dec",
+      "time": "1200",
+      "unit": "1D6 x IL-2",
+      "area": "Air"
+    }
+  ],
+  "sovietArtilleryAmmoTable": {
+    "columns": [
+      "76mm HE",
+      "76mm Sm",
+      "76mm Ill",
+      "122mm HE",
+      "Katy"
+    ],
+    "rows": {
+      "4.1, 4.2": [
+        15,
+        5,
+        1,
+        3,
+        3
+      ],
+      "4.3, 4.4, 4.7": [
+        30,
+        10,
+        2,
+        6,
+        6
+      ],
+      "4.5": [
+        10,
+        5,
+        1,
+        3,
+        3
+      ],
+      "4.6, 4.9": [
+        20,
+        5,
+        1,
+        3,
+        3
+      ],
+      "4.8": [
+        24,
+        6,
+        1,
+        6,
+        3
+      ],
+      "Reinf (0300*)": [
+        40,
+        10,
+        2,
+        10,
+        8
+      ]
+    },
+    "note": "Received in Campaign Scenarios 4.4, 4.7, 4.10 through Dec. 04"
+  },
+  "errata": {"_source": "MMP Gamers Archive, TCS_Errata.pdf: «GD'42 (2-15, 1 Aug 09)» y «TCS Series ver 4.01 (17 Jan 2015)» (transcrito a mano)", "ammo": {"4.1": {"german": {"105mm": {"HE": 30}}}, "4.2": {"german": {"105mm": {"HE": 30}}}, "4.3": {"german": {"105mm": {"HE": 60}}}, "4.5": {"german": {"150mm": {"HE": 15}}}, "4.6": {"german": {"150mm": {"HE": 15}}}, "4.7": {"german": {"105mm": {"HE": 100, "Smk": 20, "Ill": 2}, "150mm": {"HE": 40}}}}, "turns": {"4.1": 25, "4.3": 26}, "bridgeHours": {"4.7": {"Bogoroditskoe": 0}}}
+}

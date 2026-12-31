@@ -1,0 +1,47 @@
+[
+ {
+  "file": "web/src/engine/hexmap.js",
+  "line": 20,
+  "from": ">=",
+  "to": ">",
+  "killed": false,
+  "by": null,
+  "code": "symbolAt(id, x, y) { const d = this.symbolMask(id); if (!d) return null; const h = hexes[id], C = trees.cell, i = Math.floor((x - (h[0] - trees.nx * C / 2)) / C"
+ },
+ {
+  "file": "web/src/engine/status.js",
+  "line": 110,
+  "from": "===",
+  "to": "!==",
+  "killed": true,
+  "by": "mines2_oracle.js",
+  "code": "const live2 = alive.filter(u => u.steps > 0 && u.hex === h); if (!live2.length) break;"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 304,
+  "from": "&&",
+  "to": "||",
+  "killed": true,
+  "by": "sentence7_oracle.js",
+  "code": "A.canIndirectSmoke = u => !!(u.ty && u.ty.fire && u.mode === 'fire' && !u.status.fired && !u.status.moved && u.steps > 0 && !u.status.suppressed && !u.status.pa"
+ },
+ {
+  "file": "web/src/engine/actions.js",
+  "line": 142,
+  "from": "||",
+  "to": "&&",
+  "killed": false,
+  "by": null,
+  "code": "A.canCarry = (st, p, v) => { if (!p || !v || !p.hex || p.hex !== v.hex || p.side !== v.side || v.category !== 'vehicle' || v.steps <= 0 || p.steps <= 0 || p.mou"
+ },
+ {
+  "file": "web/src/engine/fire.js",
+  "line": 55,
+  "from": "===",
+  "to": "!==",
+  "killed": true,
+  "by": "point_oracle.js",
+  "code": "const diffMod = d => d >= 3 ? 3 : d === 2 ? 2 : d === 1 ? 1 : d === 0 ? 0 : d === -1 ? -2 : d === -2 ? -4 : d === -3 ? -8 : d === -4 ? -12 : null; // null = no "
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "file": "shingle.json",
+  "path": "umbral",
+  "from": 0.1,
+  "to": 1.1,
+  "killed": true,
+  "by": "omaha_shingle_oracle.js"
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.0.x_max",
+  "from": 880,
+  "to": 881,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.1.x_max",
+  "from": 1936,
+  "to": 1937,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.2.x_max",
+  "from": 3072,
+  "to": 3073,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.3.x_max",
+  "from": 4290,
+  "to": 4291,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.4.x_max",
+  "from": 4981,
+  "to": 4982,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.5.x_max",
+  "from": 5833,
+  "to": 5834,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.6.x_max",
+  "from": 6239,
+  "to": 6240,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "segmentos.7.x_max",
+  "from": 8229,
+  "to": 8230,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "huecos_brecha.1.x_centro",
+  "from": 1976,
+  "to": 1977,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "huecos_brecha.3.x_centro",
+  "from": 4331,
+  "to": 4332,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "shingle.json",
+  "path": "huecos_brecha.5.x_centro",
+  "from": 5874,
+  "to": 5875,
+  "killed": false,
+  "by": null
+ }
+]

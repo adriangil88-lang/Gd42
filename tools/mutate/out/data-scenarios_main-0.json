@@ -1,0 +1,322 @@
+[
+ {
+  "file": "scenarios_main.json",
+  "path": "M1_sixth_of_june.turns",
+  "from": 47,
+  "to": 48,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M3_dday_eastern.turns",
+  "from": 17,
+  "to": 18,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M3_dday_eastern.US.lanchas.LCA.1",
+  "from": 14,
+  "to": 15,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M3_dday_eastern.US.lanchas.Rhino.1",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M3_dday_eastern.US.lanchas.LCT.0",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M3_dday_eastern.US.lanchas.LCT.2",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M3_dday_eastern.US.lanchas.Dukw.2",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M4_dday_central.US.lanchas.LCA.0",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M4_dday_central.US.lanchas.Rhino.0",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M4_dday_central.US.lanchas.Rhino.2",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M4_dday_central.US.lanchas.LCT.1",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M4_dday_central.US.lanchas.Dukw.1",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M5_getting_inland.turns.0",
+  "from": 37,
+  "to": 38,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M6_seventh_of_june.turns",
+  "from": 48,
+  "to": 49,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M7_night_assault.turns",
+  "from": 26,
+  "to": 27,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M9_panzer_truppen.turns",
+  "from": 129,
+  "to": 130,
+  "killed": true,
+  "by": "omaha_clock_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.1000.Easy Red.2.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.1000.Easy Red.4.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.1000.Easy Red.6.n",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.1000.Easy Red.9.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.1000.Easy Green.1.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.1000.Easy Green.3.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.1000.Easy Green.6.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.1000.Easy Green.8.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0640.Easy Red.0.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0640.Easy Red.2.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0640.Easy Red.4.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0640.Dog Red.0.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Fox Green.1.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Fox Green.3.n",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Fox Green.6.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Fox Green.8.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Easy Red.1.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Easy Red.3.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Easy Red.5.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Easy Red.8.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Easy Red.10.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Easy Red.12.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Easy Green.2.n",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "plan_historico_desembarco.olas.0740.Dog Red.1.n",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_main_oracle.js"
+ }
+]

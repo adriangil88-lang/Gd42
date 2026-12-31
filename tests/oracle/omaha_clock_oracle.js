@@ -1,0 +1,23 @@
+// Omaha: reloj del motor (CLOCK.config('omaha')) contra los turns impresos de los escenarios.
+const K = require('../../web/src/engine/clock.js'), M = require('../../data_games/omaha/scenarios_main.json'), TE = require('../../data_games/omaha/scenarios_teaching.json');
+let n = 0, bad = 0; const chk = (w, c) => { n++; if (!c) { bad++; console.log('VIOLACIÓN', w); } };
+K.config('omaha');
+const count = (d0, t0, d1, t1) => { let d = d0, t = t0, c = 1, guard = 0; while (!(d === d1 && t === t1)) { const x = K.nextTurn(d, t); if (!x || ++guard > 500) return -1; d = x.day; t = x.t; c++; } return c; };
+chk('configId = omaha', K.configId() === 'omaha');
+chk('ciclo de 56 turns por día: 5 horarias (0100–0500) + 48 de 20 min (0600–2140) + 3 horarias (2200, 2300, 2400)', K.dayTurns().length === 56 && K.dayTurns().filter(x => x.min === 60).length === 8 && K.dayTurns().filter(x => x.min === 20).length === 48);
+chk('M1: 0640→2200 6 Jun = 47', count('6 Jun', '0640', '6 Jun', '2200') === M.M1_sixth_of_june.turns);
+chk('M2: 0640→1800 6 Jun = 35', count('6 Jun', '0640', '6 Jun', '1800') === M.M2_landings.turns);
+chk('M3 y M4: 0640→1200 6 Jun = 17', count('6 Jun', '0640', '6 Jun', '1200') === 17 && M.M3_dday_eastern.turns === 17 && M.M4_dday_central.turns === 17);
+chk('M5: 1000→2200 6 Jun = 37', count('6 Jun', '1000', '6 Jun', '2200') === M.M5_getting_inland.turns[0]);
+chk('M5 extendida: 1000 6 Jun→1200 8 Jun = 119', count('6 Jun', '1000', '8 Jun', '1200') === M.M5_getting_inland.turns[1]);
+chk('M7: 2300 7 Jun→1200 8 Jun = 26', count('7 Jun', '2300', '8 Jun', '1200') === M.M7_night_assault.turns);
+chk('M8 y M9: 0640 6 Jun→1200 8 Jun = 129', count('6 Jun', '0640', '8 Jun', '1200') === M.M8_campaign.turns && M.M9_panzer_truppen.turns === 129);
+chk('ANOMALÍA fijada: M6 0600→2200 7 Jun = 49, el libro imprime 48', count('7 Jun', '0600', '7 Jun', '2200') === 49 && M.M6_seventh_of_june.turns === 48);
+const tm = { T1_armor_fight: ['0800', '1000'], T2_infantry_fight: ['0800', '1100'], T3_armor_overrun: ['0800', '0900'], T4_forward_observer: ['0800', '0900'], T5_minefield_assault: ['0700', '1100'], T6_jabos: ['0800', '1000'] };
+for (const k of Object.keys(tm)) chk(k + ': ' + tm[k].join('→') + ' = ' + TE[k].turns, count('6 Jun', tm[k][0], '6 Jun', tm[k][1]) === TE[k].turns);
+chk('turnMinutes: 20 de día y 60 de noche', K.turnMinutes('0800') === 20 && K.turnMinutes('2140') === 20 && K.turnMinutes('2200') === 60 && K.turnMinutes('0500') === 60 && K.turnMinutes('0600') === 20);
+chk('isFullHour en turns horarias y cada tercera de día', K.isFullHour('0700') && K.isFullHour('2300') && !K.isFullHour('0720'));
+chk('kind: Night de 2200 a 0500; Day el resto (sin amanecer/crepúsculo: LEDGER)', ['2200', '2300', '0100', '0500'].every(t => K.kind(t) === 'Night') && ['0600', '1200', '2140'].every(t => K.kind(t) === 'Day'));
+K.config('gd42'); chk('regresión: gd42 sigue con 3 configuraciones vecinas intactas', K.configId() === 'gd42'); for (const id of ['br', 'cc']) { K.config(id); chk(id + ' intacto', K.configId() === id); } K.config('gd42');
+console.log('LEDGER CK: visibilidad de noche/amanecer/anochecer de Omaha sin leer (Map-Track.png; OMH 4.3b solo da la visibilidad por tiempo meteorológico); los 3 días de turn track (6/7/8 Jun) sin revisar contra la imagen; 0000 se modela como «2400» del día anterior.');
+console.log('omaha_clock_oracle:', n, 'comprobaciones,', bad, 'violaciones'); process.exit(bad ? 1 : 0);

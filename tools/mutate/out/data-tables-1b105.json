@@ -1,0 +1,98 @@
+[
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_target.3.shift",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_target.5.shift",
+  "from": -3,
+  "to": -2,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_target.7.shift",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_both_cumulative.0.shift",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "spotting_range.shifts_both_cumulative.2.shift",
+  "from": -1,
+  "to": 0,
+  "killed": true,
+  "by": "datamut_oracle.js"
+ },
+ {
+  "file": "tables.json",
+  "path": "area_target_stacking.rows.1.mod",
+  "from": -1,
+  "to": 0,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "area_target_stacking.rows.3.mod",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "area_target_stacking.rows.5.mod",
+  "from": 6,
+  "to": 7,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Inf.0",
+  "from": 4,
+  "to": 5,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Inf.2",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Inf.4",
+  "from": -1,
+  "to": 0,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "tables.json",
+  "path": "area_fire_range.rows.Inf.6",
+  "from": -3,
+  "to": -2,
+  "killed": false,
+  "by": null
+ }
+]

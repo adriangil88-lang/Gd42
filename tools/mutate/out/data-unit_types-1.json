@@ -1,0 +1,322 @@
+[
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-weapon-5w-2wr8-darea-morale1-s2.move.ma_vehicle",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-weapon-12y-6wr40-darea-morale3-s1.move.ma",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-infantry-6w-4wr6-darea-morale1-s5.defense.value",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-weapon-12y-1wr6-db-1-s2.fire.strength",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-weapon-3w-3yr7-db-0-s1.fire.range",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-weapon-4w-4wr18-darea-morale1-s1.fire.range",
+  "from": 18,
+  "to": 19,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-infantry-6w-2wr4-darea-morale1-s5.steps",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-vehicle-15y-3yr5-dp-3-s2.n_members",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-vehicle-15y-5yr7-dp-3-s1.move.ma",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-vehicle-24y-2yr5-dp-2-s2.defense.value",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-vehicle-24y-2yr5-dp-2-s3.fire.strength",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-weapon-3w-3yr7-db-0-s1-2.defense.value",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-vehicle-15y-4yr6-dp-2-s2.fire.strength",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.canadian-weapon-12y-5yr7-db-0-s1.fire.range",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-vehicle-18y-5yr7-dp-5-s2.steps",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-vehicle-18y-5yr7-dp-5-s3.steps",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-vehicle-15y-4yr6-dp-3-s2.n_members",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-infantry-6w-7wr6-darea-morale1-s5.move.ma",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-5w-2wr8-darea-morale1-s2.defense.value",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-4w-4wr20-darea-morale1-s1.fire.strength",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-2w-4yr6-db-0-s1.defense.value",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-2w-4wr14-db-0-s1.move.ma_foot",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-infantry-6w-5wr6-darea-morale1-s5.defense.value",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-vehicle-18y-3yr3-db-1-s2.fire.strength",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-2w-4yr6-db-0-s1-2.defense.value",
+  "from": 0,
+  "to": 1,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-2w-4wr14-db-0-s1-2.move.ma_vehicle",
+  "from": 18,
+  "to": 19,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-12y-8wr24-db-0-s1.move.ma",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-infantry-6w-7wr6-darea-morale1-s5-2.move.ma_vehicle",
+  "from": 18,
+  "to": 19,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-5w-2wr8-darea-morale1-s2-2.move.ma",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-5w-2wr8-darea-morale1-s2-2.n_members",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-4w-4wr20-darea-morale1-s1-2.steps",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-3w-1yr4-db-0-s1.fire.range",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-infantry-6w-4wr6-darea-morale1-s5.fire.strength",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-18y-1wr6-db-1-s2.fire.range",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-18k-4wr14-db-0-s1.steps",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-vehicle-12y-6wr40-db-1-s2.steps",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-weapon-12y-6yr8-db-0-s1.n_members",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-vehicle-12y-5yr8-dp-5-s2.move.ma",
+  "from": 12,
+  "to": 13,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.german-vehicle-12y-5yr8-dp-5-s3.defense.value",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ },
+ {
+  "file": "unit_types.json",
+  "path": "types.marker-vehicle-3w-2yr4-db-0-s1.fire.strength",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "cc_units_oracle.js"
+ }
+]

@@ -1,0 +1,39 @@
+{
+ "fuente": "CC_Rules_SP.pdf págs. 14-15 (escenario 5.9 «Escenario hipotético», transcrito del texto y comprobado sobre la imagen de las págs. 14 y 15)",
+ "id": "5.9",
+ "meta": {"primer_turno": "0600 7 Jun", "ultimo_turno": "2400 7 Jun", "turnos": 51, "mapa": "Toda", "iniciativa": "Canadiense", "coloca_primero": "Alemanes", "vet": "No usar la Tabla de Eventos Variables (VET) en este escenario"},
+ "aleman": {
+  "ordenes": "Defensa apresurada", "control": "El jugador alemán controla todos los pueblos",
+  "despliegue": [{"zona": "Putot CDB", "unidades": ["II/26 SS PzGren Regt", "716 ID [2x MG]"]}, {"zona": "Bretteville CDB", "unidades": ["I/26 SS PzGren Regt", "716 ID [2 x MG]"]}],
+  "artilleria": ["I/12 SS Pz Arty Regt", "II/12 SS Pz Arty Regt"],
+  "municion": {"105mm": {"HE": 40, "Smk": 5}, "150mm": {"HE": 25}},
+  "preanotado": "Ninguno al comienzo",
+  "refuerzos": [
+   {"hora": "0900", "zonas": "2-4", "unidades": ["1/I/12 SS Pz Regt"]},
+   {"hora": "1020", "zonas": "2-4", "unidades": ["2/I/12 SS Pz Regt"]},
+   {"hora": "1140", "zonas": "2-4", "unidades": ["3/I/12 SS PzRegt"]},
+   {"hora": "1140", "zonas": "2-3", "unidades": ["15/26 SS PzGren Regt"]},
+   {"hora": "1200", "zonas": "2-5", "unidades": ["16/26 SS PzGren Regt"]},
+   {"hora": "1400", "disponible": ["12 SS Flak Bn"], "municion": {"88mm": {"HE": 15}}},
+   {"hora": "1420", "zonas": "2", "unidades": ["13/26 SS PzGren Regt"]},
+   {"hora": "1540", "zonas": "6", "unidades": ["Begleit/12 SS Pz Div"]},
+   {"hora": "1700", "municion": {"105mm": {"HE": 50, "Smk": 5, "Ill": 5}, "50mm": {"HE": 15}, "88mm": {"HE": 25, "Smk": 5, "Ill": 2}}}
+  ]},
+ "canadiense": {
+  "ordenes": "Ataque",
+  "despliegue": [
+   {"zona": "Entrada D", "unidades": ["RR (-2 steps)", "A Coy CHLO [2 x MG]"]},
+   {"zona": "Entrada B", "unidades": ["RWR (-4 steps)", "A Coy CHLO [2 x MG]"]},
+   {"zona": "Entrada B y/o D", "unidades": ["D Coy CHLO", "94/3 AT", "248/62 AT"]},
+   {"zona": "Entrada B o C", "unidades": ["Recce/1 Hus"]}],
+  "artilleria": ["13th Field Regiment RCA"], "municion": {"105mm": {"HE": 45, "Smk": 20}}, "preanotado": "Ninguno al comienzo",
+  "apoyo_aereo": "Disponible mediante CC 2.3",
+  "refuerzos": [
+   {"hora": "0720", "zonas": "B-D", "unidades": ["CS", "A Coy CHLO [2 x MG]"], "nota": "comienzan en una hoja de operaciones de reserva solamente; entran tras tirada de comprobación (TCS v4.01 6.14.b)"},
+   {"hora": "1040", "disponible": ["12th Field Regiment"]},
+   {"hora": "1200", "zonas": "B-D", "unidades": ["105/3 AT"]},
+   {"hora": "1500", "municion": {"105mm": {"HE": 55, "Smk": 25, "Ill": 10}}},
+   {"hora": "1700", "zonas": "B-D", "unidades": ["A/1 Hus", "C/1 Hus"]}]},
+ "victoria": "La victoria se determina al final de la partida según el éxito de los canadienses en limpiar de unidades alemanas Bretteville y Putot. Los canadienses deben controlar Bretteville y Putot. Cualquier otro resultado es una victoria alemana.",
+ "pueblos_victoria": ["Bretteville", "Putot"]
+}

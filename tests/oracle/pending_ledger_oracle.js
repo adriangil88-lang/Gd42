@@ -1,0 +1,20 @@
+// REGISTRO ÚNICO de lo que el oráculo NO puede demostrar con las fuentes (Ronda 60). Cada ítem: qué prueba se ejecuta, su cota medible y por qué el resto es indemostrable.
+// Sale con código 0 si todas las pruebas ejecutables pasan; los ítems «NO DEMOSTRABLE» se listan explícitamente (no son violaciones, son límites de las fuentes).
+const { spawnSync } = require('child_process'), path = require('path'); const here = __dirname; let bad = 0;
+const run = (f, args = []) => { const r = spawnSync('node', [path.join(here, f), ...args], { encoding: 'utf8', timeout: 118000 }); const out = (r.stdout || '') + (r.stderr || ''); return { ok: r.status === 0, last: out.trim().split('\n').slice(-1)[0] }; };
+const items = [
+  { id: '8.1h bosque', txt: 'Posición del símbolo de bosque (LOS)', runs: ['forest_oracle.js'], limit: 'La máscara es por celdas de 6 px; se contrasta con una re-extracción independiente a resolución completa (sin desplazamiento, 97 % del follaje a ≤3 celdas); el vector original no está en el vmod.' },
+  { id: 'Katyusha', txt: 'Radio 5 de la Attack Zone', runs: ['sentence8_oracle.js'], limit: '' },
+  { id: 'Modo red', txt: 'Transporte WebRTC entre dos clientes reales', runs: ['net_oracle.js'], needsServer: true, limit: 'Las decisiones del rival (10 ganchos) usan valor por defecto en red: el motor es síncrono y no puede esperar un mensaje remoto.' },
+  { id: '8.2b', txt: 'Elevación hex a hex', runs: ['elev_ledger_oracle.js', 'elev_sens_oracle.js', 'data_oracle.js'], limit: 'Los PDFs de mapa son rásteres JPEG sin alturas por hex; las curvas no llevan signo de pendiente (tools/elev/relief_sign.py); sólo ~28 cotas impresas. Cota: LOS cambia en ≤20 % de pares con ±5 m.' },
+  { id: 'río N/S', txt: '«Norte/sur del río»', runs: ['river_gap_oracle.js', 'river_marker_oracle.js'], limit: 'Sin marcadores del autor: convención parcial verificada en lo medible (huecos y marcadores del módulo).' },
+  { id: '8.5b/c', txt: 'Elevación opcional', runs: [], limit: 'Regla OPCIONAL que sustituye a 8.2; la partida usa el método estándar 8.2 (coverage_oracle lo registra como «opc»).' },
+  { id: '20.1i', txt: 'Imagen/Order of Appearance', runs: ['ooa_image_oracle.js'], limit: 'Oráculo de píxeles: 1972/1972 W, 1906/1911 N, 1861/1910 S; el resto de coincidencias exactas no es demostrable (JPEG).' },
+  { id: '6.x', txt: 'Procedimientos de papel de Op Sheets', runs: ['op_oracle.js', 'opchange_oracle.js', 'initial_orders_oracle.js'], limit: 'Procedimientos físicos (rellenar hojas a mano): se verifica la mecánica equivalente del motor, no el papel.' },
+  { id: 'secuencia', txt: 'Secuencia de juego (2.0)', runs: ['seq_oracle.js', 'lifecycle_oracle.js'], limit: '' },
+  { id: 'Popups UI', txt: 'Los popups de decisión (Comisarios, SYR, 17.1c, 9.2b, Overwatch, Final, 5.0) en el navegador real', runs: ['ui_popups_oracle.js'], needsServer: true, limit: 'Los diálogos se guionizan (Aceptar/Cancelar); no sustituye la prueba con una persona (ergonomía), pero verifica resultado, orden, texto y que la IA no abre diálogos.' },
+  { id: 'Decisiones', txt: 'Decisiones libres (Comisarios, SYR 17.4b/d, 17.1c, 9.2b)', runs: ['choices_oracle.js', 'owchoice_oracle.js', 'overstack_oracle.js'], limit: 'La dirección 17.4b se verifica por ángulo con continuación válida; la ruta dentro de las opciones es legal pero elegida por el motor.' },
+  { id: 'UI humano', txt: 'Flujo de la interfaz con humanos (A&A diferida, popup de iniciativa, OK/Cancelar)', runs: ['ui_human_oracle.js'], needsServer: true, limit: 'Modo red (netOn) no se puede simular sin un par remoto: devuelve «primero» por código (1 línea).' }];
+for (const it of items) { const rs = it.runs.map(f => ({ f, r: run(f) })); const ok = rs.every(x => x.r.ok); if (!ok) bad++;
+  console.log((ok ? 'OK  ' : 'FALLA') + ' ' + it.id + ' — ' + it.txt + (it.limit ? '\n       LÍMITE (NO DEMOSTRABLE): ' + it.limit : '')); for (const x of rs) console.log('       · ' + x.f + ': ' + x.r.last.slice(0, 170)); }
+console.log('pending_ledger_oracle:', items.length, 'ítems,', bad, 'con fallos'); process.exit(bad ? 1 : 0);

@@ -1,0 +1,242 @@
+[
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.0.sec",
+  "from": "1.1",
+  "to": "1.1~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.0.regla",
+  "from": "Terrain Effects Chart: Open=Open; Beach=Billiard Table; Hedgerow=Partly Protective; Forest=Partly Protective; Red Buildings=Protective; Black Buildings=Partly Protective; Defensive Zone=Protective y unidades consideradas dug in; Shingle=Open para spotting y Partly Protective para fuego que cruza lados de guijarros",
+  "to": "Terrain Effects Chart: Open=Open; Beach=Billiard Table; Hedgerow=Partly Protective; Forest=Partly Protective; Red Buildings=Protective; Black Buildings=Partly Protective; Defensive Zone=Protective y unidades consideradas dug in; Shingle=Open para spotting y Partly Protective para fuego que cruza lados de guijarros~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.1.sec",
+  "from": "1.2",
+  "to": "1.2~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.1.regla",
+  "from": "Excepción a 20.1b: +1 MP por cada 2 niveles de elevación cambiados (cada 2 curvas); en pendiente extrema solo se paga el coste de pendiente extrema",
+  "to": "Excepción a 20.1b: +1 MP por cada 2 niveles de elevación cambiados (cada 2 curvas); en pendiente extrema solo se paga el coste de pendiente extrema~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.2.sec",
+  "from": "1.3",
+  "to": "1.3~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.2.regla",
+  "from": "Minefield imposible por MP: la unidad gasta todos sus MP, se resuelve overwatch (21.0d), luego el intento de brecha (21.3); queda en el hex de partida y puede pasar a modo combate; en la siguiente Action Phase cruza la brecha; nunca cruza un lado prohibido",
+  "to": "Minefield imposible por MP: la unidad gasta todos sus MP, se resuelve overwatch (21.0d), luego el intento de brecha (21.3); queda en el hex de partida y puede pasar a modo combate; en la siguiente Action Phase cruza la brecha; nunca cruza un lado prohibido~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.3.sec",
+  "from": "2.1",
+  "to": "2.1~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.3.regla",
+  "from": "No más de 1/3 (redondeado hacia arriba) de las lanchas disponibles por playa (Dog Red, Easy Green…); no hace falta dividir cada clase de barco en tercios; ej.: 12 LCA + 4 LCT = 16 barcos → máx. 6 por playa",
+  "to": "No más de 1/3 (redondeado hacia arriba) de las lanchas disponibles por playa (Dog Red, Easy Green…); no hace falta dividir cada clase de barco en tercios; ej.: 12 LCA + 4 LCT = 16 barcos → máx. 6 por playa~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.4.tema",
+  "from": "naval/LCTR",
+  "to": "naval/LCTR~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.4.cita",
+  "from": "The US player still has 4 available fires",
+  "to": "The US player still has 4 available fires~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.5.tema",
+  "from": "beach obstacles",
+  "to": "beach obstacles~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.5.cita",
+  "from": "beach obstacle hexes",
+  "to": "beach obstacle hexes~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.6.tema",
+  "from": "naval",
+  "to": "naval~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.6.cita",
+  "from": "one destroyer mission",
+  "to": "one destroyer mission~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.7.tema",
+  "from": "ammo",
+  "to": "ammo~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.8.sec",
+  "from": "2.10",
+  "to": "2.10~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.8.regla",
+  "from": "Tabla de poder aéreo US: 2-5 ninguna; 6-8 1xA-20; 9-10 2xA-20; 11-12 4xA-20",
+  "to": "Tabla de poder aéreo US: 2-5 ninguna; 6-8 1xA-20; 9-10 2xA-20; 11-12 4xA-20~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.9.sec",
+  "from": "3.3",
+  "to": "3.3~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.9.regla",
+  "from": "Pillbox = tanque inmóvil, blanco puntual (Point Fire o AT Roll), Buttoned Up por Area Fire, siempre dug in; defensa 6 (ignorar la de 4); Point Fire: terreno Protective (Defensive Zone), blanco -1 dug in, -1 fire mode, -1 humo/zona de artillería; Area Fire: terreno -3, blanco -1 humo/zona, -2 punto con defensa ≥2, +1 crossfire; AT roll puede hacerse desde hexes adyacentes",
+  "to": "Pillbox = tanque inmóvil, blanco puntual (Point Fire o AT Roll), Buttoned Up por Area Fire, siempre dug in; defensa 6 (ignorar la de 4); Point Fire: terreno Protective (Defensive Zone), blanco -1 dug in, -1 fire mode, -1 humo/zona de artillería; Area Fire: terreno -3, blanco -1 humo/zona, -2 punto con defensa ≥2, +1 crossfire; AT roll puede hacerse desde hexes adyacentes~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.10.sec",
+  "from": "3.10",
+  "to": "3.10~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.10.regla",
+  "from": "Munición de artillería alemana según serie 3.1: HE y humo divididos entre 4",
+  "to": "Munición de artillería alemana según serie 3.1: HE y humo divididos entre 4~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.11.sec",
+  "from": "3.13",
+  "to": "3.13~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.11.regla",
+  "from": "TRP alemanes: 4 en el mapa A y 5 en el B; anotados antes de empezar; ninguno a más de 6 hexes del guijarro ni hacia el mar; sirven de punto de observación para misiones (se cuenta distancia, sin LOS) usando la banda de alcance de la tabla de ajuste",
+  "to": "TRP alemanes: 4 en el mapa A y 5 en el B; anotados antes de empezar; ninguno a más de 6 hexes del guijarro ni hacia el mar; sirven de punto de observación para misiones (se cuenta distancia, sin LOS) usando la banda de alcance de la tabla de ajuste~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.12.tema",
+  "from": "overwatch",
+  "to": "overwatch~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.12.cita",
+  "from": "immediately marked with a Fired marker",
+  "to": "immediately marked with a Fired marker~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.13.tema",
+  "from": "shingle",
+  "to": "shingle~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.13.cita",
+  "from": "do not get the benefit of Shingle protection",
+  "to": "do not get the benefit of Shingle protection~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.14.tema",
+  "from": "command",
+  "to": "command~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.14.cita",
+  "from": "the US Command Prep Rating is 8",
+  "to": "the US Command Prep Rating is 8~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "lives_rules.json",
+  "path": "reglas.15.tema",
+  "from": "victory",
+  "to": "victory~",
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ }
+]

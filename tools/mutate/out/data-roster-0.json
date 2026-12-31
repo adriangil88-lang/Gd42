@@ -1,0 +1,242 @@
+[
+ {
+  "file": "roster.json",
+  "path": "units.0.template_id",
+  "from": "a-1-raider-inf-plt",
+  "to": "a-1-raider-inf-plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.62.company",
+  "from": "G",
+  "to": "G~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.135.name",
+  "from": "6-2-4 MG Sec",
+  "to": "6-2-4 MG Sec~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.161.name",
+  "from": "C-1 Raider Inf Plt",
+  "to": "C-1 Raider Inf Plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.187.name",
+  "from": "B-1 Pio Inf Plt",
+  "to": "B-1 Pio Inf Plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.202.type_key",
+  "from": "us_plt_fp5_m2",
+  "to": "us_plt_fp5_m2~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.213.name",
+  "from": "G-2-5 Mar Inf Plt",
+  "to": "G-2-5 Mar Inf Plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.218.company",
+  "from": "H",
+  "to": "H~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.239.template_id",
+  "from": "2-1-124-mg-sec",
+  "to": "2-1-124-mg-sec~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.265.template_id",
+  "from": "11-3-124-inf-plt",
+  "to": "11-3-124-inf-plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.291.template_id",
+  "from": "7-2-4-inf-plt",
+  "to": "7-2-4-inf-plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.317.template_id",
+  "from": "c-1-raider-mg-sec",
+  "to": "c-1-raider-mg-sec~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.343.template_id",
+  "from": "c-1-pio-inf-plt",
+  "to": "c-1-pio-inf-plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.369.template_id",
+  "from": "h-2-5-mar-mg-sec",
+  "to": "h-2-5-mar-mg-sec~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.379.name",
+  "from": "SPC-11 Mar 20mmAA",
+  "to": "SPC-11 Mar 20mmAA~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.405.name",
+  "from": "Gun-1-124 70mm",
+  "to": "Gun-1-124 70mm~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.431.name",
+  "from": "124 Rgt 70mm",
+  "to": "124 Rgt 70mm~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.446.type_key",
+  "from": "jp_mg_fp3_m2",
+  "to": "jp_mg_fp3_m2~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.457.name",
+  "from": "15 Eng Rgt Inf Plt",
+  "to": "15 Eng Rgt Inf Plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.472.type_key",
+  "from": "us_mg_fp2_m1",
+  "to": "us_mg_fp2_m1~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.483.name",
+  "from": "B-1 Para 60mm",
+  "to": "B-1 Para 60mm~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.498.type_key",
+  "from": "us_mg_fp2_m3",
+  "to": "us_mg_fp2_m3~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.509.name",
+  "from": "E-2-5 Mar Inf Plt",
+  "to": "E-2-5 Mar Inf Plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.524.type_key",
+  "from": "us_mg_fp3_m2",
+  "to": "us_mg_fp3_m2~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.540.template_id",
+  "from": "1-1-124-inf-plt",
+  "to": "1-1-124-inf-plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.555.type_key",
+  "from": "jp_mg_fp3_m2",
+  "to": "jp_mg_fp3_m2~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.566.template_id",
+  "from": "10-3-124-inf-plt",
+  "to": "10-3-124-inf-plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.592.template_id",
+  "from": "6-2-4-inf-plt",
+  "to": "6-2-4-inf-plt~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.613.name",
+  "from": "DD Shikinami Battery",
+  "to": "DD Shikinami Battery~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ },
+ {
+  "file": "roster.json",
+  "path": "units.620.template_id",
+  "from": "br-bty-O-5-11",
+  "to": "br-bty-O-5-11~",
+  "killed": true,
+  "by": "br_setup_text_oracle.js"
+ }
+]

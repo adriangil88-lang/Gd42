@@ -1,0 +1,50 @@
+[
+ {
+  "file": "scenarios_raw.json",
+  "path": "0.line",
+  "from": 2508,
+  "to": 2509,
+  "killed": true,
+  "by": "omaha_scenraw_oracle.js"
+ },
+ {
+  "file": "scenarios_raw.json",
+  "path": "1.line",
+  "from": 2525,
+  "to": 2526,
+  "killed": true,
+  "by": "omaha_scenraw_oracle.js"
+ },
+ {
+  "file": "scenarios_raw.json",
+  "path": "2.line",
+  "from": 2546,
+  "to": 2547,
+  "killed": true,
+  "by": "omaha_scenraw_oracle.js"
+ },
+ {
+  "file": "scenarios_raw.json",
+  "path": "3.line",
+  "from": 2559,
+  "to": 2560,
+  "killed": true,
+  "by": "omaha_scenraw_oracle.js"
+ },
+ {
+  "file": "scenarios_raw.json",
+  "path": "4.line",
+  "from": 2602,
+  "to": 2603,
+  "killed": true,
+  "by": "omaha_scenraw_oracle.js"
+ },
+ {
+  "file": "scenarios_raw.json",
+  "path": "5.line",
+  "from": 2610,
+  "to": 2611,
+  "killed": true,
+  "by": "omaha_scenraw_oracle.js"
+ }
+]

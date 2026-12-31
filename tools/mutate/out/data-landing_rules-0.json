@@ -1,0 +1,202 @@
+[
+ {
+  "file": "landing_rules.json",
+  "path": "lctr.cantidad",
+  "from": 4,
+  "to": 5,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "lctr.area_C.radio",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "lctr.area_C.humo_por_fuego",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "lctr.area_C.miller_rounds.1",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "lctr.area_C.miller_rounds.2",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "lctr.area_C.miller_rounds.3",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "lctr.area_C.miller_rounds.5",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "lctr.area_C.miller_rounds.6",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "lctr.area_C.miller_rounds.7",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "leaders.selection_table.11",
+  "from": 8,
+  "to": 9,
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "leaders.selection_table.12",
+  "from": 9,
+  "to": 10,
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "leaders.selection_table.2-4",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "leaders.selection_table.7-8",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "leaders.selection_table.9-10",
+  "from": 7,
+  "to": 8,
+  "killed": true,
+  "by": "omaha_lives_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.baterias.1.baterias",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.baterias.2.baterias",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.baterias.3.baterias",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.adiciones.0600 7 junio.105mm.Smoke",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.adiciones.0600 7 junio.105mm.Illum",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.adiciones.0600 7 junio.155mm.HE",
+  "from": 35,
+  "to": 36,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.adiciones.0600 7 junio.155mm.Illum",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.adiciones.0600 8 junio.105mm.HE",
+  "from": 75,
+  "to": 76,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.adiciones.0600 8 junio.105mm.Smoke",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.adiciones.0600 8 junio.155mm.HE",
+  "from": 50,
+  "to": 51,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ },
+ {
+  "file": "landing_rules.json",
+  "path": "us_forces.artillery_US.adiciones.0600 8 junio.155mm.Smoke",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "omaha_artdata_oracle.js"
+ }
+]

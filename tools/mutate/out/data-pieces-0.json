@@ -1,0 +1,322 @@
+[
+ {
+  "file": "pieces.json",
+  "path": "_meta.count",
+  "from": 146,
+  "to": 147,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.3.gpid",
+  "from": 1262,
+  "to": 1263,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.7.gpid",
+  "from": 1266,
+  "to": 1267,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.11.gpid",
+  "from": 1270,
+  "to": 1271,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.16.index",
+  "from": 16,
+  "to": 17,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.20.index",
+  "from": 20,
+  "to": 21,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.24.index",
+  "from": 24,
+  "to": 25,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.28.gpid",
+  "from": 1287,
+  "to": 1288,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.32.gpid",
+  "from": 1291,
+  "to": 1292,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.36.gpid",
+  "from": 1295,
+  "to": 1296,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.41.index",
+  "from": 41,
+  "to": 42,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.45.index",
+  "from": 45,
+  "to": 46,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.49.index",
+  "from": 49,
+  "to": 50,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.53.gpid",
+  "from": 1311,
+  "to": 1312,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.57.gpid",
+  "from": 1157,
+  "to": 1158,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.61.gpid",
+  "from": 1161,
+  "to": 1162,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.66.index",
+  "from": 66,
+  "to": 67,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.70.index",
+  "from": 70,
+  "to": 71,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.74.index",
+  "from": 74,
+  "to": 75,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.78.gpid",
+  "from": 1077,
+  "to": 1078,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.82.gpid",
+  "from": 1081,
+  "to": 1082,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.86.gpid",
+  "from": 1085,
+  "to": 1086,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.91.index",
+  "from": 91,
+  "to": 92,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.95.index",
+  "from": 95,
+  "to": 96,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.99.index",
+  "from": 99,
+  "to": 100,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.103.gpid",
+  "from": 1102,
+  "to": 1103,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.107.gpid",
+  "from": 1106,
+  "to": 1107,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.111.gpid",
+  "from": 1126,
+  "to": 1127,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.116.index",
+  "from": 116,
+  "to": 117,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.120.index",
+  "from": 120,
+  "to": 121,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.124.index",
+  "from": 124,
+  "to": 125,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.128.gpid",
+  "from": 1144,
+  "to": 1145,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.132.gpid",
+  "from": 1148,
+  "to": 1149,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.136.gpid",
+  "from": 1203,
+  "to": 1204,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.141.index",
+  "from": 141,
+  "to": 142,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.145.index",
+  "from": 145,
+  "to": 146,
+  "killed": true,
+  "by": "cc_pieces_oracle.js"
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.152.index",
+  "from": 913,
+  "to": 914,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.161.index",
+  "from": 926,
+  "to": 927,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.169.index",
+  "from": 934,
+  "to": 935,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "pieces.json",
+  "path": "pieces.177.index",
+  "from": 942,
+  "to": 943,
+  "killed": false,
+  "by": null
+ }
+]

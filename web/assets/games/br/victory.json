@@ -1,0 +1,257 @@
+{
+"br": true,
+"towns": [
+{
+"name": "Hill 123",
+"hexes": [
+"18.16",
+"17.17"
+],
+"hex": "18.16",
+"vp": 15,
+"date": null
+},
+{
+"name": "1st Mar Div HQ",
+"hexes": [
+"15.23"
+],
+"hex": "15.23",
+"vp": 10,
+"date": null
+},
+{
+"name": "The Log Bridge",
+"hexes": [
+"16.09",
+"17.10"
+],
+"hex": "16.09",
+"vp": 5,
+"date": null
+},
+{
+"name": "Hill 80",
+"hexes": [
+"20.11",
+"21.12"
+],
+"hex": "20.11",
+"vp": 8,
+"date": null
+}
+],
+"entry_areas": {
+"A": [
+"17.01"
+],
+"B": [
+"31.01"
+],
+"C": [
+"24.34"
+],
+"D": [
+"1.31"
+],
+"AB": [
+"17.01",
+"18.01",
+"19.01",
+"20.01",
+"21.01",
+"22.01",
+"23.01",
+"24.01",
+"25.01",
+"26.01",
+"27.01",
+"28.01",
+"29.01",
+"30.01",
+"31.01"
+]
+},
+"initial_control": {
+"default": {
+"Hill 123": "soviet",
+"1st Mar Div HQ": "soviet",
+"The Log Bridge": "soviet",
+"Hill 80": "soviet"
+},
+"5.4": {
+"Hill 123": "soviet",
+"1st Mar Div HQ": "soviet",
+"The Log Bridge": "german",
+"Hill 80": "german"
+},
+"note": "BR 4.0: PV japoneses por control (último en ocupar por completo todos los hexes); 5.4: los japoneses ya controlan Log Bridge y Hill 80 (13 PV)."
+},
+"ladder": [
+"Victoria mayor japonesa",
+"Victoria sustantiva japonesa",
+"Victoria menor japonesa",
+"Tablas",
+"Victoria menor de EE.UU.",
+"Victoria sustantiva de EE.UU.",
+"Victoria mayor de EE.UU."
+],
+"scenarios": {
+"5.2": {
+"bands": [
+[
+23,
+999,
+0
+],
+[
+13,
+22,
+2
+],
+[
+10,
+12,
+3
+],
+[
+8,
+9,
+4
+],
+[
+0,
+7,
+6
+]
+]
+},
+"5.3": {
+"bands": [
+[
+28,
+999,
+0
+],
+[
+20,
+27,
+1
+],
+[
+15,
+19,
+2
+],
+[
+10,
+14,
+3
+],
+[
+8,
+9,
+4
+],
+[
+5,
+7,
+5
+],
+[
+0,
+4,
+6
+]
+],
+"shift_arty": true
+},
+"5.4": {
+"bands": [
+[
+38,
+999,
+0
+],
+[
+28,
+37,
+2
+],
+[
+23,
+27,
+3
+],
+[
+13,
+22,
+4
+],
+[
+0,
+12,
+6
+]
+],
+"shift_arty": true,
+"shift_25": true
+},
+"5.5": {
+"bands": [
+[
+38,
+999,
+1
+],
+[
+28,
+37,
+2
+],
+[
+23,
+27,
+3
+],
+[
+13,
+22,
+4
+],
+[
+5,
+12,
+5
+],
+[
+0,
+4,
+6
+]
+],
+"shift_arty": true,
+"shift_25": true,
+"major_by_shift_only": true
+}
+},
+"scenarios_note": "Niveles de PLAN 3z6 (BR 5.2–5.5): bands = [PV mín, PV máx, índice en la escalera]; shift_arty: +1 nivel japonés si el 5/11 está destruido; shift_25: +1 nivel de EE.UU. si 2/5 Marines no entran (5.4, 5.5; BR 2.8).",
+"map_area": {},
+"tracked": {},
+"levels": {
+"columns": [],
+"rows": {},
+"evaluatedAt": ""
+},
+"bridges": {
+"Lunga": [
+"8.12",
+"8.13"
+],
+"Log Bridge": [
+"16.09",
+"17.10"
+]
+},
+"bridges_note": "BR 1.1a: entradas del puente del Lunga (8.12/8.13) y del Log Bridge (16.09/17.10) son Bottleneck (v4.0 20.1d); el puente anula el río/laguna en ese lado; vehículos de ruedas P por selva."
+}

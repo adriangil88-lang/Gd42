@@ -1,0 +1,482 @@
+[
+ {
+  "file": "vassal_pieces.json",
+  "path": "0.name",
+  "from": "Weather",
+  "to": "Weather~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "6.proto.0",
+  "from": "Marker",
+  "to": "Marker~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "15.name",
+  "from": "Pill Box 88",
+  "to": "Pill Box 88~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "21.imgs.1",
+  "from": "G-309b.PNG",
+  "to": "G-309b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "27.proto.0",
+  "from": "UnitG",
+  "to": "UnitG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "34.name",
+  "from": "6/2/915 M",
+  "to": "6/2/915 M~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "40.imgs.0",
+  "from": "G-117.PNG",
+  "to": "G-117.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "46.imgs.1",
+  "from": "G-127b.PNG",
+  "to": "G-127b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "52.proto.0",
+  "from": "UnitG",
+  "to": "UnitG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "59.name",
+  "from": "8/2/916 M",
+  "to": "8/2/916 M~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "65.imgs.0",
+  "from": "G-150.PNG",
+  "to": "G-150.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "71.imgs.1",
+  "from": "G-156b.PNG",
+  "to": "G-156b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "77.proto.0",
+  "from": "UnitG",
+  "to": "UnitG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "84.name",
+  "from": "1/352 PJ",
+  "to": "1/352 PJ~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "90.imgs.0",
+  "from": "G-203.PNG",
+  "to": "G-203.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "96.proto.0",
+  "from": "UnitG",
+  "to": "UnitG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "103.name",
+  "from": "5/3/1 Flak",
+  "to": "5/3/1 Flak~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "109.imgs.0",
+  "from": "G-254.PNG",
+  "to": "G-254.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "115.imgs.1",
+  "from": "G-262b.PNG",
+  "to": "G-262b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "121.proto.0",
+  "from": "UnitG",
+  "to": "UnitG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "128.name",
+  "from": "3/Rec IG",
+  "to": "3/Rec IG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "134.imgs.0",
+  "from": "G-421.PNG",
+  "to": "G-421.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "140.imgs.1",
+  "from": "G-432b.PNG",
+  "to": "G-432b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "146.proto.0",
+  "from": "UnitG",
+  "to": "UnitG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "153.name",
+  "from": "3/1/901 HT",
+  "to": "3/1/901 HT~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "159.imgs.0",
+  "from": "G-900.PNG",
+  "to": "G-900.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "165.imgs.1",
+  "from": "US-002b.PNG",
+  "to": "US-002b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "173.imgs.1",
+  "from": "US-900b.PNG",
+  "to": "US-900b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "179.proto.0",
+  "from": "UnitA",
+  "to": "UnitA~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "186.name",
+  "from": "D/1/16 M",
+  "to": "D/1/16 M~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "192.imgs.1",
+  "from": "US-118b.PNG",
+  "to": "US-118b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "198.proto.0",
+  "from": "UnitA",
+  "to": "UnitA~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "205.name",
+  "from": "M/3/16 AT",
+  "to": "M/3/16 AT~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "211.imgs.0",
+  "from": "US-146.PNG",
+  "to": "US-146.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "217.imgs.1",
+  "from": "US-156b.PNG",
+  "to": "US-156b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "223.proto.0",
+  "from": "UnitA",
+  "to": "UnitA~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "230.name",
+  "from": "Cannon/18",
+  "to": "Cannon/18~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "236.imgs.0",
+  "from": "US-204.PNG",
+  "to": "US-204.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "242.imgs.1",
+  "from": "US-211b.PNG",
+  "to": "US-211b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "248.proto.0",
+  "from": "UnitA",
+  "to": "UnitA~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "255.name",
+  "from": "L/3/18 M",
+  "to": "L/3/18 M~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "261.imgs.0",
+  "from": "US-262.PNG",
+  "to": "US-262.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "267.imgs.1",
+  "from": "US-244b.PNG",
+  "to": "US-244b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "273.proto.0",
+  "from": "UnitA",
+  "to": "UnitA~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "280.name",
+  "from": "B/1/26",
+  "to": "B/1/26~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "286.imgs.1",
+  "from": "US-318b.PNG",
+  "to": "US-318b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "292.proto.0",
+  "from": "UnitA",
+  "to": "UnitA~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "299.name",
+  "from": "K/3/26 M",
+  "to": "K/3/26 M~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "305.imgs.0",
+  "from": "US-340.PNG",
+  "to": "US-340.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "311.imgs.1",
+  "from": "US-346b.PNG",
+  "to": "US-346b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "317.proto.0",
+  "from": "UnitA",
+  "to": "UnitA~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "324.name",
+  "from": "I/3/116",
+  "to": "I/3/116~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "330.imgs.0",
+  "from": "US-426.PNG",
+  "to": "US-426.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "336.imgs.1",
+  "from": "US-492b.PNG",
+  "to": "US-492b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "342.proto.0",
+  "from": "UnitA",
+  "to": "UnitA~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "349.name",
+  "from": "E/2/115 M",
+  "to": "E/2/115 M~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "355.imgs.0",
+  "from": "US-477.PNG",
+  "to": "US-477.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "361.imgs.1",
+  "from": "US-484b.PNG",
+  "to": "US-484b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "368.name",
+  "from": "Overwatch",
+  "to": "Overwatch~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ },
+ {
+  "file": "vassal_pieces.json",
+  "path": "375.imgs.1",
+  "from": "M-012b.PNG",
+  "to": "M-012b.PNG~",
+  "killed": true,
+  "by": "omaha_vpieces_oracle.js"
+ }
+]

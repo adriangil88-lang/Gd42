@@ -1,0 +1,1359 @@
+{
+ "areafire": {
+  "fuente": "Chart - AreaFire.png (lectura visual); tiradas = dos dados como dígitos 11..66",
+  "cols": [
+   "<1",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6-7",
+   "8-9",
+   "10-12",
+   "13-16",
+   "17-20",
+   "21-25",
+   "26-50",
+   "51-75",
+   "76-100"
+  ],
+  "rows": {
+   "No Effect": [
+    "11..53",
+    "11..51",
+    "11..45",
+    "11..42",
+    "11..36",
+    "11..34",
+    "11..32",
+    "11..26",
+    "11..24",
+    "11..22",
+    "11..16",
+    "11..14",
+    "11..12",
+    "11",
+    "-"
+   ],
+   "Morale Check": [
+    "54..65",
+    "52..63",
+    "46..56",
+    "43..54",
+    "41..51",
+    "35..45",
+    "33..42",
+    "31..35",
+    "25..33",
+    "23..26",
+    "21..24",
+    "15..21",
+    "13..15",
+    "12",
+    "-"
+   ],
+   "-1 Step": [
+    "66",
+    "64..66",
+    "61..66",
+    "55..66",
+    "52..65",
+    "46..63",
+    "43..61",
+    "36..55",
+    "34..53",
+    "31..51",
+    "25..45",
+    "22..43",
+    "16..41",
+    "13..35",
+    "11..33"
+   ],
+   "One Die x1/2": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "66",
+    "64..66",
+    "62..66",
+    "56..65",
+    "54..63",
+    "52..61",
+    "46..54",
+    "44..52",
+    "42..46",
+    "36..43",
+    "34..42"
+   ],
+   "Two Dice x1/2": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "66",
+    "64..66",
+    "62..66",
+    "55..66",
+    "53..65",
+    "51..61",
+    "44..55",
+    "43..52"
+   ],
+   "Three Dice x1/2": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "66",
+    "62..66",
+    "56..66",
+    "53..66"
+   ]
+  },
+  "mod_terrain": {
+   "Billiard": [
+    2,
+    -1
+   ],
+   "Open": [
+    0,
+    -2
+   ],
+   "Partly Protective": [
+    -1,
+    -2
+   ],
+   "Protective": [
+    -2,
+    -3
+   ],
+   "night": -2,
+   "nota": "[Regular, Dug In]"
+  },
+  "mod_range": {
+   "in hex": 4,
+   "1": 2,
+   "2": 1,
+   "3-4": 0,
+   "5": -1,
+   "6+": -3
+  },
+  "mod_stacking": {
+   "1-7 steps": 0,
+   "8-12 steps": 1,
+   "13+ steps": 3
+  },
+  "mod_target": {
+   "move mode": 1,
+   "suppressed/paralyzed in hex": -1,
+   "smoke or artillery attack zone": -1,
+   "P defense >=2": -2,
+   "overwatch vs road moving": 2,
+   "crossfire": 1
+  },
+  "half_if": "Suppressed, Buttoned Up o en Attack Zone: x1/2 (acumulativo)",
+  "battalion_morale": {
+   "casualty 4-5 steps": 1,
+   "casualty 6+ steps": 2
+  },
+  "buttonup": "Los resultados con ✪ obligan a los units aplicables del hex a Button Up; todo lo distinto de No Effect exige Morale Check; los resultados \"dados x1/2\" se dividen por 2 redondeando",
+  "minefield": {
+   "by force": {
+    "mp": 2,
+    "area": 18,
+    "point": "8+"
+   },
+   "by breaching": {
+    "mp": 3,
+    "area": 9
+   }
+  }
+ },
+ "pointfire": {
+  "fuente": "Chart - PointFire.png (lectura visual). Fila = suma de modificadores (+4..-4); columna = ataque menos defensa; cada celda = [Close(≤1/2 alcance), Nominal, Long(hasta 2x)] tirada de dos dados (dígitos 11..66) necesaria para destruir; P = no puede destruirse (sin tirada válida)",
+  "cols": [
+   "+5",
+   "+4,+3",
+   "+2",
+   "+1",
+   "0",
+   "-1",
+   "-2",
+   "-3",
+   "-4"
+  ],
+  "rows": {
+   "+4": [
+    [
+     "12",
+     "16",
+     "42"
+    ],
+    [
+     "14",
+     "22",
+     "44"
+    ],
+    [
+     "16",
+     "23",
+     "45"
+    ],
+    [
+     "22",
+     "25",
+     "45"
+    ],
+    [
+     "23",
+     "31",
+     "46"
+    ],
+    [
+     "33",
+     "43",
+     "52"
+    ],
+    [
+     "41",
+     "46",
+     "61"
+    ],
+    [
+     "46",
+     "56",
+     "64"
+    ],
+    [
+     "54",
+     "62",
+     "66"
+    ]
+   ],
+   "+3": [
+    [
+     "14",
+     "22",
+     "44"
+    ],
+    [
+     "16",
+     "24",
+     "46"
+    ],
+    [
+     "22",
+     "25",
+     "51"
+    ],
+    [
+     "24",
+     "31",
+     "51"
+    ],
+    [
+     "25",
+     "33",
+     "52"
+    ],
+    [
+     "35",
+     "45",
+     "54"
+    ],
+    [
+     "43",
+     "52",
+     "63"
+    ],
+    [
+     "52",
+     "62",
+     "66"
+    ],
+    [
+     "56",
+     "66",
+     "P"
+    ]
+   ],
+   "+2": [
+    [
+     "16",
+     "24",
+     "46"
+    ],
+    [
+     "22",
+     "26",
+     "52"
+    ],
+    [
+     "24",
+     "31",
+     "53"
+    ],
+    [
+     "26",
+     "33",
+     "53"
+    ],
+    [
+     "31",
+     "35",
+     "54"
+    ],
+    [
+     "41",
+     "51",
+     "56"
+    ],
+    [
+     "45",
+     "54",
+     "65"
+    ],
+    [
+     "54",
+     "64",
+     "P"
+    ],
+    [
+     "64",
+     "P",
+     "P"
+    ]
+   ],
+   "+1": [
+    [
+     "21",
+     "25",
+     "51"
+    ],
+    [
+     "23",
+     "31",
+     "53"
+    ],
+    [
+     "25",
+     "32",
+     "54"
+    ],
+    [
+     "31",
+     "34",
+     "54"
+    ],
+    [
+     "32",
+     "36",
+     "55"
+    ],
+    [
+     "42",
+     "52",
+     "61"
+    ],
+    [
+     "46",
+     "55",
+     "66"
+    ],
+    [
+     "55",
+     "65",
+     "P"
+    ],
+    [
+     "66",
+     "P",
+     "P"
+    ]
+   ],
+   "0": [
+    [
+     "22",
+     "26",
+     "52"
+    ],
+    [
+     "24",
+     "32",
+     "54"
+    ],
+    [
+     "26",
+     "33",
+     "55"
+    ],
+    [
+     "32",
+     "35",
+     "55"
+    ],
+    [
+     "33",
+     "41",
+     "56"
+    ],
+    [
+     "43",
+     "53",
+     "62"
+    ],
+    [
+     "51",
+     "56",
+     "P"
+    ],
+    [
+     "56",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ]
+   ],
+   "-1": [
+    [
+     "23",
+     "31",
+     "53"
+    ],
+    [
+     "25",
+     "33",
+     "55"
+    ],
+    [
+     "31",
+     "34",
+     "56"
+    ],
+    [
+     "33",
+     "36",
+     "56"
+    ],
+    [
+     "34",
+     "42",
+     "61"
+    ],
+    [
+     "44",
+     "54",
+     "63"
+    ],
+    [
+     "56",
+     "66",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ]
+   ],
+   "-2": [
+    [
+     "26",
+     "34",
+     "56"
+    ],
+    [
+     "32",
+     "36",
+     "62"
+    ],
+    [
+     "34",
+     "41",
+     "63"
+    ],
+    [
+     "36",
+     "43",
+     "63"
+    ],
+    [
+     "41",
+     "45",
+     "64"
+    ],
+    [
+     "46",
+     "61",
+     "66"
+    ],
+    [
+     "66",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ]
+   ],
+   "-3": [
+    [
+     "34",
+     "42",
+     "64"
+    ],
+    [
+     "36",
+     "44",
+     "66"
+    ],
+    [
+     "42",
+     "45",
+     "P"
+    ],
+    [
+     "44",
+     "51",
+     "P"
+    ],
+    [
+     "45",
+     "53",
+     "P"
+    ],
+    [
+     "54",
+     "65",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ]
+   ],
+   "-4": [
+    [
+     "44",
+     "52",
+     "P"
+    ],
+    [
+     "46",
+     "54",
+     "P"
+    ],
+    [
+     "52",
+     "55",
+     "P"
+    ],
+    [
+     "54",
+     "61",
+     "P"
+    ],
+    [
+     "55",
+     "63",
+     "P"
+    ],
+    [
+     "66",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ],
+    [
+     "P",
+     "P",
+     "P"
+    ]
+   ]
+  },
+  "mod_terrain": {
+   "Billiard": 3,
+   "Open": 2,
+   "Protective": -1,
+   "night": -2,
+   "nota": "night se anula en zona iluminada; Partly Protective no aparece en el gráfico (0 implícito, por confirmar)"
+  },
+  "mod_firer": {
+   "AT gun is firing unit": 1,
+   "SFA": 2,
+   "buttoned up / suppressed / attack zone": -2
+  },
+  "mod_target": {
+   "AT gun or Inf gun": -2,
+   "dug in": -1,
+   "fire mode (no AT guns)": -1,
+   "overwatch vs road moving": 2,
+   "smoke or artillery attack zone": -1
+  },
+  "kill_hex": "si hay una baja en el hex, las demás unidades aplicables del hex deben Button Up",
+  "artillery_point": {
+   "dice": "2D6",
+   "kill": 11,
+   "+1": "150mm o más",
+   "-1": "Bad Shoot",
+   "nota": "tirada por cada blanco puntual del hex en zona de barrera; no afecta a tipo B; unidades del hex Buttoned Up"
+  },
+  "at_roll": {
+   "dice": "2D6",
+   "kill": 10,
+   "in_hex_only": true,
+   "mod": {
+    "target stacked with infantry": -2,
+    "protective": 2,
+    "target defense strength": "-#"
+   },
+   "raw_le_3": "tirada natural de 3 o menos destruye el paso que hace el ataque"
+  }
+ },
+ "morale": {
+  "fuente": "Chart - Morale.png (lectura visual)",
+  "formula": "Moral de unidad + moral de batallón + pasos perdidos + modificadores; columna 1-… 13+; tirada de dos dados (dígitos 11..66)",
+  "cols": [
+   "1-",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13+"
+  ],
+  "rows": {
+   "No Effect": [
+    "11..53",
+    "11..46",
+    "11..41",
+    "11..33",
+    "11..25",
+    "11..21",
+    "11..14",
+    "11",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   "Suppressed": [
+    "54..65",
+    "51..65",
+    "42..64",
+    "34..62",
+    "26..54",
+    "22..51",
+    "15..43",
+    "12..34",
+    "11..24",
+    "11..15",
+    "11..13",
+    "11",
+    "-"
+   ],
+   "Paralyzed": [
+    "-",
+    "-",
+    "65",
+    "63..64",
+    "55..63",
+    "52..61",
+    "44..55",
+    "35..53",
+    "25..46",
+    "16..42",
+    "14..34",
+    "12..31",
+    "11..23"
+   ],
+   "SYR": [
+    "66",
+    "66",
+    "66",
+    "65..66",
+    "64..66",
+    "62..66",
+    "56..65",
+    "54..64",
+    "51..63",
+    "43..61",
+    "35..53",
+    "32..45",
+    "24..41"
+   ],
+   "Surrender": [
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "66",
+    "65..66",
+    "64..66",
+    "62..66",
+    "54..66",
+    "46..66",
+    "42..66"
+   ]
+  },
+  "modifiers": {
+   "objetivo de marcador de barrera de artillería (solo hex real de la zona de ataque) o Sortie": 1,
+   "unidad que chequea ya PARALYZED": 1,
+   "noche no anulada por zonas iluminadas": 1,
+   "una o más unidades del hex DUG IN": -2,
+   "pila con uno o más blancos tipo P": -1,
+   "CROSSFIRE (11.2)": 2,
+   "unidad en terreno Partly Protective o Protective": -1
+  },
+  "assault_x2": "Moral de unidad x2 en Assault Combat (excepto Overrun Combat en terreno Partly Protective o Protective)",
+  "notes": [
+   "Las unidades Paralyzed no pueden SYR: siguen Paralyzed"
+  ],
+  "syr": {
+   "roll": "D6 + moral de unidad + moral de batallón + pasos perdidos",
+   "results": [
+    {
+     "max": 8,
+     "retreat": 3,
+     "steps": 0
+    },
+    {
+     "min": 9,
+     "max": 11,
+     "retreat": 4,
+     "steps": -1
+    },
+    {
+     "min": 12,
+     "max": 14,
+     "retreat": 5,
+     "steps": -2
+    },
+    {
+     "min": 15,
+     "disintegrates": true
+    }
+   ],
+   "footnotes": "Notas impresas en Chart - Morale.png: (1) «Paralyzed units cannot SYR, remain paralyzed.» (2) «not in an Overrun Combat in Partly Protective or Protective terrain.» (la nota (1) va en la fila «Retreat 4/5 Hexes» y la (2) en «Unit Disintegrates» y en «Unit Morale x2»; se transcriben tal cual, sin interpretar)"
+  }
+ },
+ "command": {
+  "fuente": "Chart - Command.png (lectura visual)",
+  "weighted_turns": {
+   "unassigned and no direct fires": 3,
+   "assigned but no direct fires": 2,
+   "direct fires": 1,
+   "max_at_night": 2
+  },
+  "prep_bands": {
+   "Prepared Defense": [
+    "1-12",
+    "13-26",
+    "27-41",
+    "42-55",
+    "56-70",
+    "71+"
+   ],
+   "Attack": [
+    "1-6",
+    "7-12",
+    "13-27",
+    "28-42",
+    "43-60",
+    "61+"
+   ],
+   "Hasty Defense": [
+    "1-4",
+    "5-7",
+    "8-16",
+    "17-25",
+    "26-38",
+    "39+"
+   ],
+   "Move": [
+    "1-3",
+    "4-6",
+    "7-15",
+    "16-21",
+    "22-33",
+    "34+"
+   ]
+  },
+  "prep_rows": {
+   "1 or less": [
+    10,
+    8,
+    6,
+    4,
+    3,
+    3
+   ],
+   "2": [
+    10,
+    9,
+    7,
+    5,
+    4,
+    3
+   ],
+   "3": [
+    11,
+    10,
+    8,
+    6,
+    5,
+    4
+   ],
+   "4": [
+    12,
+    11,
+    9,
+    7,
+    6,
+    5
+   ],
+   "5": [
+    12,
+    11,
+    10,
+    8,
+    7,
+    6
+   ],
+   "6": [
+    "np",
+    12,
+    11,
+    9,
+    8,
+    7
+   ],
+   "7-8": [
+    "np",
+    12,
+    11,
+    10,
+    9,
+    8
+   ],
+   "9 or more": [
+    "np",
+    "np",
+    12,
+    11,
+    10,
+    9
+   ]
+  },
+  "prep_note": "Command Prep + tamaño de la op sheet; sacar # o más con dos dados para implementar; np = no permitido",
+  "weather": {
+   "times": [
+    "0100",
+    "0700",
+    "1300",
+    "2000"
+   ],
+   "Mist": [
+    "2-3",
+    "2-3",
+    "2",
+    "2"
+   ],
+   "Clear": [
+    "4-9",
+    "4-12",
+    "3-9",
+    "3-8"
+   ],
+   "Light Rain": [
+    "10-11",
+    "13",
+    "10-11",
+    "9-10"
+   ],
+   "Heavy Rain": [
+    "12",
+    "14",
+    "12",
+    "11-12"
+   ],
+   "mod": {
+    "Light Rain": 1,
+    "Heavy Rain": 2
+   },
+   "always_clear": "6 junio 0640 y 0700"
+  },
+  "airpower": {
+   "2-5": "none",
+   "6-8": "1xA-20",
+   "9-10": "2xA-20",
+   "11-12": "4xA-20",
+   "nota": "solo con tiempo Clear"
+  },
+  "visibility": {
+   "Mist": 12,
+   "Light Rain": 5,
+   "Heavy Rain": 2
+  },
+  "sequence": {
+   "Weather": "en turno de hora, determinar tiempo",
+   "Command (mutuo)": [
+    "acumular Weighted Turns",
+    "chequeos de implementación",
+    "crear nuevas op sheets",
+    "cambios de Task Organization",
+    "chequeos de dado de reserva"
+   ],
+   "Aircraft Fire": "en turnos Clear se determinan salidas; un jugador a la vez resuelve todas",
+   "Action Phases": "tirada alta decide primer jugador; cada jugador su Action Phase: cambio de modo, movimiento, misiones de artillería, SFA, asalto, arrollamiento, overwatch, SYR, brechas en minas, ✪ en cualquier orden",
+   "Clean Up (mutuo)": [
+    "quitar Suppressed y Buttoned Up",
+    "quitar marcadores Fired e iluminación",
+    "Paralyzed pasa a Suppressed",
+    "quitar humo y humo nivel 1",
+    "humo nivel 2 pasa a nivel 1",
+    "recuperar moral de batallón"
+   ],
+   "End of Turn": "avanzar marcador de turno"
+  }
+ },
+ "adjustment": {
+  "fuente": "Chart - Adjustment.png (lectura visual, ampliada); tirada de dos dados (dígitos 11..66)",
+  "results": [
+   "No Shoot",
+   "Scatter",
+   "Bad Shoot",
+   "Good Shoot"
+  ],
+  "bands": {
+   "<=3": {
+    "US": [
+     "11..14",
+     "15..16",
+     "17..32",
+     "33+"
+    ],
+    "Commonwealth, Germans": [
+     "11..16",
+     "21..23",
+     "24..36",
+     "41+"
+    ],
+    "Other": [
+     "11..22",
+     "23..26",
+     "31..44",
+     "45+"
+    ],
+    "Japanese, Soviets": [
+     "11..23",
+     "24..32",
+     "33..52",
+     "53+"
+    ]
+   },
+   "4-6": {
+    "US": [
+     "11..16",
+     "21..22",
+     "23..36",
+     "41+"
+    ],
+    "Commonwealth, Germans": [
+     "11..22",
+     "23..25",
+     "26..44",
+     "45+"
+    ],
+    "Other": [
+     "11..24",
+     "25..32",
+     "33..52",
+     "53+"
+    ],
+    "Japanese, Soviets": [
+     "11..25",
+     "26..34",
+     "35..61",
+     "62+"
+    ]
+   },
+   "7+": {
+    "US": [
+     "11..23",
+     "24..25",
+     "26..44",
+     "45+"
+    ],
+    "Commonwealth, Germans": [
+     "11..24",
+     "25..31",
+     "32..53",
+     "54+"
+    ],
+    "Other": [
+     "11..31",
+     "32..35",
+     "36..61",
+     "62+"
+    ],
+    "Japanese, Soviets": [
+     "11..31",
+     "32..36",
+     "41..65",
+     "66"
+    ]
+   }
+  },
+  "band_note": "7+ hexes (o NOCHE no anulada por iluminación)",
+  "printed_anomaly": "US ≤3: \"17..32\" está impreso así (confirmado ampliando); 17 no existe en dados d66 → se toma como 21..32 en la comprobación y queda como LEDGER",
+  "barrage": {
+   "battery_zone": "solo el hex objetivo",
+   "battalion_zone": "hex objetivo y los seis adyacentes (los adyacentes reciben 1/2 del fuego de barrera)",
+   "fast_fire": {
+    "firepower": "x2",
+    "ammunition": "x3",
+    "calibre": "105mm o menos"
+   }
+  },
+  "smoke_scatter": {
+   "1": "No se coloca humo, la unidad sigue Fired Marked",
+   "2-3": "El humo se dispersa 1 hex (dado de dirección)",
+   "4-6": "El humo cae en el hex previsto"
+  },
+  "sortie_successful": {
+   "3-6": "Open No Smoke o Billiard Table No Smoke",
+   "4-6": "Otros casos"
+  },
+  "sortie_point_fire_mod": {
+   "Target in Smoke, Barrage Zone, Partly Protective or Protective": -2,
+   "Target in Move Mode": -1,
+   "Target's Defense is 2 or less": 2,
+   "Target is Dug In": -1
+  }
+ },
+ "spotting": {
+  "fuente": "Chart - Spotting.png (lectura visual)",
+  "unlimited": [
+   "SFA",
+   "observación de artillería",
+   "disparos de overwatch activados por fuego"
+  ],
+  "movement_overwatch": {
+   "target_infantry_or_weapons": {
+    "Billiard Table o moviéndose por ROAD": "UNLIMITED",
+    "Open": 3,
+    "Partly Protective o Protective": "ADJACENT ONLY",
+    "terrain_note": "usar el terreno de la unidad O (en overwatch por movimiento) el del centro del lado de hex cruzado"
+   },
+   "target_vehicle_or_carrier": "UNLIMITED"
+  },
+  "buttoned_up": "Fuera de lo anterior O (si tienen arma puntual) su ALCANCE NOMINAL, lo que sea menor; sin arma puntual solo se aplica lo anterior",
+  "alt_point_fire": {
+   "nota": "bloque «Point Fire up to printed Range» de ESTE gráfico: distinto del gráfico PointFire (matriz) → CONFLICTO sin resolver",
+   "dice": "2D6",
+   "kill": 6,
+   "mod": {
+    "range to target": "-#",
+    "protective": -1,
+    "target AT gun or Inf gun": -2,
+    "AT gun or Inf gun DUG IN": -1,
+    "AT gun firing": 1,
+    "differential": "+/- Fire Strength minus Defense Strength"
+   }
+  },
+  "alt_at_roll": {
+   "in_hex_only": true,
+   "dice": "2D6",
+   "kill": 6,
+   "mod": {
+    "target stacked with infantry": -2,
+    "protective": 2,
+    "target defense strength": "-#"
+   },
+   "attacker_step_loss": "tirada natural de 3 o menos destruye el paso",
+   "nota": "el gráfico PointFire dice Kill 10+ → CONFLICTO"
+  },
+  "artillery_point_fire": {
+   "dice": "2D6",
+   "kill": 11,
+   "mod": {
+    "150mm o más": 1,
+    "Bad Shoot": -1
+   },
+   "nota": "tirada por cada blanco puntual del hex en zona de ataque de barrera; no afecta a tipo B; unidades del hex Buttoned Up"
+  }
+ },
+ "landing": {
+  "fuente": "Chart - Landing.png (lectura visual)",
+  "survival": {
+   "LCA": {
+    "success": "2-12",
+    "pb_mod": true
+   },
+   "Rhino": {
+    "success": "2-11",
+    "pb_mod": true
+   },
+   "LCI": {
+    "success": "2-11",
+    "pb_mod": true
+   },
+   "LCT": {
+    "success": "2-11",
+    "pb_mod": true
+   },
+   "Dukw class II": {
+    "success": "2-5",
+    "pb_mod": false
+   },
+   "Dukw class I": {
+    "success": "2-8",
+    "pb_mod": false
+   },
+   "DD Tank": {
+    "success": "2-4",
+    "pb_mod": false
+   }
+  },
+  "pb_modifier": {
+   "0-5": -1,
+   "6-13": 0,
+   "14-20": 1,
+   "21+": 2,
+   "nota": "según los Pill Boxes que quedan; el modificador se suma/resta a la tirada de supervivencia (+/- PB Modifier)"
+  },
+  "boats": {
+   "LCA": {
+    "max_class": 1,
+    "max_load": 9
+   },
+   "Rhino": {
+    "max_class": 3,
+    "max_load": 30
+   },
+   "LCT": {
+    "max_class": 4,
+    "max_load": 25
+   },
+   "LCI": {
+    "max_class": 1,
+    "max_load": 25
+   },
+   "Dukw": {
+    "max_class": 2,
+    "max_load": 5
+   }
+  },
+  "load_class": {
+   "I": "Infantry, Mortar, MG, AT Gun",
+   "II": "Towed Field Artillery Guns",
+   "III": "Halftracks, Trucks",
+   "IV": "Tanks, SPA"
+  },
+  "load_points_per_step": {
+   "Infantry, Mortar, MG": 1,
+   "AT Gun": 2,
+   "FA (towed), Truck, Halftrack": 5,
+   "Tank, SPA": 6
+  },
+  "boats_available": {
+   "times": [
+    "0640",
+    "0740",
+    "0940"
+   ],
+   "LCA": [
+    12,
+    29,
+    24
+   ],
+   "Rhino": [
+    0,
+    6,
+    3
+   ],
+   "LCT": [
+    4,
+    0,
+    3
+   ],
+   "Dukw": [
+    0,
+    15,
+    12
+   ]
+  }
+ },
+ "bnmorale_sheet": {
+  "fuente": "OMH_BnMorale.pdf: hoja de registro de moral de batallón (cajas en blanco; la moral de batallón se anota con marcadores de pasos perdidos, regla 9.0 TCS v1.0 / OMH 4.1)",
+  "1st Infantry Division": [
+   {
+    "battalion": "1/16 RCT",
+    "companies": "A,B,C,D + Bn Units"
+   },
+   {
+    "battalion": "2/16 RCT",
+    "companies": "E,F,G,H + Bn Units"
+   },
+   {
+    "battalion": "3/16 RCT",
+    "companies": "I,K,L,M + Bn Units"
+   },
+   {
+    "battalion": "1/18 RCT",
+    "companies": "A,B,C,D + Bn Units"
+   },
+   {
+    "battalion": "2/18 RCT",
+    "companies": "E,F,G,H + Bn Units"
+   },
+   {
+    "battalion": "3/18 RCT",
+    "companies": "I,K,L,M + Bn Units"
+   },
+   {
+    "battalion": "1/18 RCT (2.ª fila impresa)",
+    "companies": "A,B,C,D + Bn Units"
+   },
+   {
+    "battalion": "2/18 RCT (2.ª fila impresa)",
+    "companies": "E,F,G,H + Bn Units"
+   },
+   {
+    "battalion": "3/18 RCT (2.ª fila impresa)",
+    "companies": "I,K,L,M + Bn Units"
+   }
+  ],
+  "29th Infantry Division": [
+   {
+    "battalion": "1/115 RCT",
+    "companies": "A,B,C,D + Bn Units"
+   },
+   {
+    "battalion": "2/115 RCT",
+    "companies": "E,F,G,H + Bn Units"
+   },
+   {
+    "battalion": "3/115 RCT",
+    "companies": "I,K,L,M + Bn Units"
+   },
+   {
+    "battalion": "2/116 RCT",
+    "companies": "E,F,G,H + Bn Units"
+   },
+   {
+    "battalion": "3/116 RCT",
+    "companies": "I,K,L,M + Bn Units"
+   }
+  ],
+  "352nd Infantry Division / Panzer Lehr": [
+   {
+    "battalion": "1/915 Inf",
+    "companies": "1,2,3,4 Co"
+   },
+   {
+    "battalion": "2/915 Inf",
+    "companies": "5,6,7,8 Co"
+   },
+   {
+    "battalion": "1/916 Inf",
+    "companies": "1,2,3,4 Co"
+   },
+   {
+    "battalion": "2/916 Inf",
+    "companies": "5,6,7,8 Co"
+   },
+   {
+    "battalion": "Fusilier Bn",
+    "companies": ""
+   },
+   {
+    "battalion": "Pioneer Bn",
+    "companies": ""
+   },
+   {
+    "battalion": "Feld Ersatz Bn",
+    "companies": ""
+   },
+   {
+    "battalion": "Panzer Lehr Troops 901 Bn",
+    "companies": ""
+   },
+   {
+    "battalion": "726th Inf Units",
+    "companies": "PB Sqds, 3, 4"
+   },
+   {
+    "battalion": "513 Bn",
+    "companies": "1,2,3 Co"
+   },
+   {
+    "battalion": "517 Bn",
+    "companies": "1,2,3 Co"
+   },
+   {
+    "battalion": "Panzer Lehr Troops",
+    "companies": "Rec/Lehr"
+   }
+  ],
+  "anomalia_impresa": "La hoja imprime «18 RCT» en las dos filas de la 1.ª División (la primera fila es 16 RCT); la tercera fila debería ser 26 RCT por la OOB (contadores E/2/26, L/3/26) → LEDGER"
+ }
+}

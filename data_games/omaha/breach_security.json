@@ -1,0 +1,11 @@
+{
+ "amarillo_vivo": {
+  "candidatos_circulo": [],
+  "barras_de_sector": 94
+ },
+ "amarillo_suave": {
+  "candidatos_circulo": [],
+  "barras_de_sector": 93
+ },
+ "nota": "Las únicas manchas amarillas son las barras de sector de playa (12 px de ancho) y las puntas de flecha rojas con borde blanco; no hay círculos amarillos en el mapa del módulo."
+}

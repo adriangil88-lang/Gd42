@@ -1,0 +1,133 @@
+{
+ "fuente": "OMH_Rules 4.1–7.0d",
+ "4.1": "vehículos/unidades asignados a compañía, batallón o superior se usan como cualquier otra y cuentan como cañones AT en los Command Size Modifiers (TCS 6.6d); camiones, semiorugas y carros de tracción nunca cuentan",
+ "4.2": {
+  "armas": "compañías de armas: US D, H, M (1.º, 2.º, 3.º Bn); alemanas 4, 8 y (a veces) 12",
+  "observador": "cualquier unidad de un batallón puede observar para un mortero de la compañía de armas de ese batallón",
+  "bateria_masiva": "solo EE. UU.: puede agrupar los morteros de las tres compañías de armas del regimiento (apilados o adyacentes) en una «massed battery» que dispara junta contra blancos observados por cualquier unidad del regimiento; todos o algunos contra un blanco"
+ },
+ "4.3": {
+  "cuando": "cada turn horaria en la Command Planning Phase, un jugador tira un dado y consulta la tabla",
+  "tabla": {
+   "franjas": [
+    "0100-0600",
+    "0700-1200",
+    "1300-1900",
+    "2000-2400"
+   ],
+   "Mist": [
+    "2-3",
+    "2-3",
+    "2",
+    "2"
+   ],
+   "Clear": [
+    "4-9",
+    "4-12",
+    "3-9",
+    "3-8"
+   ],
+   "Lt. Rain": [
+    "10-11",
+    "13",
+    "10-11",
+    "9-10"
+   ],
+   "Hvy Rain": [
+    "12",
+    "14",
+    "12",
+    "11-12"
+   ]
+  },
+  "modificador": "+1 si el tiempo actual es Lt. Rain; +2 si Hvy Rain",
+  "nota": "el tiempo a las 0640 y la hora 0700 del 6 junio es siempre Clear",
+  "visibilidad": {
+   "Mist": 12,
+   "Clear": 75,
+   "Lt. Rain": 5,
+   "Hvy Rain": 2
+  },
+  "aire": "las salidas aéreas solo con Clear"
+ },
+ "4.4": "en todos los escenarios la trafficability es buena",
+ "4.5": {
+  "marcadores": "un marcador de batallón de artillería representa el área del batallón (o una batería de compañía de cañones); entra y sale de batería como los cañones en mapa (TCS 3.7), con modos movimiento y fuego; el transporte asignado nunca se usa para otra cosa",
+  "fuego": "los fuegos cuentan solo si se dirigen a o contra el hex del marcador; una sola tirada de área contra el marcador; cada paso perdido = un sistema de cañón perdido; el transporte no se reduce; dispara como artillería en mapa en fuego directo como si todos los cañones estuvieran en su hex",
+  "desembarco_us": "cada lancha tira supervivencia por separado y si falla se destruye su carga; los problemas de movilidad se ignoran; todas las lanchas del batallón forman un grupo y aterrizan en el mismo hex (excepción a la dispersión): una tirada de sector de playa y una de hex exacto",
+  "shingle": "se coloca el marcador adyacente a la brecha; tras un número de turns igual al de transportes (o cañones si es SP) se coloca al otro lado; mueve normal desde la turn siguiente; ninguna otra unidad usa esa brecha mientras tanto",
+  "coordinacion": "todas las baterías de un batallón pueden disparar en la misma misión contra un hex; se resta un fuego de batería (por los fuegos de batería de cada una) por cada batería que dispara (posible 96 rondas); sin requisitos ni called fire delay adicionales; no impide otras misiones de esa batería el mismo turn mientras no agote sus ocho fuegos de batería"
+ },
+ "4.6": "Overwatch Permission to Fire de TCS 2.ª ed. 8.9b (p.15) y Addenda; solo afecta a overwatch provocado por movimiento, no al provocado por fuego",
+ "4.7": {
+  "11+ hasta alcance normal": "Infantería, MG, 88 mm Flak y Pioneers",
+  "10+ hasta alcance normal": "Quad 50, Bofors, 20 mm y 37 mm remolcados, Wirblewinds",
+  "12+ hasta 4 hexes inclusive": "todos los demás (deben tener arma)"
+ },
+ "4.8": {
+  "condiciones": [
+   "calendario histórico de desembarco para todas las llegadas US",
+   "orden histórico alemán de llegada; liberación normal ignorando refuerzos variables",
+   "(opcional) retrasos por playa equivocada"
+  ],
+  "retrasos": {
+   "misma playa, sector equivocado (solo con op sheets)": 1,
+   "playa adyacente a la correcta": 2,
+   "dos o más playas de la correcta": 3
+  },
+  "ejemplo": "0640 Fox Green dispersa a Fox Red → llega a Fox Red a las 0720"
+ },
+ "4.9": "morteros «tow-only» no se mueven por sí mismos, usan transporte como pasajeros sin gastar su capacidad de remolque; siguen sujetos a la prohibición habitual de morteros llevados por vehículos; si sin ser llevados reciben cualquier retirada de moral, se destruyen",
+ "5": {
+  "5.1": "Command Prep US: 5 desde el inicio hasta 1200 7 jun; desde 1220 7 jun 1.ª ID 3 y 29.ª 4; si hay ambas en la misma op sheet, el mayor (4)",
+  "5.2": "Command Prep alemán siempre 3",
+  "5.3": "plan: cuatro mapas en manos US a las 2400 6 jun; si no, zona de mantenimiento segura",
+  "5.4": "Rommel: parar al invasor en la orilla; victoria alemana: fracaso US en objetivos y bajas infligidas"
+ },
+ "6": {
+  "6.1": {
+   "regla": "si en cualquier momento tras el primer turn no queda ninguna unidad US en el mapa, victoria masiva alemana automática",
+   "eisenhower_2d6": {
+    "2-5": "cancela todo y vuelve a Inglaterra dos años",
+    "6-7": "se retira y va al Mediterráneo/Balcanes",
+    "8+": "sigue adelante"
+   }
+  },
+  "6.2": {
+   "orden": "condiciones de más victoria US a más victoria alemana; todas las mínimas deben cumplirse; si ninguno, empate; los desplazamientos (shifts) se compensan entre bandos (ej. 1 US vs 2 alemanes = 1 alemán: mayor US → menor US)",
+   "eliminadas": [
+    "ningún transporte (halftrack, camión, carro) cuenta como eliminado",
+    "unidades forzadas a salir del mapa no cuentan",
+    "la artillería cuenta cada cañón (Cannon/16/1 = 6 unidades; el transporte no)",
+    "pérdidas por set up antes del escenario no cuentan"
+   ],
+   "exitadas_localizadas": [
+    "transportes nunca cuentan como exited o location-specific",
+    "las pérdidas de paso no restan capacidad de cumplir una condición"
+   ]
+  },
+  "6.3_LOC": "desde el hex de salida hasta una playa por una brecha shingle abierta; A solo por carretera primaria o secundaria hasta a ≤5 hexes de una brecha abierta; B ningún enemigo puede colocar fuego directo sobre la LOC (morteros y fuego indirecto no la anulan)",
+  "6.4_control_pueblos": "A ocupa todos los hexes de edificio/pueblo según el límite del pueblo en ese momento; B sus fuerzas ocupan solas la parte no vacía; C pueblo vacío y sus fuerzas fueron las últimas en pasar por cualquiera de sus hexes; si no, disputado o enemigo",
+  "6.5": "brecha shingle abierta a efectos de victoria: abierta por el jugador US según las reglas y poseída por él"
+ },
+ "7": {
+  "definiciones": {
+   "w/i X Y": "colocar a ≤X hexes de la posición Y",
+   "AT": "cañón AT",
+   "C": "carrier",
+   "I": "infantería",
+   "IG": "cañón de infantería",
+   "M": "mortero",
+   "MG": "ametralladora",
+   "PB": "pill box",
+   "T": "Tiger",
+   "V": "vehículo",
+   "any(##)": "un «any» de tamaño ##"
+  },
+  "7.0a": "las pérdidas se quitan como elija el dueño; se listan tras el hex, p. ej. «A/1/16 B23.02 (5I, 1M)»",
+  "7.0b": "moral de compañía 0 salvo indicación",
+  "7.0c": "los alemanes se colocan siempre segundos y no adyacentes a unidades US",
+  "7.0d": "turn 0640 6 jun: unidades alemanas de Beach Defenses dug in; el alemán no mueve, ni libera/refuerza, ni pide fuego; el turn empieza con los fuegos LCT(R) y sigue con la US Action Phase y termina"
+ },
+ "errata_26jun91": "los símbolos de mortero y AT siguen intercambiados en el diagrama de tipos de arma (p.3)"
+}

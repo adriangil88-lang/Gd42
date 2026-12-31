@@ -1,0 +1,442 @@
+[
+ {
+  "file": "gd42_data.json",
+  "path": "special_rules.german.artilleryBatteries.7.1",
+  "from": 105,
+  "to": 106,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "special_rules.german.artilleryBatteries.9.1",
+  "from": 105,
+  "to": 106,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "special_rules.german.artilleryBatteries.11.1",
+  "from": 105,
+  "to": 106,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.turns",
+  "from": 23,
+  "to": 24,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.soviet.ammo.76mm.Smk",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.soviet.ammo.122mm.HE",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.german.ammo.105mm.HE",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.german.ammo.105mm.Ill",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.0.german.ammo.150mm.Smk",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.1.soviet.ammo.76mm.HE",
+  "from": 15,
+  "to": 16,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.1.soviet.ammo.76mm.Ill",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.1.soviet.ammo.Katyusha.Barrages",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.1.german.ammo.105mm.Smk",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.1.german.ammo.150mm.HE",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.2.turns",
+  "from": 24,
+  "to": 25,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.2.soviet.ammo.76mm.Smk",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.2.soviet.ammo.122mm.HE",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.2.german.ammo.105mm.HE",
+  "from": 30,
+  "to": 31,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.2.german.ammo.105mm.Ill",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.2.german.ammo.150mm.Smk",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.3.german.ammo.105mm.Smk",
+  "from": 10,
+  "to": 11,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.3.german.ammo.150mm.HE",
+  "from": 20,
+  "to": 21,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.4.turns",
+  "from": 13,
+  "to": 14,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.4.soviet.ammo.76mm.Smk",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.4.soviet.ammo.122mm.HE",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.4.german.ammo.105mm.HE",
+  "from": 40,
+  "to": 41,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.4.german.ammo.105mm.Ill",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.5.turns",
+  "from": 25,
+  "to": 26,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.5.soviet.ammo.76mm.Smk",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.5.soviet.ammo.122mm.HE",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.5.german.ammo.105mm.HE",
+  "from": 30,
+  "to": 31,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.5.german.ammo.105mm.Ill",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.6.soviet.ammo.76mm.HE",
+  "from": 30,
+  "to": 31,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.6.soviet.ammo.76mm.Ill",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.6.soviet.ammo.Katyusha.Barrages",
+  "from": 6,
+  "to": 7,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.7.soviet.ammo.76mm.HE",
+  "from": 24,
+  "to": 25,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.7.soviet.ammo.76mm.Ill",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.7.soviet.ammo.Katyusha.Barrages",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.7.german.ammo.105mm.Smk",
+  "from": 25,
+  "to": 26,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.7.german.ammo.150mm.HE",
+  "from": 50,
+  "to": 51,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.8.turns",
+  "from": 26,
+  "to": 27,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.8.soviet.ammo.76mm.Smk",
+  "from": 5,
+  "to": 6,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.8.soviet.ammo.122mm.HE",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.8.german.ammo.105mm.HE",
+  "from": 120,
+  "to": 121,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.8.german.ammo.105mm.Ill",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "scenarios.8.german.ammo.150mm.Smk",
+  "from": 10,
+  "to": 11,
+  "killed": true,
+  "by": "scenario_oracle.js"
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "townList.1.2",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "townList.3.2",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "townList.5.2",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "townList.7.2",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "townList.9.2",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "townList.11.2",
+  "from": 1,
+  "to": 2,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "townList.13.2",
+  "from": 2,
+  "to": 3,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "townList.15.2",
+  "from": 2,
+  "to": 3,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "gd42_data.json",
+  "path": "townList.17.2",
+  "from": 2,
+  "to": 3,
+  "killed": false,
+  "by": null
+ }
+]

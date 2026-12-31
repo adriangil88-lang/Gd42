@@ -1,0 +1,602 @@
+4.0 Scenarios
+The first three scenarios represent the
+initial Soviet attack and are great stand-
+alone games while also training players
+how to conduct the initial assault for the
+Campaign Game.
+The Campaign Games can be started on
+Nov. 29-Dec. 1 and ended on any day up to
+Dec. 4. To determine a winner, the Soviet
+player adds up his Victory Points from the
+mapattheendofthe1600turnandcompares
+this total to the Victory levels below.
+Victory Levels:
+German		 Soviet
+Day Mjr Mnr Drw Mnr Mjr
+29 No 0-2 3-4 5 6-7 8+
+30 No 0-4 5-6 7 8-10 11+
+1 Dec 0-10 11-14 15 16-19 20+
+2 Dec 0-13 14-17 18 19-22 23+
+3 Dec 0-15 16-19 20 21-24 25+
+4 Dec 0-15 16-19 20 21-26 27+
+Bold numbers denote historical results
+Victory Shifts:
+Shift one in favor of the Germans for:
+• 75+ Soviet Vehicle steps eliminated
+(replaced steps do not count).
+Shift one in favor of the Soviets for:
+• each brigade or regiment exited off
+the NE/SE map edge that has at least 25
+Infantry steps remaining.
+Village Limits:
+Namedvillagesconsistofalladjacenthexes
+that contain Protective Terrain Village
+symbols (white hex border).
+Holding Terrain Features:
+To "hold" or "control" a terrain feature the
+player must completely clear the feature
+of enemy units and then move through any
+portion of the feature. For Soviet control, a
+road connection (using primary or second-
+ary roads) must also exist to a Soviet entry
+area that is free of enemy units on or within
+one hex of the road. Bridge status does not
+affect this connection (i.e. bridges can be
+blown along the road connection).
+Map Limits: all map references are in-
+clusive.
+4.1 The Center Gives
+Ground
+ThisscenariocoversthefirstSovietthrust
+to the Bogoroditskoe Bridge and the tena-
+cious German defense that stopped them
+short of the objective.
+First Turn: 0700, 29 Nov
+Last Turn: 1500, 29 Nov (23 turns)
+Map Area: West Map north of xx.16
+Soviet Information:
+Set up:
+on or west of line W15.24–W15.28:
+• 1Gd TB
+onorwestofW09.xx,southoftheLuchessa
+River:
+• 49 TB
+entering per the Reinforcement Table:
+• 3 MB [2 Co, 16 TR + 452 Mot]
+Artillery:
+•463 Art (no pre-plot)
+•1-405 Rkt (w/barrage pre-plot)
+•1-376 How (w/barrage pre-plot)
+Ammunition:
+• 76mm: 15xHE, 5xSmk, 1xIll
+• 122mm: 3xHE
+• Katyusha: 3xBarrages
+Orders:
+• Take Vasil'tsova.
+German Information:
+Set up:
+on or north/east of line W16.29–W20.27–
+W20.23 (but south of the Luchessa
+River):
+• II Bn, Gr.R.GD
+• 16 Co, Gr.R.GD [2x20mm]
+The Gamers, Inc.
+Page 5
+Multi-Man Publishing, LLC 403 Headquarters Drive, Suite 7, Millersville MD 21108
+© 2009 All Rights Reserved.
+• 18 Co, Gr.R.GD [2xMarder]
+• 19 Co, Gr.R.GD
+• 1Co, Pz Jg GD
+• 4 Minefields
+on or east of line W20.23–W20.17:
+• 1 Co, Pio GD
+• 3 Co, Pz Jg GD [3x50mm]
+• 2 Minefields
+w/i 4 of W32.26:
+• 2 Co, Pi .GD
+on or N/E of the line W25.41–W38.34:
+• 3 Co, Pz Jg GD [3x50mm]
+• 1 Co, Flak GD
+enter at W40.40 on 1200 turn:
+• 1 Co, Gr.R.GD
+• 4 Co, Gr.R.GD [2xMG, 1xMtr]
+Travino Bridge: Blown
+Artillery:
+• 7-III-GD
+• 8-III-GD
+• 9-III-GD
+• 4-II-120
+• 6-II-120
+Ammunition:
+• 105mm: 15xHE, 5xSmk, 1xIll
+• 150mm: 10xHE, 5xSmk
+Orders:
+• Prepared Defense.
+Victory Determination:
+The player that has units in both hexes
+of the Bogoroditskoe Bridge is the winner.
+[Historical draw]
+4.2 Attack in the
+South
+This scenario covers the defense of the
+Karskaya strongpoint.
+First Turn: 0700, 29 Nov
+Last Turn: 1200, 29 Nov (16 turns)
+Map Area: West Map south of xx.17
+Soviet Information:
+Set up:
+w/i 2 of W02.14:
+• 3 MB [1 Co, 16 TR + 451 Mot]
+entering per Reinforcement Table:
+• 3 MB [3 Co, 16 TR + 453 Mot] (Note:
+These units only have 1/3 their normal
+movement allowance the turn they enter;
+vehicles can use only 1 Vehicle Impulse).
+Artillery:
+• 463 Art (no pre-plot)
+• 2-405 Rkt (w/ barrage pre-plot)
+• 2-376 How (w/ barrage pre-plot)
+Ammunition:
+• 76mm: 15xHE, 5xSmk, 1xIll
+• 122mm: 3xHE
+• Katyusha: 3xBarrages
+Orders:
+• Take Karskaya.
+German Information:
+Set up:
+on or southeast of line W09.15–W02.04,
+w/i 10 of Karskaya:
+• III Bn, Gr.R.216
+• S.A.186
+• 3 Co, Pio.186
+• 4 Minefields
+on or east of the line W20.16–W20.05:
+• II Bn, GrR.252
+Artillery:
+•5-II-120
+•12-III-186
+Ammunition:
+• 105mm: 15xHE, 5xSmk, 1xIll
+• 150mm: 10xHE, 5xSmk
+Orders:
+• Prepared Defense.
+Victory Determination:
+To win the Soviets must hold all hexes
+of Karskaya. The Germans win by holding
+at least 4 hexes in Karskaya. [Historical
+draw]
+4.3 First Assault
+Thisscenariocombinesscenarios4.1and
+4.2intoanice1-mapscenariodepictingthe
+first day of combat.
+First Turn:0700, 29 Nov
+Last Turn: 1600, 29 Nov (24 turns)
+Map Area: West Map
+Soviet Information:
+Set up:
+• combine 4.1 and 4.2
+Reinforcements:
+As per Scenarios 4.1 and 4.2.
+Artillery:
+•463 Art (no pre-plot)
+•1-405 Rkt (w/barrage pre-plot)
+•2-405 Rkt (w/barrage pre-plot)
+•1-376 How (w/barrage pre-plot)
+•2-376 How (w/barrage pre-plot)
+Ammunition:
+• 76mm: 30xHE, 10xSmk, 2xIll
+• 122mm: 6xHE
+• Katyusha: 6xBarrages
+Orders:
+• Take Vasil'tsova and Karskaya.
+German Information:
+Set up:
+As per Scenarios 4.1 and 4.2.
+Artillery:
+• 7-III-GD
+• 8-III-GD
+• 9-III-GD
+• 4-II-120
+• 5-II-120
+• 6-II-120
+•12-III-186
+Ammunition:
+• 105mm: 30xHE, 10xSmk, 2xIll
+• 150mm: 20xHE, 10xSmk
+Orders:
+• Prepared Defense.
+Victory Determination:
+Asper4.0(Nov.29)VictoryLevelTable.
+In addition, the German player receives
+3 additional Victory Points if he controls
+both sides of the Bogoroditskoe Bridge
+[Historical draw].
+4.4 Campaign Start -
+29 November
+This scenario provides the information
+needed to start the Luchessa Valley cam-
+paign on 29 Nov.
+First Turn: 0700, 29 Nov
+Last Turn: Variable
+Map Area: All
+Soviet Information:
+Set up:
+• combine 4.1 and 4.2
+Reinforcements:
+As per German and Soviet Order of Ar-
+rival table (ignore scenario reinforcements
+from 4.1 and 4.2).
+German Information:
+Set up:
+• combine 4.1 and 4.2 and add:
+north of River, west of W18.xx:
+• Jagd.Bn 110
+• 4 Minefields
+w/i Belikovo [W28.51]:
+• 2 Co, Pio.186
+w/i 5 of N10.11:
+• I Bn, Gr.R.GD
+• 17 Co, Gr.R.GD
+• 18 Co, Gr.R.GD [2xMarder]
+w/i Vaskovo [N35.39]:
+• 16 Co, Gr.R.GD [1x20mm]
+Artillery:
+• 7-III-GD: N13.14
+• 8-III-GD: N57.28
+• 9-III-GD: N11.14
+• 12-III-186: S04.01
+• 4-II-120: W12.37
+• 5-II-120: W32.03
+• 6-II-120: W35.43
+Orders:
+• Prepared Defense
+Victory Determination:
+per 4.0
+Großdeutschland '42, TCS
+Page 6 Multi-Man Publishing, LLC 403 Headquarters Drive, Suite 7, Millersville MD 21108
+© 2009 All Rights Reserved.
+4.5 The River Line
+Holds
+This scenario covers the repeated Soviet
+attemptstobreakthroughbetweentheRiver
+and the forest along the main road.
+First Turn: 0700, 30 Nov
+Last Turn: 1100, 30 Nov (13 turns)
+Map Area: West Map north of xx.30
+Soviet Information:
+Set up:
+south of the Luchessa River:
+• 1Gd TB (-9xT-34s, -12xInf)
+• 49 TB (-9xT-34s, -8xInf)
+• 1 MB [1 Co, 14 TR + 445 Mot]
+• 1 Bn, 35AT
+Artillery:
+• 461 Art (w/ barrage pre-plot)
+• 1-405 Rkt (w/ barrage pre-plot)
+• 1-376 How (w/ barrage pre-plot)
+Ammunition:
+• 76mm: 10xHE, 5xSmk, 1xIll
+• 122mm: 3xHE
+• Katyusha: 3xBarrages
+Orders:
+• Take Vasil'tsova/Bogoroditskoe.
+German Information:
+Set up:
+north of Luchessa River from W18.32–
+W31.38:
+• II Bn, Gr.R.GD less 10 Co
+		 (-24xInf, -6xMG)
+north/east of River from W32.37–
+W37.31:
+• Pio.GD (-6xInf)
+• 3 Co, Pz.Jg.GD [2x50mm]
+• 19 Co, Gr.R.GD
+• 1 Co, Fla.GD [2x20mm]
+Bogoroditskoe Bridge: Blown
+Artillery:
+• 7-III-GD
+• 8-III-GD
+• 9-III-GD
+• 4-II-120
+• 6-II-120
+Ammunition:
+• 105mm: 40xHE, 10xSmk, 1xIll
+• 150mm: 10xHE
+Orders:
+• Prepared Defense.
+Victory Determination:
+TheplayerthatholdsbothBogoroditskoe
+and the bridge is the winner. [Historical
+draw]
+4.6 Southern Flank is
+Turned
+This scenario covers the attempt by the
+I/GD to establish a formal front line in the
+south. Ultimately they would be fighting
+to simply hold the River crossings.
+First Turn: 0700, 30 Nov
+Last Turn: 1500, 30 Nov (25 turns)
+Map Area: West Map south of xx.30
+and South Map (all)
+Soviet Information:
+Set up:
+w/i 3 of W22.22:
+• 3 MB [2 Co, 16 TR + 452 Mot]
+(-4xT-34s, -18xInf, -2xMG)
+w/i 5 of Goncharova:
+• 3 MB [1 & 3 Co, 16 TR + 451 & 453
+Mot]
+(-4xT-34, -6xT-70, -27xInf, -2xMG)
+• 2 Bn, 35AT
+Artillery:
+• 463 Art (w/ barrage pre-plot)
+• 2-405 Rkt (w/ barrage pre-plot)
+• 2-376 How (w/ barrage pre-plot)
+Ammunition:
+• 76mm: 20xHE, 5xSmk, 1xIll
+• 122mm: 3xHE
+• Katyusha: 3xBarrages
+Orders:
+• Take Smolkovo (N and S)
+German Information:
+Set up:
+north of Luchessa River from W38.30–
+S04.26:
+• II Bn, Gr.R.252 (-3xInf)
+w/i 1 of S08.26:
+• 17 Co, Gr.R.GD
+• 3 Co, Pz.Jg.GD [1x50mm]
+on or east of the line S08.08–S08.25:
+• I Bn, Gr.R.GD (-3xInf)
+• 18 Co, Gr.R.GD [2xMarder]
+• 1 Co, Fla.GD [2x88mm]
+on or east of the line S06.00–S06.08:
+• III Bn, Gr.R.216 (-12xInf, -2xMG)
+• 3 Co, Pio.186 (-4xInf)
+Reinforcements: 30 Nov German and
+Soviet air reinforcements as well as Ger-
+man SE reinforcements are available for
+this scenario.
+Artillery:
+• 7-III-GD
+• 8-III-GD
+• 9-III-GD
+Ammunition:
+• 105mm: 30xHE, 10xSmk, 1xIll
+• 150mm: 10xHE
+Orders:
+• Prepared Defense.
+Victory Determination:
+The Soviet must hold Osinovka and
+Smolkovo (N and S) and have one unit in
+Gorovatka. The Germans must hold Go-
+rovatka and there must be no Soviet tanks
+east of the Korenevka stream (runs off map
+at S28.00). [Historical German Victory]
+4.7 Campaign Start -
+30 November
+This scenario provides the information
+needed to start the Luchessa Valley cam-
+paign on 30 Nov.
+First Turn: 0700, 30 Nov
+Last Turn: Variable
+Map Area: All
+Soviet Information:
+Set up:
+• combine as 4.5 and 4.6 and add:
+w/i 2 of Starukhi and/or Anosovo:
+• 185 Rifle
+Bogoroditskoe Bridge: 5 hours have been
+accumulated.
+Artillery:
+• 461 Art (w/ barrage pre-plot)
+• 463 Art (w/ barrage pre-plot)
+• 1-405 Rkt (w/ barrage pre-plot)
+• 2-405 Rkt (w/ barrage pre-plot)
+• 1-376 How (w/ barrage pre-plot)
+• 2-376 How (w/ barrage pre-plot)
+Ammunition:
+• 76mm: 30xHE, 10xSmk, 2xIll
+• 122mm: 6xHE
+• Katyusha: 6xBarrages
+Orders:
+• 185 Rifle - Hasty Defense
+German Information:
+Set up:
+• combine 4.5 and 4.6 and add:
+north of River, west of W18.32:
+• Jagd.110 (-6xInf)
+• 2 Co, Pio.186 (-3xInf)
+w/i Belikovo:
+• 1 Co, Pio.110
+w/i 5 of Vaskovo:
+• 16 Co, Gr.R.GD [1x20mm]
+w/i 15 of entry area SE:
+• Pio.632 and Bau.22
+Artillery:
+• 7-III-GD: N13.14
+• 8-III-GD: N57.28
+• 9-III-GD: N11.14
+• 4-II-120: W12.37
+• 6-II-120: W35.43
+Travino Bridge: Blown
+Orders:
+• Hasty Defense.
+Victory Determination:
+per 4.0
+The Gamers, Inc.
+Page 7
+Multi-Man Publishing, LLC 403 Headquarters Drive, Suite 7, Millersville MD 21108
+© 2009 All Rights Reserved.
+4.8 Storm Across the
+Luchessa
+The Soviet steamroller finally gets mov-
+ing and threatens a breakthrough.
+First Turn: 0700, 1 Dec
+Last Turn: 1600, 1 Dec (26 turns)
+Map Area: All - except the area on the
+South Map that is south of the Luchessa
+River and east of S11.xx.
+Soviet Information:
+Set up:
+south of Luchessa River west of W23.xx
+or on road west of Starukhi:
+• 185 Rifle (-18xInf, -3xMG)
+south of Luchessa River west of S06.xx:
+• 1Gd TB (-12xT-34s, -18xInf)
+• 49 TB (-12xT-34s, -12xInf)
+• 1 MB [1 & 2 Co, 14 TR + 445 & 446
+Mot] (-6xT-34, -30xInf, -4xMG)
+• 1 Bn, 35AT (-3xAT)
+Bogoroditskoe Bridge: Repaired
+Artillery:
+• 1-695 Art (w/ barrage pre-plot)
+• 461 Art (w/ barrage pre-plot)
+• 1-405 Rkt (w/ barrage pre-plot)
+• 1-376 How (w/ barrage pre-plot)
+Ammunition:
+• 76mm: 24xHE, 6xSmk, 1xIll
+• 122mm: 6xHE
+• Katyusha: 3xBarrages
+Orders:
+• 185 Rifle - take Travino
+• 1Gd TB/49 TB/1 MB -
+		 take Vasil'tsova.
+German Information:
+Set up:
+north of Luchessa River west of W18.xx:
+• Jagd.110 (-15xInf)
+• 2 Co, Pio.186 (-6xInf)
+• 1 Co, Pio.110 (-2xInf)
+north of Luchessa River from W18.xx
+–W31.xx:
+• II Bn, Gr.R.GD less 10 Co
+		 (-30xInf, -10xMG)
+north of Luchessa River fromW32.xx
+–W37.xx:
+• Pio.GD (-12xInf)
+• 19 Co, Gr.R.GD
+• 1 Co, Fla.GD [2x20mm]
+• 7 Co, Fla.49 [2x88mm]
+north of Luchessa River from W38.30–
+S04.26
+• II Bn, Gr.R.252 (-6xInf, -2xMG)
+• 3 Co, Pz.Jg.GD [2x50mm]
+w/i 1 of S08.26:
+• 17 Co, Gr.R.GD
+• 3 Co, Pz.Jg.GD [1x50mm]
+w/i 5 of S06.29:
+• 7 Co, Fla.49 [2x88mm]
+at N06.06
+• 16 Co, Gr.R.GD [1x20mm]
+Reinforcements: NE reinforcements for 1
+Dec 1200 and 1420 are received.
+Travino Bridge: Blown
+Smolkovo Bridge: Blown
+Artillery:
+• 7-III-GD
+• 8-III-GD
+• 9-III-GD
+• 4-II-120
+• 6-II-120
+Ammunition:
+• 105mm: 120xHE, 25xSmk, 10xIll
+• 150mm: 50xHE, 10xSmk
+Orders:
+• Prepared Defense.
+Victory Determination:
+TheSovietsmustholdTravino,Voronino,
+Boevka, Lapkovo, Bolshie Merkushi, and
+theforestaroundN08.05.[HistoricalSoviet
+Victory]
+4.9 Halted in the
+South
+TheSoviet3rdMechBrigadefinallyruns
+out of steam south of the Luchessa River.
+First Turn: 0700, 1 Dec
+Last Turn: 1600, 1 Dec (26 turns)
+Map Area: South Map south of
+the Luchessa River.
+Soviet Information:
+Set up:
+w/i 3 of S14.20:
+• 10 MB [1 Co, 17 TR + 454 Mot]
+• 39 TR
+w/i 3 of S14.05:
+•3MB[all](-10xT-34,-8xT-70,-81xInf,
+-9xMG)
+• 2 Bn, 35AT (-3xAT)
+Artillery:
+• 463 Art (w/barrage pre-plot)
+• 2-405 Rkt (w/ barrage pre-plot)
+• 2-376 How (w/ barrage pre-plot)
+Ammunition:
+• 76mm: 20xHE, 5xSmk, 1xIll
+• 122mm: 3xHE
+• Katyusha: 3xBarrages
+Orders:
+• take Gorovatka and Shernosekovo
+German Information:
+Set up:
+w/i 3 of Gorovatka and/or Shernosekovo
+• I Bn, Gr.R.GD less 5 Co
+		 (-18xInf,-6xMG)
+• 18 Co, Gr.R.GD [2xMarders]
+• 4 Co, Fla.GD [4xSdKfz.6/2]
+w/i 3 of Korenevka:
+• III Bn, Gr.R.216
+		 (-18xInf,-3xMG)
+• 4 Co, Fla.GD [2xSdKfz.6/2]
+w/i Bols. Boryantino and/or Galichkina:
+• MP.GD
+w/i forest at S39.10:
+• I Bn, Gr.R.252
+w/i 2 of Khudulikha:
+• 4 Co, S.A.253
+• 5 Co, Fla.GD
+Reinforcements: All SE and air rein-
+forcements for 1 Dec 1200 - 1320 are
+received.
+Artillery:
+• 4-II-GD
+• 5-II-GD
+• 6-II-GD
+• 7-III-253
+Ammunition:
+• 105mm: 120xHE, 25xSmk, 10xIll
+• 150mm: 50xHE, 10xSmk
+Orders:
+• Prepared Defense.
+Victory Determination:
+The Soviets must hold Gorovatka,
+Shernosekovo, Novaia Boyarshchina,
+Martinovo, and Korenevka. [Historical
+German Victory]
+4.10 Campaign Start – 1
+December
+This scenario provides the information
+needed to start the Luchessa Valley cam-
+paign on 1 Dec.
+First Turn: 0700, 1 Dec
+Last Turn: Variable
+Map Area: All
+Soviet Information:
+Set up:
+• combine 4.8 and 4.9.
+German Information:
+Set up:
+• combine 4.8 and 4.9 and add:
+w/i Gordeevo, Krivusha, and Aleksan-
+drovka:
+• Pio.632/Bau.22
+Artillery:
+• 4-II-GD: w/i Khudulikha
+• 5-II-GD: N15.13
+• 6-II-GD: w/i Khudulikha
+• 7-III-GD: N15.11
+• 8-III-GD: N57.28
+• 9-III-GD: N14.16
+• 4-II-120: W18.42
+• 6-II-120: W35.43
+• 7-III-253: N42.15
+Victory Determination:

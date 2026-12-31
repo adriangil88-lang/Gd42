@@ -1,0 +1,50 @@
+[
+ {
+  "file": "scenarios_main.json",
+  "path": "M3_dday_eastern.US.lanchas.Rhino.1",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M3_dday_eastern.US.lanchas.LCT.0",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M3_dday_eastern.US.lanchas.LCT.2",
+  "from": 1,
+  "to": 2,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M4_dday_central.US.lanchas.Rhino.1",
+  "from": 3,
+  "to": 4,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M4_dday_central.US.lanchas.LCT.0",
+  "from": 2,
+  "to": 3,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ },
+ {
+  "file": "scenarios_main.json",
+  "path": "M6_seventh_of_june.turns_derivado",
+  "from": 49,
+  "to": 50,
+  "killed": true,
+  "by": "omaha_charts_oracle.js"
+ }
+]

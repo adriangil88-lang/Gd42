@@ -1,0 +1,234 @@
+[
+ {
+  "file": "tide_columns.json",
+  "path": "A10.x",
+  "from": 839,
+  "to": 840,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A13.x",
+  "from": 1083,
+  "to": 1084,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A16.x",
+  "from": 1326,
+  "to": 1327,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A19.x",
+  "from": 1570,
+  "to": 1571,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A22.x",
+  "from": 1814,
+  "to": 1815,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A26.x",
+  "from": 2139,
+  "to": 2140,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A29.x",
+  "from": 2382,
+  "to": 2383,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A33.x",
+  "from": 2707,
+  "to": 2708,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A36.x",
+  "from": 2951,
+  "to": 2952,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A40.x",
+  "from": 3276,
+  "to": 3277,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A43.x",
+  "from": 3519,
+  "to": 3520,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A46.x",
+  "from": 3763,
+  "to": 3764,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "A49.x",
+  "from": 4006,
+  "to": 4007,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B02.x",
+  "from": 4250,
+  "to": 4251,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B05.x",
+  "from": 4493,
+  "to": 4494,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B08.x",
+  "from": 4737,
+  "to": 4738,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B11.x",
+  "from": 4981,
+  "to": 4982,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B14.x",
+  "from": 5224,
+  "to": 5225,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B17.x",
+  "from": 5468,
+  "to": 5469,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B21.x",
+  "from": 5793,
+  "to": 5794,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B24.x",
+  "from": 6036,
+  "to": 6037,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B27.x",
+  "from": 6280,
+  "to": 6281,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B30.x",
+  "from": 6524,
+  "to": 6525,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B33.x",
+  "from": 6767,
+  "to": 6768,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B36.x",
+  "from": 7011,
+  "to": 7012,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B39.x",
+  "from": 7254,
+  "to": 7255,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B42.x",
+  "from": 7498,
+  "to": 7499,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B45.x",
+  "from": 7742,
+  "to": 7743,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ },
+ {
+  "file": "tide_columns.json",
+  "path": "B48.x",
+  "from": 7985,
+  "to": 7986,
+  "killed": true,
+  "by": "omaha_tide_oracle.js"
+ }
+]

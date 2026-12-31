@@ -1,0 +1,242 @@
+[
+ {
+  "file": "counter_ocr.json",
+  "path": "G-105b.PNG.minsim",
+  "from": 0.75,
+  "to": 1.75,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-117b.PNG.minsim",
+  "from": 0.99,
+  "to": 1.99,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-134.PNG.minsim",
+  "from": 0.76,
+  "to": 1.76,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-145b.PNG.minsim",
+  "from": 0.71,
+  "to": 1.71,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-163b.PNG.minsim",
+  "from": 0.75,
+  "to": 1.75,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-201.PNG.minsim",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-213.PNG.minsim",
+  "from": 0,
+  "to": 1,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-257.PNG.minsim",
+  "from": 0.61,
+  "to": 1.6099999999999999,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-268b.PNG.minsim",
+  "from": 0.99,
+  "to": 1.99,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-410.PNG.minsim",
+  "from": 0.76,
+  "to": 1.76,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-425.PNG.minsim",
+  "from": 0.76,
+  "to": 1.76,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-451b.PNG.minsim",
+  "from": 0.74,
+  "to": 1.74,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "G-902b.PNG.minsim",
+  "from": 0.77,
+  "to": 1.77,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-040.PNG.minsim",
+  "from": 0.76,
+  "to": 1.76,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-114b.PNG.minsim",
+  "from": 0.74,
+  "to": 1.74,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-126b.PNG.minsim",
+  "from": 0.74,
+  "to": 1.74,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-141.PNG.minsim",
+  "from": 0.76,
+  "to": 1.76,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-160.PNG.minsim",
+  "from": 0.87,
+  "to": 1.87,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-204.PNG.minsim",
+  "from": 0.77,
+  "to": 1.77,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-216b.PNG.minsim",
+  "from": 0.73,
+  "to": 1.73,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-230b.PNG.minsim",
+  "from": 0.89,
+  "to": 1.8900000000000001,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-247b.PNG.minsim",
+  "from": 0.94,
+  "to": 1.94,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-310.PNG.minsim",
+  "from": 0.77,
+  "to": 1.77,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-323.PNG.minsim",
+  "from": 0.71,
+  "to": 1.71,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-336.PNG.minsim",
+  "from": 0.77,
+  "to": 1.77,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-348b.PNG.minsim",
+  "from": 0.96,
+  "to": 1.96,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-421b.PNG.minsim",
+  "from": 0.74,
+  "to": 1.74,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-463.PNG.minsim",
+  "from": 0.71,
+  "to": 1.71,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-476.PNG.minsim",
+  "from": 0.77,
+  "to": 1.77,
+  "killed": false,
+  "by": null
+ },
+ {
+  "file": "counter_ocr.json",
+  "path": "US-490.PNG.minsim",
+  "from": 0.77,
+  "to": 1.77,
+  "killed": false,
+  "by": null
+ }
+]
